@@ -125,7 +125,7 @@ def topic_page(slug, force):
           <span class="part-name">{e(name)}</span>
         </div>
 
-        <aside class="{yr} topic-breakout subtopic-breakout" aria-label="Part introduction">
+        <aside class="{yr} topic-breakout subtopic-breakout" aria-label="Part {pi} introduction">
           <!-- {CONTENT_TODO}: part introduction. One short paragraph on what this part covers, then a closing question in .breakout-question. -->
           <p>This part covers {len(rows)} NESA dot point{'s' if len(rows) != 1 else ''}: {e(name.lower())}.</p>
         </aside>

@@ -87,12 +87,11 @@
       const [x, y] = POS[p];
       const g = svgEl('g', { class: 'soc-node', role: 'button', tabindex: '0' });
       /* The letter and the degree are nudged apart in screen pixels by the CSS (see css/pages/modelling-networks.css) */
-      const degText = svgEl('text', { class: 'soc-deg', x, y, 'text-anchor': 'middle', 'aria-hidden': 'true' }, '0');
+      const degText = svgEl('text', { class: 'soc-deg', x, y, 'text-anchor': 'middle', 'aria-hidden': 'true', 'pointer-events': 'none' }, '0');
       g.append(
         svgEl('circle', { class: 'soc-focus', cx: x, cy: y, r: RING }),
         svgEl('circle', { class: 'soc-disc', cx: x, cy: y, r: R }),
-        svgEl('text', { class: 'soc-name', x, y, 'text-anchor': 'middle', 'aria-hidden': 'true' }, p),
-        degText
+        svgEl('text', { class: 'soc-name', x, y, 'text-anchor': 'middle', 'aria-hidden': 'true' }, p)
       );
       g.addEventListener('click', () => choose(p));
       g.addEventListener('keydown', e => {
@@ -100,7 +99,7 @@
       });
       nodeEls[p] = g;
       degEls[p] = degText;
-      svg.append(g);
+      svg.append(g, degText); /* the count sits outside the button so its accessible name matches the letter shown */
     });
 
     /* Controls: the start and end pickers, and a reset */
@@ -190,7 +189,7 @@
         g.classList.toggle('is-on-path', onRoute.has(p));
         g.classList.toggle('is-picked', picked === p);
         g.setAttribute('aria-pressed', String(picked === p));
-        g.setAttribute('aria-label', 'Person ' + p + ', ' + deg[p] + (deg[p] === 1 ? ' link' : ' links')
+        g.setAttribute('aria-label', p + ' ' + deg[p] + (deg[p] === 1 ? ' link' : ' links')
           + (deg[p] ? ', linked to ' + joinNames(neighbours(p)) : ', linked to nobody'));
         degEls[p].textContent = String(deg[p]);
       });

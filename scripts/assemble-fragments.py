@@ -113,7 +113,7 @@ for sid in ids:
 
 # part introduction
 pb = [m.start() for m in re.finditer(r'<div class="part-block">', page)][part_no - 1]
-aside = re.compile(r'(<aside class="[^"]*subtopic-breakout" aria-label="Part introduction">).*?(</aside>)', re.S)
+aside = re.compile(r'(<aside class="[^"]*subtopic-breakout" aria-label="Part \d+ introduction">).*?(</aside>)', re.S)
 m = aside.search(page, pb)
 intro = '\n'.join('          ' + l for l in blocks['PART-INTRO'].split('\n'))
 page = page[:m.start()] + m.group(1) + '\n' + intro + '\n        ' + m.group(2) + page[m.end():]

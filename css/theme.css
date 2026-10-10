@@ -2689,7 +2689,7 @@ fieldset.quiz-q { min-width: 0; }
 .topic-bar-title { min-width: 0; flex: 0 1 auto; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font: 700 .92rem/1.2 var(--font-display); color: #fff; }
 .topic-bar-prog { flex: 1 1 60px; max-width: 220px; height: 5px; border-radius: 3px; background: rgba(255, 255, 255, .16); overflow: hidden; margin-left: auto; }
 .topic-bar-fill { display: block; height: 100%; width: calc(var(--tb-pg, 0) * 100%); background: var(--band-tone); border-radius: 3px; transition: width 500ms var(--ds-ease); }
-.topic-bar-count { flex: none; font: 600 .68rem/1 var(--font-mono); letter-spacing: .06em; color: #9FB1C8; min-width: 3ch; }
+.topic-bar-count { flex: none; font: 600 .68rem/1 var(--font-mono); letter-spacing: .06em; color: #B8C7DA; min-width: 3ch; }
 .topic-bar-go {
   flex: none; max-width: 38vw; overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
   padding: .4rem .8rem; border-radius: 5px; background: var(--band-tone); color: #0A1220;
@@ -2820,7 +2820,7 @@ a.nav-item[href$="ls-apps-web.html"] { --tone-light-on-navy: #EDB88B; }
    On the home page each strand is its own block: a coloured banner with a large watermark, a tinted
    area and a coloured edge. In the navigation the strand menus are divided and each dropdown
    opens with a labelled header. */
-:root[data-theme] :is(#eis, #sd) {
+:root[data-theme] :is(#eis, #sd, #life-skills) {
   --yc: var(--eis); --on-yc: #fff;
   position: relative; margin: 2.5rem 0 0; overflow: clip;
   border: 1px solid color-mix(in srgb, var(--yc) 50%, var(--border));
@@ -2829,29 +2829,32 @@ a.nav-item[href$="ls-apps-web.html"] { --tone-light-on-navy: #EDB88B; }
   box-shadow: 0 1px 2px rgba(11, 27, 46, .08), 0 16px 32px -24px rgba(11, 27, 46, .5);
 }
 :root[data-theme] #sd { --yc: var(--sd); }
-:root[data-theme="dark"] :is(#eis, #sd) { --on-yc: #0A1220; background: color-mix(in srgb, var(--yc) 9%, var(--surface)); }
-:root[data-theme] :is(#eis, #sd) > .section-header {
+:root[data-theme] #life-skills { --yc: var(--core); }
+:root[data-theme="dark"] :is(#eis, #sd, #life-skills) { --on-yc: #0A1220; background: color-mix(in srgb, var(--yc) 9%, var(--surface)); }
+:root[data-theme] :is(#eis, #sd, #life-skills) > .section-header {
   position: relative; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: .5rem 1rem;
   margin: 0 0 1.5rem; padding: 1.2rem 1.5rem;
   background: var(--yc); border: 0; overflow: hidden;
 }
-:root[data-theme] :is(#eis, #sd) > .section-header::after { display: none; }
-:root[data-theme] #eis > .section-header::before, :root[data-theme] #sd > .section-header::before {
+:root[data-theme] :is(#eis, #sd, #life-skills) > .section-header::after { display: none; }
+:root[data-theme] #eis > .section-header::before, :root[data-theme] #sd > .section-header::before,
+:root[data-theme] #life-skills > .section-header::before {
   position: absolute; right: 1.2rem; top: 50%; translate: 0 -50%;
   font: 800 4rem/1 var(--font-display); letter-spacing: -.04em; color: var(--on-yc); opacity: .16; pointer-events: none;
 }
 :root[data-theme] #eis > .section-header::before { content: 'EIS'; }
 :root[data-theme] #sd > .section-header::before { content: 'SD'; }
-:root[data-theme] :is(#eis, #sd) .section-title { color: var(--on-yc); position: relative; }
-:root[data-theme] :is(#eis, #sd) .year-badge { background: color-mix(in srgb, var(--on-yc) 22%, transparent); color: var(--on-yc); border: 1px solid color-mix(in srgb, var(--on-yc) 45%, transparent); }
-:root[data-theme] :is(#eis, #sd) .topic-count { position: relative; margin-right: 6.5rem; color: var(--on-yc); opacity: .9; }
-:root[data-theme] :is(#eis, #sd) > .topics-grid { padding: 0 1.25rem 1.5rem; }
+:root[data-theme] #life-skills > .section-header::before { content: 'LS'; }
+:root[data-theme] :is(#eis, #sd, #life-skills) .section-title { color: var(--on-yc); position: relative; }
+:root[data-theme] :is(#eis, #sd, #life-skills) .year-badge { background: color-mix(in srgb, var(--on-yc) 22%, transparent); color: var(--on-yc); border: 1px solid color-mix(in srgb, var(--on-yc) 45%, transparent); }
+:root[data-theme] :is(#eis, #sd, #life-skills) .topic-count { position: relative; margin-right: 6.5rem; color: var(--on-yc); opacity: .9; }
+:root[data-theme] :is(#eis, #sd, #life-skills) > .topics-grid { padding: 0 1.25rem 1.5rem; }
 @media (max-width: 640px) {
-  :root[data-theme] :is(#eis, #sd) > .section-header { padding: 1rem 1.1rem 1.1rem; flex-direction: column; align-items: flex-start; text-align: left; }
-  :root[data-theme] :is(#eis, #sd) .section-title { text-align: left; }
-  :root[data-theme] :is(#eis, #sd) > .topics-grid { padding: 0 .75rem 1.1rem; }
-  :root[data-theme] :is(#eis, #sd) .topic-count { margin-right: 0; }
-  :root[data-theme] #eis > .section-header::before, :root[data-theme] #sd > .section-header::before { font-size: 3.4rem; top: auto; bottom: -.35rem; translate: 0 0; }
+  :root[data-theme] :is(#eis, #sd, #life-skills) > .section-header { padding: 1rem 1.1rem 1.1rem; flex-direction: column; align-items: flex-start; text-align: left; }
+  :root[data-theme] :is(#eis, #sd, #life-skills) .section-title { text-align: left; }
+  :root[data-theme] :is(#eis, #sd, #life-skills) > .topics-grid { padding: 0 .75rem 1.1rem; }
+  :root[data-theme] :is(#eis, #sd, #life-skills) .topic-count { margin-right: 0; }
+  :root[data-theme] #eis > .section-header::before, :root[data-theme] #sd > .section-header::before, :root[data-theme] #life-skills > .section-header::before { font-size: 3.4rem; top: auto; bottom: -.35rem; translate: 0 0; }
 }
 
 /* Navigation: a divider between the groups, and a labelled header on each dropdown */
@@ -2942,6 +2945,12 @@ a.nav-item[href$="ls-apps-web.html"] { --tone-light-on-navy: #EDB88B; }
   :root[data-theme] .figure-canvas, :root[data-theme] .figure-canvas--still { padding-inline: .25rem; }
 }
 
+/* Contrast: text that fell just under 4.5:1 in the first build */
+:root[data-theme] .nav-subtitle { color: #A8B8CC; }
+:root[data-theme] :is(#eis, #sd, #life-skills) .section-sub { color: var(--on-yc, #fff); margin: .15rem 0 0; font-size: .95rem; }
+:root[data-theme="light"] :is(.back-to-top-link, .how-num, .res-card .chip, .res-links .chip, a.chip[href]) { color: #075E66; }
+:root[data-theme="light"] .pg-stamp { color: #166534; }
+
 /* ── Shared page frame ─────────────────────────────────────────
    One left edge and one right edge for the bar, hero, home sections, topic header, page and footer,
    and one bar height. This block is the same on the sister site (HSC Software Engineering Notes, in
@@ -2969,3 +2978,9 @@ a.nav-item[href$="ls-apps-web.html"] { --tone-light-on-navy: #EDB88B; }
   :root[data-theme] .nav-inner { display: grid; grid-template-columns: minmax(max-content, 1fr) auto minmax(max-content, 1fr); }
   :root[data-theme] .nav-actions { justify-self: end; }
 }
+
+/* Life Skills banner: the intro callout sits inside the block, so give it the grid's side padding */
+:root[data-theme] #life-skills > .callout { margin: 0 1.25rem 1.25rem; }
+@media (max-width: 640px) { :root[data-theme] #life-skills > .callout { margin: 0 .75rem 1rem; } }
+/* Small badges on the coloured banners: a darker chip in light mode so the white text passes contrast */
+:root[data-theme="light"] :is(#eis, #sd, #life-skills) .year-badge { background: rgba(0, 0, 0, .3); border-color: rgba(255, 255, 255, .55); font-size: .72rem; }
