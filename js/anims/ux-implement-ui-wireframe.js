@@ -5,7 +5,7 @@ HSCAnim.define('ux-implement-ui-wireframe', {
   still: true,
   title: 'Wireframe: a sign-up form for a games club',
   alt: 'Wireframe of a sign-up form for a school games club. The title is Games club sign-up. The label Name sits above an empty text box. The label Year level sits above a drop-down box that shows Choose a year and has a down arrow. A Send button sits below both boxes. Each label is above its box, and Send is below the boxes.',
-  layout: { size: [360, 310] },
+  layout: { size: [360, 310], minWidth: 360 },
   setup(s) {
     const ox = 20, oy = 20, W = 320, H = 270;
     const g = s.g(s.root, 'ux-form', { x: ox, y: oy });

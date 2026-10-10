@@ -6,7 +6,7 @@ HSCAnim.define('ux-information-architecture-storyboard', {
   title: 'Storyboard: a bottle being recycled, with the added drop frame',
   alt: 'Storyboard strip of six numbered frames showing a bottle being recycled. Frame 1: the student picks up an empty bottle. Frame 2: the student holds the bottle above the bin. Frame 3, shown with a dashed border and marked as added: the bottle drops into the bin. Frame 4: the bottle is inside the bin, with its top showing above the lid. Frame 5: the lid closes. Frame 6: done, the bottle is recycled, with a tick.',
   layout: { size: [720, 160], minWidth: 720 },
-  layouts: { tall: { size: [360, 330] } },
+  layouts: { tall: { size: [360, 330], minWidth: 360 } },
   setup(s) {
     const FW = 112, FH = 110;
     const frames = [

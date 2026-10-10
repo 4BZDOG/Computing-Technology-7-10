@@ -50,7 +50,7 @@
   <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
   <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
   <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
-  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/theme.css?v=f3d4e0b7" />
   <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
   <link rel="stylesheet" href="../css/labs.css?v=9bf5d06c" />
   <link rel="stylesheet" href="../css/pages/mechatronics.css?v=b15f629e" />
@@ -1219,7 +1219,7 @@ for distance in readings:
           <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-DPM-01)</em></p>
           <p class="syllabus-concept">📌 <em><strong>Validate</strong> programs using test cases and debug a range of errors</em></p>
 
-          <p>To <strong>validate</strong> a program is to check that it does what it should. You do this with <strong>test cases</strong>. A test case has an input (what the program receives), an expected output (what should happen) and a result (what actually happened). Write the expected output before you run the test.</p>
+          <p>To <strong>validate</strong> a program is to check that it does what it should, using <strong>test cases</strong>. A test case has an input (what the program receives), an expected output (what should happen) and a result (what actually happened). Write the expected output before you run the test.</p>
           <p>Test the edges of a rule, not just the middle. A <strong>boundary test</strong> uses a value just below a limit, the limit itself and a value just above it.</p>
           <p>Here are five test cases. The lid should open when the distance is less than 30 cm.</p>
           <div class="table-wrap"><table>
@@ -1232,11 +1232,11 @@ for distance in readings:
           <tr><td>PT5</td><td>-5</td><td>Keep closed and report a fault</td><td>Open</td><td>Fail</td></tr>
           </tbody>
           </table></div>
-          <p>PT5 fails. A distance cannot be negative, so -5 means something has gone wrong with the sensor or its data. The program opens the lid anyway. It runs without a crash, but its answer is wrong. That is a <strong>logic error</strong>.</p>
+          <p>PT5 fails. A distance cannot be negative, so -5 means the sensor or its data has gone wrong. The program opens the lid anyway. It does not crash, but its answer is wrong. That is a <strong>logic error</strong>.</p>
           <p><strong>Debugging</strong> means finding and fixing errors. Three common kinds are:</p>
           <ul>
           <li>a <strong>syntax error</strong>, where the code breaks Python’s grammar, such as a missing colon;</li>
-          <li>a <strong>logic error</strong>, where the code runs but the rule is wrong, such as using the wrong comparison sign;</li>
+          <li>a <strong>logic error</strong>, where the code runs but the rule is wrong, such as a wrong comparison sign;</li>
           <li>a <strong>runtime error</strong>, where the program crashes while it runs, such as trying to change the text “abc” into a number.</li>
           </ul>
           <p>The fix for PT5 is a check placed before the rule:</p>
@@ -1246,11 +1246,11 @@ for distance in readings:
         return False             # keep closed
     return distance &lt; threshold</code></pre></div>
           <p>Run all five tests again. Every test should pass.</p>
-          <div class="callout assessor"><strong>Show what you know</strong> For <em>Validate</em>, a strong answer lists test cases that include a boundary value and an invalid input. It writes each expected output before testing, and records what happened. A common slip is to test only easy values, such as 80 cm. Those tests pass, but they never check the edge.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For <em>Validate</em>, a strong answer lists test cases that include a boundary value and an invalid input, with each expected output written before testing. A common slip is to test only easy values, such as 80 cm. Those tests pass but never check the edge.</div>
           <div class="callout stretch"><strong>Years 9–10: go further</strong> Give each test a reason, such as “checks the boundary”. Keep a test log of passes and fails for each iteration. Does the number of failures fall over time? If not, what is the program missing?</div>
 
           <h3 id="try-bin-lid">Try the bin lid</h3>
-          <p>The tool below is a simulation of the bin lid. It has no hardware. It uses the same rule as this section, and it runs the five test cases from the table above against that rule. Move the hand, change the trigger distance, then see which tests pass.</p>
+          <p>The tool below simulates the bin lid with no hardware. It uses the same rule and runs the same five test cases. Move the hand, change the trigger distance, then see which tests pass.</p>
           <div data-lab="binlid" class="lab">
             <p>Without JavaScript this tool cannot run. The rule it checks is simple: the bin lid opens when the sensor reads less than 30 cm, and closes otherwise. The five test cases above, PT1 to PT5, check that rule. PT5 fails until a check for a negative distance is added.</p>
           </div>
@@ -1562,13 +1562,13 @@ for distance in readings:
     </nav>
   </footer>
 
-  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/glossary-data.js?v=815f3749"></script>
   <script src="../js/quizzes/mechatronics.js?v=0c878ea7"></script>
   <script src="../js/quiz.js?v=3e6185a0" defer></script>
   <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
   <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
-  <script src="../js/anim.js?v=01170645" defer></script>
-  <script src="../js/main.js?v=7136f5c2"></script>
+  <script src="../js/anim.js?v=64e85ab3" defer></script>
+  <script src="../js/main.js?v=bbc713b7"></script>
   <script src="../js/labs.js?v=aaf76492"></script>
   <script src="../js/pages/mechatronics.js?v=ba325f9f"></script>
   <!-- ═══════════════════════════════════════════════════════ -->

@@ -6,7 +6,7 @@ HSCAnim.define('tk-flowchart-club-check', {
   title: 'Flowchart: the club check',
   alt: 'Flowchart for the club check. START, then Input age. Decision: Age 13 or more? The Yes exit goes to an output parallelogram that says Show “You can join the club”. The No exit goes to an output parallelogram that says Show “Sorry, you need to be 13 or older”. Both outputs lead to END.',
   layout: { size: [560, 460], minWidth: 560 },
-  layouts: { tall: { size: [300, 430] } },
+  layouts: { tall: { size: [300, 430], minWidth: 300 } },
   setup(s) {
     const L = s.g(s.back);                       // connectors sit behind the shapes
     if (s.compact) {

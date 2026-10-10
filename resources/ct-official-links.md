@@ -105,3 +105,11 @@ Not external links. The resources page links to these internal pages: `topics/to
 | NSW Department of Education `/teaching-and-learning/technology-for-learning/cyber-safety`, `/student-wellbeing`, `/policy-library/policies/students-use-of-digital-devices-and-online-services` | 404 or redirect. | Not found at these paths. |
 | education.gov.au, acma.gov.au, infrastructure.gov.au | 000 at the time of checking. | Not needed. |
 | OAIC: privacy guidance for young people (`/privacy/privacy-guidance-for-young-people`) | 404. | Not found. |
+
+## Added 10 October 2026 (second pass)
+
+| Title | URL | Observed | Used on the resources page for |
+|---|---|---|---|
+| Kids Helpline | https://kidshelpline.com.au/ | 200 (title "Kids Helpline | Phone Counselling Service | 1800 55 1800") | Where a young person can get free support if something online worries them. |
+
+Not verifiable from the build environment, so deliberately left out: eSafety Commissioner (esafety.gov.au) and the Australian Cyber Security Centre (cyber.gov.au) time out or return no reply on every request (curl over HTTP/1.1 and HTTP/2, and a headless browser); Scamwatch and AIATSIS return 403 to automated requests. Add them by hand after opening each page in a normal browser.

@@ -7,7 +7,7 @@ HSCAnim.define('net-io-block-diagram', {
   alt: 'Block diagram of one homework file. Four boxes sit in a row, left to right: Input, Storage, Process and Output. Input is a laptop: a student uploads a homework file from it. A dotted network link joins the laptop to Storage, a school server that saves the file in the class folder. An arrow runs from Storage to Process, where the portal checks the file type and records the time it arrived. An arrow runs from Process to Output, the teacher’s screen, which shows the file as “Submitted”, with the time.',
   layouts: {
     wide: { size: [720, 262], minWidth: 720 },
-    tall: { size: [320, 830] }
+    tall: { size: [320, 830], minWidth: 320 }
   },
   setup(s) {
     const parts = [

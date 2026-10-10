@@ -7,7 +7,7 @@ HSCAnim.define('tk-schema-team-player', {
   title: 'Two linked tables: Team and Player',
   alt: 'Two linked tables. Team has three fields: TeamID, marked PK for primary key; TeamName; and Coach. Player has four fields: PlayerID, marked PK; PlayerName; Position; and TeamID, marked FK for foreign key. A line joins Team and Player at TeamID. The 1 is at the Team end and many is at the Player end, so one team has many players.',
   layout: { size: [540, 200], minWidth: 540 },
-  layouts: { tall: { size: [300, 316] } },
+  layouts: { tall: { size: [300, 316], minWidth: 300 } },
   setup(s) {
     const wide = !s.compact;
     const w = wide ? 190 : 200;

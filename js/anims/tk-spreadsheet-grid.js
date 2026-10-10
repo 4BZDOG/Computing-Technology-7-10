@@ -5,7 +5,7 @@ HSCAnim.define('tk-spreadsheet-grid', {
   still: true,
   title: 'Spreadsheet grid with cell C6 highlighted',
   alt: 'Spreadsheet grid. Column letters A, B and C run across the top, and row numbers 1 to 6 run down the side. Row 1 holds the headings Name, Team and Score. Row 2: Ava, Red, 14. Row 3: Ben, Blue, 9. Row 4: Chloe, Red, 17. Row 5: Dev, Green, 11. Row 6: Ella, Blue, 20. Cell C6, which holds 20, is highlighted.',
-  layout: { size: [300, 262] },
+  layout: { size: [300, 262], minWidth: 300 },
   setup(s) {
     const RH = 32, HH = 28, RW = 40, CW = 84;
     const X = c => RW + c * CW;                 // left edge of column c (0 = A)

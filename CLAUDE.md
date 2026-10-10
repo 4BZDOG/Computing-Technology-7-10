@@ -97,6 +97,9 @@ Enterprise Computing, Software Engineering and Computing Technology are one fami
 - **No external JS or CSS libraries and no CDNs.** Vanilla HTML/CSS/JS; the theme's custom properties so light and dark mode work; respect `prefers-reduced-motion`; usable at 375 px.
 - External links only to reputable, stable sources (NESA, NSW Department of Education, eSafety, OAIC, ASD/ACSC, legislation.gov.au, W3C, ABS, AIATSIS and similar); check each returns HTTP 200.
 
+## Shared kit: keep the three repos in step
+`js/labs.js`, `css/labs.css`, `js/minisql.js` and `css/minisql.css` are byte-identical in all three repos (check with `md5sum`); edit one, copy to the others, and run each repo's `scripts/site-chrome.py` and `scripts/check-site.py`. The glossary popover (`js/main.js`), the figure-label wrapping on phones and the focus-colour selectors in `css/theme.css` were fixed in all three at the same time. Differences kept on purpose in this repo: the minimum diagram text of 13 px (`js/anim.js`, `css/anim.css`), the narrower figure padding on phones, the Years 7–8 / 7–10 switch (`js/stage.js`), and the empty-glossary guard in the autolinker.
+
 ## Copyright
 Syllabus text is © NESA, used under NESA's licence for NSW teachers' non-commercial educational use; acknowledge NESA as the source and link to NESA's official copy: https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022 . Write examples, quizzes and prose originally.
 

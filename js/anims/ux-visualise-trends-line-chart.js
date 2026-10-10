@@ -6,7 +6,7 @@ HSCAnim.define('ux-visualise-trends-line-chart', {
   title: 'Line chart: juice sales for six weeks, with a week 5 outlier',
   alt: 'Line chart of juice sales for six weeks. The horizontal axis is labelled Week and runs from 1 to 6. The vertical axis is labelled Juice sales (number sold) and runs from 0 to 70. The points are 20, 22, 21, 24, 60 and 26. The points rise slowly from 20 to 26, so the line shows a slow upward trend. The week 5 point, at 60, is far above the rest and is labelled Outlier: week 5. A dashed straight trend line runs through the other five points, from about 20 at week 1 to about 26 at week 6, and is labelled Trend line.',
   layout: { size: [640, 340], minWidth: 640 },
-  layouts: { tall: { size: [360, 340] } },
+  layouts: { tall: { size: [360, 340], minWidth: 360 } },
   setup(s) {
     const compact = !!s.compact;
     const AX = compact ? 64 : 84, AX1 = compact ? 340 : 620;   // the value axis, and the right-hand end of the week axis

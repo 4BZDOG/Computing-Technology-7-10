@@ -1551,7 +1551,7 @@ window.HSC_GLOSSARY = [
 ],
 "def": "A template or checklist that gives a task a clear structure, so you know what to do next and in what order.",
 "example": "A planning sheet with boxes for the goal, the steps, the due dates, and who will help with each step.",
-"link": true
+"link": false
 },
 {
 "id": "term-screen-reader",
@@ -1773,7 +1773,7 @@ window.HSC_GLOSSARY = [
 ],
 "def": "Following an algorithm to check its logic and correctness. This may be done on paper, using a diagram, or mentally trying a sample of typical inputs to see what the outputs would be.",
 "example": "Writing down each variable’s value after every line of a short program, to see where the answer goes wrong.",
-"link": true
+"link": false
 },
 {
 "id": "term-trace-table",

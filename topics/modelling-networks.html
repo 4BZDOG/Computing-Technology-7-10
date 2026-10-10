@@ -50,7 +50,7 @@
   <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
   <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
   <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
-  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/theme.css?v=f3d4e0b7" />
   <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
   <link rel="stylesheet" href="../css/labs.css?v=9bf5d06c" />
   <link rel="stylesheet" href="../css/pages/modelling-networks.css?v=001bc4e2" />
@@ -362,13 +362,13 @@
           <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-COM-01)</em></p>
           <p class="syllabus-concept">📌 <em><strong>Specify</strong> the functional requirements of a networked solution, including stating the purpose of a solution, describing use cases and developing test cases of input and expected outputs</em></p>
 
-          <p>A <strong>functional requirement</strong> says what a solution must do. Each one is a clear statement that starts with “The system must”. Because you can test each one, it should be specific.</p>
-          <p>To specify functional requirements, you do four things:</p>
+          <p>A <strong>functional requirement</strong> says what a solution must do. Each one starts with “The system must” and is specific enough to test.</p>
+          <p>Specifying has four steps:</p>
           <ol>
-            <li><strong>State the purpose.</strong> Write one sentence that says why the solution exists.</li>
-            <li><strong>Describe a use case.</strong> This is a short story of one user doing one task, step by step.</li>
+            <li><strong>State the purpose.</strong> Write one sentence saying why the solution exists.</li>
+            <li><strong>Describe a use case.</strong> A short, step-by-step story of one user doing one task.</li>
             <li><strong>List the requirements.</strong> Number each one.</li>
-            <li><strong>Write test cases.</strong> Each test case has an input (what is typed or pressed) and an expected output (what should happen).</li>
+            <li><strong>Write test cases.</strong> Each has an input (what is typed or pressed) and an expected output (what should happen).</li>
           </ol>
           <div class="callout info"><strong>Worked example</strong> This continues the netball club problem.
             <p><strong>Purpose:</strong> to let the coordinator send one message to every family on the club list, so each family sees changes on their phone.</p>
@@ -380,7 +380,7 @@
               <li>FR3: The system must show a warning, and send nothing, if the message box is empty.</li>
             </ul>
           </div>
-          <p>Here are four test cases for these requirements.</p>
+          <p>Here are four test cases.</p>
           <div class="table-wrap"><table>
             <thead><tr><th>Test</th><th>Input</th><th>Expected output</th></tr></thead>
             <tbody>
@@ -390,9 +390,9 @@
               <tr><td>T4</td><td>Send “Training moves to 5 pm on Friday.” to a test list of two phones.</td><td>Both test phones show the same message, word for word.</td></tr>
             </tbody>
           </table></div>
-          <p>Write each expected output before you run the test. If you wait and then decide what should have happened, you may accept a wrong result just because it is the one you got.</p>
-          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer gives a purpose, a short use case and at least three numbered requirements that start with “must”. It also includes two or more test cases, each with an input and an expected output. A common slip is to write how the screen looks, such as “the screen should be bright”. That is a look-and-feel point, so it belongs in the non-functional requirements.</div>
-          <div class="callout stretch"><strong>Years 9–10: go further</strong> Test the edges of a rule. Suppose, as a made-up limit, a message can be up to 500 characters. Test with 1 character (should send), 500 characters (should send) and 501 characters (should show a warning and send nothing). These are <strong>boundary tests</strong>. Errors often happen at the edges of a rule, so these tests are worth the extra effort.</div>
+          <p>Write each expected output before you run the test. Otherwise you may accept a wrong result simply because you got it.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer gives a purpose, a short use case, at least three numbered “must” requirements and two or more test cases, each with an input and an expected output. A common slip is to describe how the screen looks, such as “the screen should be bright”. That is a look-and-feel point, so it belongs in the non-functional requirements.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Test the edges of a rule. Suppose, as a made-up limit, a message can be up to 500 characters. Test 1 character (should send), 500 characters (should send) and 501 characters (should show a warning and send nothing). These are <strong>boundary tests</strong>, and errors often happen at the edges.</div>
         </section>
 
         <hr class="divider" />
@@ -423,31 +423,31 @@
           <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> the social impacts and ethical and legal responsibilities in connecting people and systems</em></p>
           <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Social: online access to services, remote working, cyber bullying, or the filter bubble.</li><li>Ethical: black-hat and white-hat hacking, Digital Literacy codes of conduct, or protecting personally identifying information (PII).</li><li>Legal: reporting data breaches to users and regulators, anonymising data and disposal of PII.</li></ul>
 
-          <p>When people and systems connect, the effects reach beyond the technology. A solution can change how people spend their time, who they meet and how safe they feel. To <strong>evaluate</strong> these effects, sort them into social, ethical and legal groups.</p>
+          <p>When people and systems connect, the effects reach beyond the technology. To <strong>evaluate</strong> them, sort the effects into social, ethical and legal groups.</p>
           <h3>Social impacts</h3>
           <ul>
-            <li><strong>Online access to services.</strong> Some services are easier online. A person without internet access can be left out.</li>
-            <li><strong>Remote working.</strong> People can work from home. They may find it hard to switch off.</li>
-            <li><strong>Cyber bullying.</strong> A mean message sent to a group can be seen by many people, and it is hard to remove.</li>
+            <li><strong>Online access to services.</strong> A person without internet access can be left out when services move online.</li>
+            <li><strong>Remote working.</strong> People can work from home, but they may find it hard to switch off.</li>
+            <li><strong>Cyber bullying.</strong> A mean message sent to a group can reach many people and is hard to remove.</li>
             <li><strong>The filter bubble.</strong> Online services often show you more of what you already like, so you may see fewer different views.</li>
           </ul>
           <h3>Ethical responsibilities</h3>
           <ul>
-            <li><strong>Black-hat and white-hat hacking.</strong> A white-hat hacker tests systems with permission, so weak spots can be fixed. A black-hat hacker breaks in without permission.</li>
-            <li><strong>Digital Literacy codes of conduct.</strong> A code of conduct is a set of rules about how to behave. Schools and clubs often have one for online use.</li>
-            <li><strong>Protecting personally identifying information (PII).</strong> PII is information that can identify a person, such as a full name with a home address. Keep it private.</li>
+            <li><strong>Black-hat and white-hat hacking.</strong> A white-hat hacker tests systems with permission to fix weak spots. A black-hat hacker breaks in without permission.</li>
+            <li><strong>Digital Literacy codes of conduct.</strong> A code of conduct is a set of rules for behaviour. Schools and clubs often have one for online use.</li>
+            <li><strong>Protecting personally identifying information (PII).</strong> PII is information that can identify a person, such as a full name and home address. Keep it private.</li>
           </ul>
           <h3>Legal responsibilities</h3>
           <ul>
-            <li><strong>Reporting data breaches.</strong> A data breach happens when personal information is accessed, copied or lost without permission. In Australia, the Privacy Act 1988 (Cth) has a Notifiable Data Breaches scheme. Covered organisations must tell the Office of the Australian Information Commissioner (OAIC) and the people affected about breaches likely to cause serious harm.</li>
-            <li><strong>Anonymising data.</strong> This means removing or changing details so that a person cannot be identified.</li>
-            <li><strong>Disposal of PII.</strong> Under the Australian Privacy Principles, an organisation that no longer needs personal information must generally destroy it or de-identify it.</li>
+            <li><strong>Reporting data breaches.</strong> A data breach is when personal information is accessed, copied or lost without permission. Under the Notifiable Data Breaches scheme in the Privacy Act 1988 (Cth), covered organisations must tell the Office of the Australian Information Commissioner (OAIC) and the people affected about breaches likely to cause serious harm.</li>
+            <li><strong>Anonymising data.</strong> This means removing or changing details so a person cannot be identified.</li>
+            <li><strong>Disposal of PII.</strong> Under the Australian Privacy Principles, an organisation that no longer needs personal information must generally destroy or de-identify it.</li>
           </ul>
           <h3>How to evaluate</h3>
-          <p>Use criteria. Who is affected? Could someone be harmed? Is it fair? Does it follow the law? Can any harm be reduced? Give evidence for both sides, then finish with a clear judgement.</p>
-          <div class="callout info"><strong>Scenario</strong> The netball club wants a group chat for families. It is quick and reaches everyone. But members can see each other’s phone numbers, and a mean comment could spread. Judgement: a group chat is sensible, but only with clear rules, limits on who can see contact details, and removal of a person’s details when they leave.</div>
-          <div class="callout assessor"><strong>Show what you know</strong> For Evaluate, a strong answer uses clear criteria, gives points for and against, and ends with a judgement that has a reason. A common slip is to list impacts with no judgement, or to call a technology “bad” without evidence.</div>
-          <div class="callout stretch"><strong>Years 9–10: go further</strong> Not every organisation is covered by the Privacy Act. Some small businesses, for example, are not. Before you judge a club or business, check the OAIC’s guidance on who must follow the law. Then explain how a legal duty and an ethical duty might point in different directions.</div>
+          <p>Use criteria, such as who is affected, whether it is fair and whether it follows the law. Give evidence for both sides, then make a clear judgement.</p>
+          <div class="callout info"><strong>Scenario</strong> The netball club wants a group chat for families. It is quick, but members can see each other’s phone numbers, and a mean comment could spread. Judgement: a group chat is sensible, but only with clear rules and limits on who sees contact details.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Evaluate, a strong answer uses clear criteria, gives points for and against, and ends with a reasoned judgement. A common slip is to list impacts with no judgement.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Not every organisation is covered by the Privacy Act. Some small businesses are not. Check the OAIC’s guidance on who must follow the law. Then explain how a legal duty and an ethical duty might clash.</div>
         </section>
 
         <hr class="divider" />
@@ -574,13 +574,13 @@
           <div class="callout info"><strong>Worked example</strong> Use the home network graph from the last section.
             <ol>
               <li><strong>Find the degree of each node.</strong> Router R has three links (R–P, R–L and R–Pr), so its degree is 3. Phone P has two (R–P and P–T), so 2. Laptop L has two (R–L and L–T), so 2. Printer Pr has one (R–Pr), so 1. Tablet T has two (L–T and P–T), so 2.</li>
-              <li><strong>Check the total.</strong> Add the degrees: 3 + 2 + 2 + 1 + 2 = 10. There are five links, and each link has two ends. So 5 × 2 = 10. The check works.</li>
-              <li><strong>List the paths from the printer to the tablet.</strong> Route 1: Printer – Router – Laptop – Tablet, which uses 3 links. Route 2: Printer – Router – Phone – Tablet, which also uses 3 links.</li>
+              <li><strong>Check the total.</strong> Add the degrees: 3 + 2 + 2 + 1 + 2 = 10. Five links with two ends each give 5 × 2 = 10. The check works.</li>
+              <li><strong>List the paths from the printer to the tablet.</strong> Route 1: Printer – Router – Laptop – Tablet (3 links). Route 2: Printer – Router – Phone – Tablet (3 links).</li>
               <li><strong>Find the shortest path.</strong> Both routes use 3 links, so the shortest path length is 3, and there are two shortest paths.</li>
             </ol>
           </div>
-          <p>A high degree means a node is well connected. The router has the highest degree, so it is the most important node in this model. A degree of 1 means the node is at the end of a line. The printer’s only link goes through the router. If the router stops working, the printer is cut off.</p>
-          <p>Two paths from the printer to the tablet mean the data has a backup route. If the link from the router to the laptop breaks, data can still travel through the phone.</p>
+          <p>A high degree means a node is well connected, so the router, with the highest degree, is the most important node here. A degree of 1 means the node is at the end of a line. The printer’s only link goes through the router, so if the router fails, the printer is cut off.</p>
+          <p>Two paths mean the data has a backup route. If the router–laptop link breaks, data can still travel through the phone.</p>
           <figure class="figure">
             <figcaption class="figure-head">
               <p class="figure-kicker"><span class="figure-kind">Graph</span></p>
@@ -593,8 +593,8 @@
               <p class="figure-try"><strong>Try this</strong>Cover the laptop and its two links. Is there still a path from the printer to the tablet? Name it, and count its links.</p>
             </div>
           </figure>
-          <div class="callout assessor"><strong>Show what you know</strong> For Calculate, show the count for each node, check your total, and then explain what the numbers mean. A common slip is to count the node itself, or to forget that each link touches two nodes.</div>
-          <div class="callout stretch"><strong>Years 9–10: go further</strong> A node is a <strong>single point of failure</strong> if removing it splits the network into separate parts. Test the home network. If you remove the router, the printer is alone, so the router is a single point of failure. If you remove the phone, the other four nodes stay joined through the router and the laptop. Explain why the two answers differ, using the idea of paths.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Calculate, show each node’s count, check your total and explain what the numbers mean. A common slip is to forget that each link touches two nodes.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A node is a <strong>single point of failure</strong> if removing it splits the network into separate parts. If you remove the router, the printer is alone, so the router is a single point of failure. If you remove the phone, the other four nodes stay joined through the router and the laptop. Explain why the two answers differ, using paths.</div>
           <div data-lab="sociogram" class="lab">
             <p>Without JavaScript this tool cannot draw or change the network, but the example is simple. The made-up starting group has six people, A to F, and six friendships: A and B, A and C, B and D, C and D, D and E, and E and F. Counting links, D has three, F has one and the others have two. The shortest path from A to F uses four links, for example A, B, D, E, F.</p>
           </div>
@@ -1731,13 +1731,13 @@ print(check_score(450))   # Invalid: score must be from 0 to 100</code></pre></d
     </nav>
   </footer>
 
-  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/glossary-data.js?v=815f3749"></script>
   <script src="../js/quizzes/modelling-networks.js?v=03f60d4e"></script>
   <script src="../js/quiz.js?v=3e6185a0" defer></script>
   <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
   <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
-  <script src="../js/anim.js?v=01170645" defer></script>
-  <script src="../js/main.js?v=7136f5c2"></script>
+  <script src="../js/anim.js?v=64e85ab3" defer></script>
+  <script src="../js/main.js?v=bbc713b7"></script>
   <script src="../js/labs.js?v=aaf76492"></script>
   <script src="../js/pages/modelling-networks.js?v=9dd7fbde"></script>
   <!--═══════════════════════════════════════════════════════ -->

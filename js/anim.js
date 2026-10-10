@@ -670,7 +670,7 @@
 
     // Speech bubble pointing at (0, 0); the body sits above (or below with o.below).
     bubble(parent, o = {}) {
-      const size = o.size || 12.5;
+      const size = o.size || 13;
       const lines = String(o.text).split('\n');
       const w = o.w || this.measure(o.text, size, o.mono) + 26;
       const hh = lines.length * size * 1.3 + 16;
@@ -847,7 +847,7 @@
 
     // A small paper label sitting on a line.
     chip(parent, text, x, y, o = {}) {
-      const size = o.size || 12.5, lines = String(text).split('\n');
+      const size = o.size || 13, lines = String(text).split('\n');
       const w = this.measure(text, size) + 14, hh = lines.length * size * 1.25 + 8;
       const g = this.g(parent, 'pa-chip', { x, y });
       this.el('rect', { x: -w / 2, y: -hh / 2, width: w, height: hh, rx: Math.min(8, hh / 2), class: 'pa-chip-bg' }, g);

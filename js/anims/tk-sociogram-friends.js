@@ -6,7 +6,7 @@ HSCAnim.define('tk-sociogram-friends', {
   title: 'Sociogram: five friends',
   alt: 'Sociogram of five friends, drawn as circles joined by five straight lines: Ava to Ben, Ava to Chloe, Ben to Chloe, Chloe to Dev, and Dev to Ella. The path from Ava to Ella is highlighted: Ava, Chloe, Dev, Ella. It has 3 links.',
   layout: { size: [560, 330], minWidth: 560 },
-  layouts: { tall: { size: [300, 380] } },
+  layouts: { tall: { size: [300, 380], minWidth: 300 } },
   setup(s) {
     const P = s.compact
       ? { ava: [66, 50], ben: [66, 200], chloe: [196, 125], dev: [196, 250], ella: [246, 340] }

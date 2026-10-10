@@ -6,7 +6,7 @@ HSCAnim.define('tk-flowchart-symbols', {
   title: 'The five flowchart symbols',
   alt: 'Key to the five flowchart symbols, each with its name and what it does. Terminator: a shape with rounded ends, marked START. It starts or ends the flowchart. Process: a rectangle for one action or calculation. Decision: a diamond for a yes or no question, with both exits labelled Yes or No. Input or output: a parallelogram for data going in or coming out. Subprogram: a rectangle with a line down each side, for a named task done elsewhere.',
   layout: { size: [680, 180], minWidth: 680 },
-  layouts: { tall: { size: [300, 440] } },
+  layouts: { tall: { size: [300, 440], minWidth: 300 } },
   setup(s) {
     const KEY = [
       { name: 'Terminator', shape: 'terminator', text: 'START', w: 116, h: 40, use: 'Starts or ends\nthe flowchart' },

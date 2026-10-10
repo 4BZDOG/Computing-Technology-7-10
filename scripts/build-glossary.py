@@ -33,7 +33,7 @@ NO_AUTOLINK = {
     'term-database', 'term-digital-technologies', 'term-evaluate', 'term-function', 'term-hardware',
     'term-information', 'term-measure', 'term-model', 'term-node', 'term-producing', 'term-product',
     'term-project', 'term-protocols', 'term-visualisation',
-    'term-input', 'term-output', 'term-storage', 'term-object', 'term-feedback', 'term-loop', 'term-trend',
+    'term-trace', 'term-scaffold', 'term-input', 'term-output', 'term-storage', 'term-object', 'term-feedback', 'term-loop', 'term-trend',
     'term-class-object-oriented',   # "class" in the notes is usually a school class, so it is not linked
 }
 

@@ -2928,6 +2928,20 @@ a.nav-item[href$="ls-apps-web.html"] { --tone-light-on-navy: #EDB88B; }
   :root[data-theme] .nav-dropdown-btn .badge { display: none; }
 }
 
+/* Figure labels may wrap on a phone instead of being cut short ("Concept diagram" lost its end at 375 to 430px) */
+@media (max-width: 560px) {
+  .figure-kicker { flex-wrap: wrap; white-space: normal; }
+  .figure-kind { white-space: normal; overflow: visible; text-overflow: clip; }
+}
+
+/* Phone: give diagrams the room they were drawn for. The tall layouts of the diagrams are 264px wide, so the frames
+   around a figure use less padding below 480px (a 375px screen leaves 278px inside the canvas). */
+@media (max-width: 480px) {
+  :root[data-theme] .section-body-inner { padding-inline: .6rem; }
+  :root[data-theme] .figure { padding-inline: .6rem; }
+  :root[data-theme] .figure-canvas, :root[data-theme] .figure-canvas--still { padding-inline: .25rem; }
+}
+
 /* ── Shared page frame ─────────────────────────────────────────
    One left edge and one right edge for the bar, hero, home sections, topic header, page and footer,
    and one bar height. This block is the same on the sister site (HSC Software Engineering Notes, in
