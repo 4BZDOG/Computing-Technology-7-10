@@ -1,0 +1,7 @@
+/* Example Project: the canteen calculator's quantity boxes need a fixed width inside the lab's table.
+   Everything else comes from the shared lab kit (css/labs.css) and the theme tokens. */
+.lab-canteen input[type="number"] {
+  width: 5.5rem;
+  max-width: 100%;
+  font-variant-numeric: tabular-nums;
+}

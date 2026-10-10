@@ -1,0 +1,1073 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-focus="lsweb">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Skills: Developing Apps and Web Software | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-apps-web.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Life Skills: Developing Apps and Web Software | Computing Technology 7–10" />
+  <meta property="og:description" content="Easy-to-read notes on building apps and websites. Learn how they are put together, how to keep information safe, and how to test an app step by step." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-apps-web.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Life Skills: Developing Apps and Web Software | Computing Technology 7–10" />
+  <meta name="twitter:description" content="Easy-to-read notes on building apps and websites. Learn how they are put together, how to keep information safe, and how to test an app step by step." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Life Skills",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#life-skills"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Life Skills: Developing Apps and Web Software",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-apps-web.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="Easy-to-read notes on building apps and websites. Learn how they are put together, how to keep information safe, and how to test an app step by step." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#life-skills">Life Skills</a> <span>›</span>
+        <span>Life Skills: Developing Apps and Web Software</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><h1>Life Skills: Developing Apps and Web Software</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        This topic is about <strong>building apps and websites</strong> that people can use. You will learn how they are put together and how to <strong>test</strong> them.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill core">Life Skills</span>
+        <span class="meta-pill">Stages 4 and 5 · Life Skills</span>
+        <span class="meta-pill">Outcomes: CTLS (10 outcomes)</span>
+      </div>
+      <div class="topic-actions"><a class="topic-start" data-start href="#apps-everyday">Start learning <span aria-hidden="true">→</span></a><a class="topic-map-link" href="https://github.com/4BZDOG/Computing-Technology-7-10/blob/main/resources/Syllabus-Mapping.md" target="_blank" rel="noopener">Syllabus mapping ↗</a></div>
+      <div class="topic-viz" role="img" aria-label="A browser window with a page layout wireframe on the left and HTML code with tags on the right."><svg viewBox="0 0 560 340" role="presentation" focusable="false"><rect class="tv-panel" x=".5" y=".5" width="559" height="339" rx="10"/><circle class="tv-dim" cx="22" cy="20" r="4"/><circle class="tv-dim" cx="36" cy="20" r="4"/><circle class="tv-dim" cx="50" cy="20" r="4"/><text class="tv-text" x="68" y="24">apps-web / browser</text><circle class="tv-fill" cx="538" cy="20" r="3.5"/><line class="tv-grid" x1="0" y1="40" x2="560" y2="40"/><rect class="tv-inset" x="24" y="56" width="300" height="272" rx="6"/><rect class="tv-soft" x="36" y="68" width="276" height="20" rx="10"/><text class="tv-text" x="50" y="81">index.html</text><rect class="tv-soft2" x="36" y="98" width="276" height="22" rx="4"/><circle class="tv-fill" cx="50" cy="109" r="5"/><rect class="tv-dim" x="210" y="104" width="22" height="8" rx="2"/><rect class="tv-dim" x="238" y="104" width="22" height="8" rx="2"/><rect class="tv-dim" x="266" y="104" width="22" height="8" rx="2"/><rect class="tv-soft" x="36" y="128" width="276" height="78" rx="5"/><rect class="tv-fill" x="50" y="144" width="132" height="12" rx="3"/><rect class="tv-dim" x="50" y="164" width="200" height="6" rx="3"/><rect class="tv-dim" x="50" y="176" width="150" height="6" rx="3"/><rect class="tv-fill" x="50" y="186" width="60" height="14" rx="7"/><polygon class="tv-amber" points="96,190 96,206 100,202 104,210 107,208 103,200 109,200"/><rect class="tv-card" x="36" y="218" width="130" height="84" rx="5"/><rect class="tv-fill" x="36" y="218" width="130" height="3" rx="1.5"/><rect class="tv-dim" x="46" y="232" width="96" height="6" rx="3"/><rect class="tv-dim" x="46" y="244" width="70" height="6" rx="3"/><rect class="tv-soft2" x="46" y="262" width="110" height="24" rx="3"/><rect class="tv-card" x="182" y="218" width="130" height="84" rx="5"/><rect class="tv-fill" x="182" y="218" width="130" height="3" rx="1.5"/><rect class="tv-dim" x="192" y="232" width="96" height="6" rx="3"/><rect class="tv-dim" x="192" y="244" width="70" height="6" rx="3"/><rect class="tv-soft2" x="192" y="262" width="110" height="24" rx="3"/><rect class="tv-dim" x="36" y="312" width="276" height="10" rx="3"/><rect class="tv-inset" x="340" y="56" width="196" height="272" rx="6"/><text class="tv-text" x="356" y="77">HTML</text><text class="tv-code" x="356" y="104"><tspan class="kw">&lt;html&gt;</tspan></text><text class="tv-code" x="368" y="126"><tspan class="kw">&lt;body&gt;</tspan></text><text class="tv-code" x="380" y="148"><tspan class="kw">&lt;h1&gt;</tspan>Welcome<tspan class="kw">&lt;/h1&gt;</tspan></text><text class="tv-code" x="380" y="170"><tspan class="kw">&lt;p&gt;</tspan>Tap a card<tspan class="kw">&lt;/p&gt;</tspan></text><text class="tv-code" x="380" y="192"><tspan class="kw">&lt;a href="#"&gt;</tspan>Play<tspan class="kw">&lt;/a&gt;</tspan></text><text class="tv-code" x="368" y="214"><tspan class="kw">&lt;/body&gt;</tspan></text><text class="tv-code" x="356" y="236"><tspan class="kw">&lt;/html&gt;</tspan></text><text class="tv-text" x="356" y="268">TAGS</text><rect class="tv-fill" x="356" y="276" width="44" height="20" rx="10"/><text class="tv-text ink" x="378" y="290" text-anchor="middle">h1</text><rect class="tv-fill" x="408" y="276" width="44" height="20" rx="10"/><text class="tv-text ink" x="430" y="290" text-anchor="middle">p</text><rect class="tv-fill" x="460" y="276" width="44" height="20" rx="10"/><text class="tv-text ink" x="482" y="290" text-anchor="middle">a</text></svg></div>
+      <div class="topic-stats"><div class="topic-stat"><span class="topic-stat-num">39</span><span class="topic-stat-label">Dot points</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Parts</span></div><div class="topic-stat"><span class="topic-stat-num">2</span><span class="topic-stat-label">Stages</span></div><div class="topic-stat"><span class="topic-stat-num">10</span><span class="topic-stat-label">Outcomes</span></div></div>
+      <nav class="topic-parts" aria-label="Parts of this focus area"><a class="topic-part" href="#apps-everyday" data-sections="apps-everyday,key-elements,ux-features,label-controls,personal-data,security-features,app-logic,programming-languages,app-jobs,industries"><span class="topic-part-num">Part 1</span><span class="topic-part-name">Identifying and defining</span><span class="topic-part-count">10 dot points →</span></a><a class="topic-part" href="#plan-project" data-sections="plan-project,innovation-timeline,changing-needs,app-impacts,safety-security,interface-layout,user-needs,compare-ui-ux,responsive-design,app-specs,agile-tools,gui-display-areas"><span class="topic-part-num">Part 2</span><span class="topic-part-name">Researching and planning</span><span class="topic-part-count">12 dot points →</span></a><a class="topic-part" href="#manage-time" data-sections="manage-time,ipo-decisions,web-prototypes,modify-code,build-interface,object-properties,fix-code-errors,design-gui,help-tags,password-rules"><span class="topic-part-num">Part 3</span><span class="topic-part-name">Producing and implementing</span><span class="topic-part-count">10 dot points →</span></a><a class="topic-part" href="#test-criteria" data-sections="test-criteria,reflect-changes,test-effectiveness,test-functions,testing-issues,test-data,ethics-cyber"><span class="topic-part-num">Part 4</span><span class="topic-part-name">Testing and evaluating</span><span class="topic-part-count">7 dot points →</span></a></nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Part 1 — Identifying and defining</li>
+        <li><a href="#apps-everyday"><span class="toc-num">1</span>Apps and Websites in Daily Life</a></li>
+        <li><a href="#key-elements"><span class="toc-num">2</span>Key Parts of an App or Website</a></li>
+        <li><a href="#ux-features"><span class="toc-num">3</span>Features of a Good User Experience</a></li>
+        <li><a href="#label-controls"><span class="toc-num">4</span>Buttons and Controls on Screen</a></li>
+        <li><a href="#personal-data"><span class="toc-num">5</span>Keeping Personal Data Safe</a></li>
+        <li><a href="#security-features"><span class="toc-num">6</span>Security Features on Websites</a></li>
+        <li><a href="#app-logic"><span class="toc-num">7</span>Sequence, Choices and Repeats</a></li>
+        <li><a href="#programming-languages"><span class="toc-num">8</span>Common Programming Languages</a></li>
+        <li><a href="#app-jobs"><span class="toc-num">9</span>Jobs in App and Web Development</a></li>
+        <li><a href="#industries"><span class="toc-num">10</span>Industries that Use Apps and Websites</a></li>
+        <li class="sidebar-label">Part 2 — Researching and planning</li>
+        <li><a href="#plan-project"><span class="toc-num">11</span>Planning and Managing an App Project</a></li>
+        <li><a href="#innovation-timeline"><span class="toc-num">12</span>Timeline of App and Web Innovations</a></li>
+        <li><a href="#changing-needs"><span class="toc-num">13</span>How Changing Needs Shape Apps</a></li>
+        <li><a href="#app-impacts"><span class="toc-num">14</span>Ethical and Social Impacts of Apps</a></li>
+        <li><a href="#safety-security"><span class="toc-num">15</span>Safety and Security in Building Apps</a></li>
+        <li><a href="#interface-layout"><span class="toc-num">16</span>Screen Layout and Interactive Parts</a></li>
+        <li><a href="#user-needs"><span class="toc-num">17</span>What Users Need and Want</a></li>
+        <li><a href="#compare-ui-ux"><span class="toc-num">18</span>Comparing UI and UX Features</a></li>
+        <li><a href="#responsive-design"><span class="toc-num">19</span>Responsive Design for Any Screen</a></li>
+        <li><a href="#app-specs"><span class="toc-num">20</span>Design Specifications for an App</a></li>
+        <li><a href="#agile-tools"><span class="toc-num">21</span>Agile Tools for Planning Projects</a></li>
+        <li><a href="#gui-display-areas"><span class="toc-num">22</span>GUI Display Areas and User Experience</a></li>
+        <li class="sidebar-label">Part 3 — Producing and implementing</li>
+        <li><a href="#manage-time"><span class="toc-num">23</span>Managing Time and Resources</a></li>
+        <li><a href="#ipo-decisions"><span class="toc-num">24</span>Input, Process, Output and Decisions</a></li>
+        <li><a href="#web-prototypes"><span class="toc-num">25</span>Prototypes for Ideas and Features</a></li>
+        <li><a href="#modify-code"><span class="toc-num">26</span>Changing Code and Seeing Results</a></li>
+        <li><a href="#build-interface"><span class="toc-num">27</span>Building an Interface for a User</a></li>
+        <li><a href="#object-properties"><span class="toc-num">28</span>Changing Properties of Objects</a></li>
+        <li><a href="#fix-code-errors"><span class="toc-num">29</span>Finding and Fixing Code Errors</a></li>
+        <li><a href="#design-gui"><span class="toc-num">30</span>Designing GUI Display Areas</a></li>
+        <li><a href="#help-tags"><span class="toc-num">31</span>Accessible Help Tips and Pop-Ups</a></li>
+        <li><a href="#password-rules"><span class="toc-num">32</span>Designing Password Rules in an App</a></li>
+        <li class="sidebar-label">Part 4 — Testing and evaluating</li>
+        <li><a href="#test-criteria"><span class="toc-num">33</span>Writing Criteria to Test an App</a></li>
+        <li><a href="#reflect-changes"><span class="toc-num">34</span>How App Use Has Changed</a></li>
+        <li><a href="#test-effectiveness"><span class="toc-num">35</span>Testing an App Against Criteria</a></li>
+        <li><a href="#test-functions"><span class="toc-num">36</span>Does the App Work as Planned?</a></li>
+        <li><a href="#testing-issues"><span class="toc-num">37</span>Problems Found When Testing</a></li>
+        <li><a href="#test-data"><span class="toc-num">38</span>Using Test Data to Check Code</a></li>
+        <li><a href="#ethics-cyber"><span class="toc-num">39</span>Ethics and Cybersecurity of Apps</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="core topic-breakout" aria-label="Topic introduction">
+          <span class="breakout-label">Why this matters now</span>
+          <p>Apps and websites help you every day. You might use a music app or a school website. Someone planned, built and tested each one.</p>
+          <p>After this page, you will know how apps are put together. You will also know how to keep your information safe. You will be able to test an app step by step.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you learn</span> Which app would you most like to build, and who would use it?</p>
+        </aside>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  IDENTIFYING AND DEFINING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 1</span>
+          <span class="part-name">Identifying and defining</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about what apps and websites are. It also looks at how they keep your information safe.</p>
+          <p class="breakout-question">Which apps did you use today?</p>
+        </aside>
+
+        <section id="apps-everyday">
+          <h2 class="syllabus-phase">Apps and Websites in Daily Life</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> apps and web software that are used in everyday life</em></p>
+
+          <p>An <strong>app</strong> is a program you open on a phone, tablet or computer.</p>
+          <p><strong>Web software</strong> runs in a web browser, on a website.</p>
+          <p>You use apps and web software every day. Here are some examples.</p>
+          <ul>
+          <li>A music app plays songs.</li>
+          <li>A weather app shows if it will rain.</li>
+          <li>A school website shows class news.</li>
+          <li>A map app shows the way to a park.</li>
+          </ul>
+          <p>Think about your morning. Which apps did you use before school?</p>
+          <div class="callout tip"><strong>Try this</strong> Ask a teacher to help you find the apps.<ol><li>Find the app icons on the screen.</li><li>Point to three apps that you use often.</li><li>Say what each app helps you do.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="key-elements">
+          <h2 class="syllabus-phase">Key Parts of an App or Website</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> key app and web software elements and functions</em></p>
+
+          <p>Every app and website has <strong>elements</strong>. An element is one part of the screen.</p>
+          <p>Each element has a job, called its <strong>function</strong>.</p>
+          <p>Here are four common elements:</p>
+          <ul>
+          <li>A <strong>menu</strong> shows a list of choices.</li>
+          <li>A <strong>button</strong> starts an action. A “Send” button sends a message.</li>
+          <li>A <strong>text box</strong> is where you type words or numbers.</li>
+          <li>An <strong>image</strong> shows a picture.</li>
+          </ul>
+          <div class="callout tip"><strong>Try this</strong> Use sticky notes or paper squares. Draw, point or say instead of writing.<ol><li>Look at a simple app with a teacher.</li><li>Put one note on each menu, button, text box or picture.</li><li>Write one word on each note that says its job.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="ux-features">
+          <h2 class="syllabus-phase">Features of a Good User Experience</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> various features of user experience (UX)</em></p>
+
+          <p><strong>User experience</strong> (UX) is how a person feels when using an app. Good UX makes an app easy and pleasant to use.</p>
+          <p>Some features of good UX are:</p>
+          <ul>
+          <li><strong>Clear labels</strong>, so you know what each button does.</li>
+          <li><strong>Quick steps</strong>, so you do not get lost.</li>
+          <li><strong>Feedback</strong>, such as a message that says “Saved”.</li>
+          <li><strong>Large text</strong> and buttons that are easy to see.</li>
+          </ul>
+          <p>Example: a game shows a big <strong>Start</strong> button. It is easy to find, so a player starts quickly.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a phone or a picture of an app screen.<ol><li>Point to one button that is easy to see.</li><li>Point to one word that tells you what it does.</li><li>Say one thing that would make the app easier to use.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="label-controls">
+          <h2 class="syllabus-phase">Buttons and Controls on Screen</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Label</strong> specific controls in a user interface (UI)</em></p>
+
+          <p>A <strong>user interface</strong> (UI) is the part of an app you see. You also tap, click or type on it.</p>
+          <p>A <strong>control</strong> is a part you use to do something. To <strong>label</strong> a control means to name it.</p>
+          <p>Common controls include:</p>
+          <ul>
+          <li>A <strong>button</strong>, which you tap.</li>
+          <li>A <strong>slider</strong>, which you drag to change a number, such as volume.</li>
+          <li>A <strong>tick box</strong>, which you tick to choose an option.</li>
+          </ul>
+          <p>Example: music apps often have Play, Volume and Next controls.</p>
+          <div class="callout tip"><strong>Try this</strong> Draw a simple phone screen on paper.<ol><li>Draw a button, a slider and a tick box.</li><li>Write a label beside each one, such as “Play”.</li><li>Point to each label and say what the control does.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="personal-data">
+          <h2 class="syllabus-phase">Keeping Personal Data Safe</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Respond</strong> appropriately to security concerns around the use and storage of personal data on websites, apps and web software, including acceptance of permissions</em></p>
+
+          <p><strong>Personal data</strong> is information about you. It can be your name, your school or your photos.</p>
+          <p>An app may ask for <strong>permission</strong> to use part of your device. For example, it may ask to use your location.</p>
+          <p>Stop before you tap “Allow”. Ask yourself: does the app need this to work?</p>
+          <p>Never share your password. Never give your home address to a stranger online.</p>
+          <p>Tell a trusted adult if anything online worries you.</p>
+          <div class="callout tip"><strong>Try this</strong> Use picture cards or a teacher’s example screen. Ask someone to read it aloud.<ol><li>Read the permission message with a teacher.</li><li>Ask: does this app need this to work?</li><li>If you are not sure, choose not to allow it. Then tell a trusted adult.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="security-features">
+          <h2 class="syllabus-phase">Security Features on Websites</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> the security protocols on existing websites, apps and/or web software</em></p>
+
+          <p>A <strong>security protocol</strong> is a set of rules that keeps information safe. It works while information moves between your device and a website.</p>
+          <p>Look at the start of a web address. If it begins with <strong>https</strong>, the information is protected while it moves. It does not prove that a website is safe or honest.</p>
+          <p>Many browsers also show a padlock symbol. Where it appears depends on the browser.</p>
+          <p>Many sites also ask for a <strong>password</strong>. A password is a secret word that helps show who you are.</p>
+          <div class="callout tip"><strong>Try this</strong> Open a well-known website with a teacher.<ol><li>Look at the start of the web address. Is it https?</li><li>Look for a padlock symbol near the address bar.</li><li>Say what you found to a teacher.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="app-logic">
+          <h2 class="syllabus-phase">Sequence, Choices and Repeats</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> how sequences, branching and iteration are used to represent logic in an app or in web development environments</em></p>
+
+          <p><strong>Logic</strong> is the order of steps and the choices an app makes. Three ideas show logic: sequence, branching and iteration.</p>
+          <p><strong>Sequence</strong> means steps happen in order. Making a sandwich is a sequence: bread, filling, bread.</p>
+          <p><strong>Branching</strong> means choosing one path. For example: if it rains, take an umbrella, else wear a hat.</p>
+          <p><strong>Iteration</strong> means repeating steps. Clapping three times is an example.</p>
+          <p>Code uses the same ideas. This example shows each one:</p>
+          <div class="code-block"><pre><code class="language-python"># Sequence: steps run in order
+print("Get bread")
+print("Add filling")
+
+# Branching: choose one path
+hungry = True
+if hungry:
+    print("Eat a snack")
+else:
+    print("Keep playing")
+
+# Iteration: repeat a step three times
+for count in range(3):
+    print("Clap")</code></pre></div>
+          <div class="callout tip"><strong>Try this</strong> Use cards with pictures or words.<ol><li>Put three cards in order to make a sandwich.</li><li>Add a choice card. If you want cheese, add it.</li><li>Put a clap card in the row and repeat it three times.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="programming-languages">
+          <h2 class="syllabus-phase">Common Programming Languages</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> common app and web software programming languages</em></p>
+
+          <p>A <strong>programming language</strong> is a set of words and rules. Programmers use it to tell a computer what to do.</p>
+          <p>Here are some common languages and their jobs:</p>
+          <ul>
+          <li><strong>HTML</strong> builds the parts of a web page, such as a button.</li>
+          <li><strong>CSS</strong> sets how a web page looks, such as its colours.</li>
+          <li><strong>JavaScript</strong> makes a web page react when you click.</li>
+          <li><strong>Python</strong> is used for many tasks. Many people learn coding with it.</li>
+          </ul>
+          <p>Here is a tiny HTML example. It makes one button on a web page:</p>
+          <div class="code-block"><pre><code class="language-html">&lt;!-- HTML: one button --&gt;
+&lt;button&gt;Start&lt;/button&gt;</code></pre></div>
+          <div class="callout tip"><strong>Try this</strong> Use a picture or a web page with a teacher.<ol><li>Write HTML, CSS and JavaScript in a list.</li><li>Write one job beside each language.</li><li>Draw one example of each job.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="app-jobs">
+          <h2 class="syllabus-phase">Jobs in App and Web Development</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> roles associated with app and web software development in the workplace</em></p>
+
+          <p>A <strong>role</strong> is a job that a person does. Many people work together to build an app or website.</p>
+          <p>Here are some roles:</p>
+          <ul>
+          <li><strong>App developer</strong> writes the code that makes the app work.</li>
+          <li><strong>Web designer</strong> plans how a website looks and is laid out.</li>
+          <li><strong>UX designer</strong> plans how easy and pleasant an app is to use.</li>
+          <li><strong>Tester</strong> checks the app and reports any problems.</li>
+          </ul>
+          <p>Each role needs different skills. For example, a tester needs careful checking.</p>
+          <div class="callout tip"><strong>Try this</strong> Use picture cards of each job.<ol><li>Pick one role from the list.</li><li>Act out or draw one thing that person does.</li><li>Say one skill that person needs.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="industries">
+          <h2 class="syllabus-phase">Industries that Use Apps and Websites</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> industries that have embedded the use and promotion of apps and web software</em></p>
+
+          <p>An <strong>industry</strong> is a type of business or service. Many industries use apps and websites every day.</p>
+          <p>Here are some examples:</p>
+          <ul>
+          <li>Shops use websites to show products and take orders.</li>
+          <li>Banks often have apps so people can check their money.</li>
+          <li>Schools use websites to share class news.</li>
+          <li>Some bus services use apps to show timetables.</li>
+          </ul>
+          <p>Sport clubs, hospitals and libraries use apps too.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper or a device, with a teacher.<ol><li>Write the name of one place you visit.</li><li>Write one app or website that place uses.</li><li>Say how the app helps the people who go there.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Point to an app on a picture and say what it does. Draw one screen for an app you know. Say one industry that uses apps, and why.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsw-1"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  RESEARCHING AND PLANNING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 2</span>
+          <span class="part-name">Researching and planning</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about planning before you build. You find out what people need and plan each step.</p>
+          <p class="breakout-question">What do you plan before you start a task?</p>
+        </aside>
+
+        <section id="plan-project">
+          <h2 class="syllabus-phase">Planning and Managing an App Project</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> a scaffold to plan and manage projects individually and/or collaboratively</em></p>
+
+          <p>A <strong>scaffold</strong> is a planning template with boxes to fill in. It helps you plan a project step by step.</p>
+          <p>A project plan lists each <strong>task</strong>. A task is one job to do. Next to each task, write who will do it. Add a due date too.</p>
+          <p>If you work with others, share the plan. Everyone can then tick off their own tasks.</p>
+          <div class="callout tip"><strong>Try this</strong> Plan a small project, such as packing a sports bag. Draw, point or say instead of writing.<ol><li>Write three tasks on paper, one on each line.</li><li>Next to each task, write your name.</li><li>Tick each task when it is done.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="innovation-timeline">
+          <h2 class="syllabus-phase">Timeline of App and Web Innovations</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01, CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Participate</strong> in developing a timeline of app and web software innovations based on user/industry adoption</em></p>
+
+          <p>A <strong>timeline</strong> shows events in the order they happened. An <strong>innovation</strong> is a new idea or tool. It can change how people do things.</p>
+          <p>Adoption means many people start using a new idea. A new app might start with a few users.</p>
+          <p>Early phones mostly made calls and sent texts. Later phones added cameras, maps and apps.</p>
+          <p>Check any dates in a library book or a school website.</p>
+          <div class="callout tip"><strong>Try this</strong> Use sticky notes and a long strip of paper. Draw, point or say instead of writing.<ol><li>Write one event on each note, such as a new phone feature.</li><li>Put the notes in order, from oldest to newest.</li><li>Ask a teacher which events many people used.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="changing-needs">
+          <h2 class="syllabus-phase">How Changing Needs Shape Apps</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> how the changing needs of society have influenced the development and use of apps and web software</em></p>
+
+          <p><strong>Society</strong> means the people and communities around us. Their needs can change over time.</p>
+          <p>When families are far apart, video call apps help. The need came first. The app was built to meet it.</p>
+          <p>Older people may want bigger text and simple buttons. So app designers make screens easier to read.</p>
+          <div class="callout tip"><strong>Try this</strong> Talk about this with a partner.<ol><li>Name one need, such as keeping in touch with family.</li><li>Name one app that helps with that need.</li><li>Say one change that would help a new need.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="app-impacts">
+          <h2 class="syllabus-phase">Ethical and Social Impacts of Apps</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01, CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> the ethical and social impacts of apps and web software</em></p>
+
+          <p>An <strong>impact</strong> is an effect on people. An app can have good effects and harmful ones.</p>
+          <p>An <strong>ethical</strong> impact asks: is it fair, kind and honest? A <strong>social</strong> impact changes how people live and work together.</p>
+          <ul>
+          <li><strong>Good</strong>: an app can help people keep in touch.</li>
+          <li><strong>Harm</strong>: mean messages online can hurt people. This is called cyberbullying.</li>
+          <li><strong>Harm</strong>: screens can take time away from sleep and play.</li>
+          </ul>
+          <p>Some stories and art belong to the communities they come from. Ask before you use them.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a two-column chart on paper.<ol><li>Write Good on the left and Not good on the right.</li><li>Write one app impact in each column.</li><li>Tell a trusted adult which impact worries you most.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="safety-security">
+          <h2 class="syllabus-phase">Safety and Security in Building Apps</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> safety and security considerations when developing apps and web software</em></p>
+
+          <p><strong>Safety</strong> means users are not harmed. <strong>Security</strong> means their information is kept private.</p>
+          <p>Before you share an app, ask:</p>
+          <ul>
+          <li>Does it ask for personal data we really need?</li>
+          <li>Can a stranger see the data?</li>
+          <li>Is the password rule strong enough?</li>
+          <li>Who can help if something goes wrong?</li>
+          </ul>
+          <p>Keep a note of each question and its answer. This helps the team fix problems early.</p>
+          <div class="callout tip"><strong>Try this</strong> Use the four questions on a simple app you know.<ol><li>Answer each question yes or no.</li><li>Circle any question where the answer is a worry.</li><li>Show your answers to a teacher.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="interface-layout">
+          <h2 class="syllabus-phase">Screen Layout and Interactive Parts</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> app and web software interface layout, including interactivity and functional elements</em></p>
+
+          <p>The <strong>layout</strong> is how the parts of a screen are arranged. <strong>Interactivity</strong> means the screen responds when you tap, click or type.</p>
+          <p>A common layout has:</p>
+          <ul>
+          <li>a header at the top, with the app name</li>
+          <li>a menu to move between pages</li>
+          <li>a main area in the middle, with the content</li>
+          <li>a footer at the bottom, with extra links</li>
+          </ul>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Wireframe</span></p>
+              <h4 class="figure-title">A phone screen with four areas</h4>
+              <p class="figure-lead">A plain sketch of one phone screen, with four areas labelled.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ls-phone-screen-areas"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The header sits at the top, with the app name.</li><li>The menu is at the side, to move between pages.</li><li>The main area in the middle holds the content.</li><li>The footer at the bottom holds extra links.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Point to each area and say what belongs in it.</p>
+            </div>
+          </figure>
+          <p><strong>Functional elements</strong> are parts that do a job. Buttons, forms and scroll bars are examples.</p>
+          <div class="callout tip"><strong>Try this</strong> Draw a phone screen on paper.<ol><li>Draw a box at the top and write “Header”.</li><li>Draw a side menu and a main area in the middle.</li><li>Draw three buttons in the main area. Label each one.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="user-needs">
+          <h2 class="syllabus-phase">What Users Need and Want</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> a user’s preferences, needs and wants when accessing/using an app or web software</em></p>
+
+          <p>A <strong>user</strong> is the person who uses an app. Users have needs, wants and preferences.</p>
+          <p>A <strong>need</strong> is something a user must have. For example, a person with low vision may need large text.</p>
+          <p>A <strong>want</strong> is something nice to have. A <strong>preference</strong> is what a user likes, such as a favourite colour.</p>
+          <p>You can find out by asking good questions. Ask about needs and wants, not private details.</p>
+          <div class="callout tip"><strong>Try this</strong> Ask a friend three questions, with a teacher nearby.<ol><li>What app do you use most?</li><li>What is hard to use?</li><li>What one thing would you change?</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="compare-ui-ux">
+          <h2 class="syllabus-phase">Comparing UI and UX Features</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Compare</strong> features of UI and UX on apps and web software</em></p>
+
+          <p>The <strong>UI</strong> is what you see and touch. Examples are buttons, colours and text styles.</p>
+          <p>The <strong>UX</strong> is how the app feels to use. Is it easy, quick and helpful?</p>
+          <p>To compare, say how two things are alike and different. Both affect the user. UI is the look. UX is the feel.</p>
+          <p>A large Play button is UI. Finding it quickly is part of UX.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a picture of a phone app screen.<ol><li>Circle three parts you see, such as buttons.</li><li>Write one word that describes how the app feels, such as easy.</li><li>Say one way the look and the feel are alike.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="responsive-design">
+          <h2 class="syllabus-phase">Responsive Design for Any Screen</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> responsive app and web design and its significance for UX</em></p>
+
+          <p><strong>Responsive design</strong> means the screen layout changes to fit the device. A phone, a tablet and a computer have different screen sizes.</p>
+          <p>On a computer, a menu may sit across the top. On a phone, it may shrink into a small button.</p>
+          <p>Why does it matter? A responsive app is easy to use on any screen. That makes the user experience better.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a phone and a computer, with a teacher.<ol><li>Open the same simple website on both.</li><li>Find one part that moved or changed.</li><li>Say if the change made it easier to use.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="app-specs">
+          <h2 class="syllabus-phase">Design Specifications for an App</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01, CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Participate</strong> in developing design specifications for an app or web software project</em></p>
+
+          <p>A <strong>design specification</strong> is a list of what an app must do. It also says how the app should look. It tells the builders what to make.</p>
+          <p>Here is a short example for a packing app:</p>
+          <ul>
+          <li>The app shows a list of items.</li>
+          <li>A user can tick an item when it is packed.</li>
+          <li>The text is large and the buttons are easy to tap.</li>
+          </ul>
+          <p>Everyone in the team helps write the specification. Users can also say what they need.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a sheet of paper and a pencil. Draw, point or say instead of writing.<ol><li>Write what the app must do, in one line.</li><li>Write who will use it.</li><li>Write one thing it must look like, such as big buttons.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="agile-tools">
+          <h2 class="syllabus-phase">Agile Tools for Planning Projects</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> agile tools when planning, designing and developing projects</em></p>
+
+          <p><strong>Agile</strong> means working in small steps. The team tests and changes the work as it goes.</p>
+          <p>An agile tool helps a team see its tasks. Many teams use a board with three columns.</p>
+          <ul>
+          <li><strong>To do</strong>: tasks not started yet.</li>
+          <li><strong>Doing</strong>: tasks in progress.</li>
+          <li><strong>Done</strong>: finished tasks.</li>
+          </ul>
+          <p>A paper board works well too. Move a sticky note to the next column when a task moves.</p>
+          <div class="callout tip"><strong>Try this</strong> Draw three columns on paper.<ol><li>Write four tasks on sticky notes or small cards.</li><li>Place each note in the To do column.</li><li>Move each note as you finish it, until it is in Done.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="gui-display-areas">
+          <h2 class="syllabus-phase">GUI Display Areas and User Experience</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> how the use of graphic user interface (GUI) display areas within apps and web software increase the UX</em></p>
+
+          <p>A <strong>GUI</strong> is a screen with pictures, icons and buttons. It stands for graphical user interface.</p>
+          <p>A <strong>display area</strong> is one part of the screen with a job.</p>
+          <p>Grouping display areas helps people find things. This makes the UX better.</p>
+          <p>Example: a music app has three display areas:</p>
+          <ul>
+          <li>A <strong>now playing</strong> area shows the song.</li>
+          <li>A list area shows the songs.</li>
+          <li>A button row holds the play controls.</li>
+          </ul>
+          <div class="callout tip"><strong>Try this</strong> Sketch a screen on paper.<ol><li>Draw three display areas, such as a title, list and buttons.</li><li>Label each display area with its job.</li><li>Ask a partner what they find first.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Draw a plan with three tasks and a due date. Point to three display areas on a screen and say each job. Say one thing a timeline shows.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsw-2"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  PRODUCING AND IMPLEMENTING                            -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 3</span>
+          <span class="part-name">Producing and implementing</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about building. You make things, change code and check what happens.</p>
+          <p class="breakout-question">What would you like to build first?</p>
+        </aside>
+
+        <section id="manage-time">
+          <h2 class="syllabus-phase">Managing Time and Resources</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> a scaffold to manage time and resources when developing an app or web software</em></p>
+
+          <p>When you build an app, your <strong>time</strong> and materials are limited. A <strong>resource</strong> is anything you use, such as paper or a device.</p>
+          <p>A <strong>scaffold</strong> helps you plan your time. Write each step. Estimate how long it will take.</p>
+          <p>Keep a simple timetable for the project. Check it each week with your team.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a grid of boxes on paper. Draw, point or say instead of writing.<ol><li>Write three steps down the left side.</li><li>Write a guess for each step, in minutes or days.</li><li>Tick each step as you finish it.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="ipo-decisions">
+          <h2 class="syllabus-phase">Input, Process, Output and Decisions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify and use</strong> input process output (IPO), decision trees, or ‘and/or’, ‘if/then/else’ statements when developing app or web software programs or games/simulations</em></p>
+
+          <p><strong>IPO</strong> stands for input, process and output. Input is what goes in. Process is what the program does with it. Output is what comes out.</p>
+          <ul>
+          <li><strong>Input</strong>: two numbers, such as 4 and 5.</li>
+          <li><strong>Process</strong>: add the two numbers.</li>
+          <li><strong>Output</strong>: the total, 9.</li>
+          </ul>
+          <p>A <strong>decision</strong> is an if/then/else choice. The program checks a condition, then picks one path.</p>
+          <p><strong>And</strong> needs both parts to be true. <strong>Or</strong> needs at least one part to be true.</p>
+          <p>Predict the output before you run this code.</p>
+          <div class="code-block"><pre><code class="language-python">hungry = True
+has_money = False
+# 'and' needs both parts to be true
+if hungry and has_money:
+    print("Buy lunch")
+else:
+    print("Eat your snack")</code></pre></div>
+          <div class="callout tip"><strong>Try this</strong> Draw a decision tree on paper.<ol><li>Write “Is it raining?” in a box at the top.</li><li>Draw a yes line to “Take an umbrella”.</li><li>Draw a no line to “Leave it at home”.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="web-prototypes">
+          <h2 class="syllabus-phase">Prototypes for Ideas and Features</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COM-01, CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design and develop</strong> physical/web-based prototypes to communicate ideas and features to potential end users</em></p>
+
+          <p>A <strong>prototype</strong> is an early model of an idea. You make it to test a design early. Users can try it before the full app is built.</p>
+          <p>A <strong>physical prototype</strong> might be paper screens. A <strong>web prototype</strong> might be a simple web page with one button.</p>
+          <p>Example: a paper prototype for a lunch order app has three screens. A user taps a paper button to move to the next screen.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper, scissors and a pencil.<ol><li>Draw three phone screens on paper.</li><li>Draw one button on the first screen.</li><li>Point to the button and move to the next screen. Say what happens.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="modify-code">
+          <h2 class="syllabus-phase">Changing Code and Seeing Results</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Participate</strong> in modifying existing code in app or web software applications and observe the variable changes in the output</em></p>
+
+          <p>A <strong>variable</strong> is a labelled box that holds a value. The value can change while the program runs.</p>
+          <p>Changing the code and running it again shows what the variable does. Try this example with a teacher.</p>
+          <div class="code-block"><pre><code class="language-python"># A variable is a labelled box
+points = 5          # change this number
+print("Points:", points)</code></pre></div>
+          <p>Change 5 to 10 and run it again. The output now says Points: 10. The label stays the same. The value changes.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a free online Python tool with a teacher. Draw, point or say instead of writing.<ol><li>Run the code and write down the output.</li><li>Change the number and run it again.</li><li>Compare the two outputs. What changed?</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="build-interface">
+          <h2 class="syllabus-phase">Building an Interface for a User</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design and produce</strong> an app or web interface based on the preferences of an identified end user</em></p>
+
+          <p>An <strong>end user</strong> is the person who will use the app. Good design starts by asking what that person prefers.</p>
+          <p>For example, a grandparent may want large text and big buttons. A designer makes the text larger and the buttons bigger.</p>
+          <p>Build the screen step by step. Check each part with the user before you go on.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a made-up user, such as “Sam”.<ol><li>Write three things Sam prefers, such as big text.</li><li>Draw a screen with one big button for each preference.</li><li>Show the drawing to a partner. Ask if Sam would like it.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="object-properties">
+          <h2 class="syllabus-phase">Changing Properties of Objects</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> properties to change the variables of objects within a program or application</em></p>
+
+          <p>An <strong>object</strong> is a thing on the screen. It can be a button, a picture or a character.</p>
+          <p>A <strong>property</strong> is a setting of an object. Examples are size, colour and position.</p>
+          <p>You change a property to change how an object looks. The lines below show the idea:</p>
+          <div class="code-block"><pre><code class="language-text">set button size to 150
+set button colour to blue</code></pre></div>
+          <p>Block coding tools work the same way. You drag a block into place and choose a value.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a block coding tool with a teacher.<ol><li>Pick one object on the screen.</li><li>Change its size property to a new number.</li><li>Say what changed on the screen.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="fix-code-errors">
+          <h2 class="syllabus-phase">Finding and Fixing Code Errors</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify and correct</strong> errors within an existing algorithm or code, including syntax, Boolean and run time errors</em></p>
+
+          <p>An <strong>error</strong> is a mistake in code. Finding and fixing errors is called <strong>debugging</strong>.</p>
+          <p>There are three common kinds of error:</p>
+          <ul>
+          <li><strong>Syntax error</strong>: a spelling or rule mistake. The program stops before it runs.</li>
+          <li><strong>Boolean error</strong>: a true or false test gives the wrong answer.</li>
+          <li><strong>Run-time error</strong>: a mistake that only shows up while the program runs.</li>
+          </ul>
+          <p>This code has a syntax error. Can you spot it?</p>
+          <div class="code-block"><pre><code class="language-python"># Look at the if line
+score = 7
+if score &gt; 5
+    print("Well done")</code></pre></div>
+          <p>Add a colon at the end of the if line.</p>
+          <div class="callout tip"><strong>Try this</strong> Read the code with a teacher, or ask a teacher to read it aloud.<ol><li>Find the mistake. Is it a syntax, Boolean or run-time error?</li><li>Fix it by adding the missing colon.</li><li>Run the code again and check the output.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="design-gui">
+          <h2 class="syllabus-phase">Designing GUI Display Areas</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design</strong> GUI display areas based on developed apps or web software</em></p>
+
+          <p>A <strong>GUI</strong> layout is planned before the code is built. Good planning makes the screen easy to understand.</p>
+          <p>First, choose the display areas. Next, place them on the screen. Then label each area and test the sketch.</p>
+          <p>Example: a sports score app. The header shows the team names. The main area shows the score. The menu lets you choose a game.</p>
+          <div class="callout tip"><strong>Try this</strong> Draw one screen on paper.<ol><li>Draw four display areas: header, menu, main area and footer.</li><li>Write the job of each area in one short line.</li><li>Ask a partner to point to the menu. Did they find it quickly?</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="help-tags">
+          <h2 class="syllabus-phase">Accessible Help Tips and Pop-Ups</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Develop</strong> accessible information/help tags, panels and popovers to improve the overall UX and accessibility of functions of an app or web software</em></p>
+
+          <p>A <strong>help tag</strong> is short text that explains a button. It can show when you point at the button.</p>
+          <p>A <strong>panel</strong> is a box that holds more information. A <strong>popover</strong> is a small box that pops up beside a control.</p>
+          <p>Help must be <strong>accessible</strong>. That means everyone can read and use it. Use short words and large text.</p>
+          <p>A screen reader reads words on a screen aloud. Good labels help it work well.</p>
+          <div class="callout tip"><strong>Try this</strong> Write a help tag for a button you know. Draw, point or say instead of writing.<ol><li>Pick one button, such as “Save”.</li><li>Write one short sentence that explains it, in six words or fewer.</li><li>Ask a friend if they understand it.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="password-rules">
+          <h2 class="syllabus-phase">Designing Password Rules in an App</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01, CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design</strong> an app or web software program that meets password length and requirements</em></p>
+
+          <p>A <strong>password rule</strong> is a check that a password must pass. For example, a password must be long enough.</p>
+          <p>Your code can check the length. This example asks for a practice password and checks it. Never type a real password into practice code.</p>
+          <div class="code-block"><pre><code class="language-python"># Practice only: never use a real password here
+password = input("Make a practice password: ")
+if len(password) &lt; 8:
+    print("Too short. Try again.")
+else:
+    print("Good length.")</code></pre></div>
+          <p>The number 8 is only an example rule.</p>
+          <div class="callout tip"><strong>Try this</strong> Use practice words only.<ol><li>Run the code with a short word, such as “cat”.</li><li>Run it again with a longer practice word.</li><li>Change the number 8 to 6 and run it again. What changed?</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Point to a display area on a prototype and say its job. Say what a syntax error is, and show one. Use a device to change one property of an object.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsw-3"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  TESTING AND EVALUATING                                -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 4</span>
+          <span class="part-name">Testing and evaluating</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about checking your work. You test an app and decide if it works well.</p>
+          <p class="breakout-question">How would you know if an app works well?</p>
+        </aside>
+
+        <section id="test-criteria">
+          <h2 class="syllabus-phase">Writing Criteria to Test an App</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em>Independently or collaboratively <strong>develop</strong> a set of criteria to test app or web software using different scenarios</em></p>
+
+          <p><strong>Criteria</strong> are the things a good app must do. A <strong>scenario</strong> is a situation that you test.</p>
+          <p>For example, a scenario is a user who forgets their password. The criterion is that the app shows a reset option.</p>
+          <p>With a partner, write three criteria and three scenarios. Then test each one.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a simple app you know. Draw, point or say instead of writing.<ol><li>Write one scenario, such as “a user taps the wrong button”.</li><li>Write what the app should do in that case.</li><li>Turn that into a criterion you can tick yes or no.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="reflect-changes">
+          <h2 class="syllabus-phase">How App Use Has Changed</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Reflect</strong> on how app or web software use and interactions have changed</em></p>
+
+          <p>To <strong>reflect</strong> means to think back on something. Think about how you used apps a few years ago.</p>
+          <p>Compare that with how you use them now. Many things change over time.</p>
+          <p>For example, a school may once have shared news on paper. Now it may use a school app.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a sheet of paper.<ol><li>Write two things you did with an app a few years ago.</li><li>Write two things you do with apps now.</li><li>Say one change you noticed.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-effectiveness">
+          <h2 class="syllabus-phase">Testing an App Against Criteria</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Test and assess</strong> the effectiveness of app and web software designs using a set of agreed criteria</em></p>
+
+          <p>To test <strong>effectiveness</strong> means to check how well an app works. You use a set of agreed criteria to check it.</p>
+          <p>Use a checklist. For each criterion, mark yes or no. Then count the yes marks. A high count shows the design meets more criteria.</p>
+          <p>Example: criterion one says the Save button is easy to find. The tester marks yes.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a checklist on paper. Draw, point or say instead of writing.<ol><li>Write three criteria, each as a short line.</li><li>Test a simple app against each criterion.</li><li>Mark yes or no and count your yes marks.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-functions">
+          <h2 class="syllabus-phase">Does the App Work as Planned?</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Test</strong> the functionality of a developed app or web software program based on the elements of UX and UI</em></p>
+
+          <p><strong>Functionality</strong> means whether an app does what it should. Testing functionality checks buttons, menus and text boxes.</p>
+          <p>UX and UI both matter here. Does each button do what its label says? Is the text clear and easy to read?</p>
+          <p>Example: tap the Send button. If the message does not send, write it down as a problem.</p>
+          <div class="callout tip"><strong>Try this</strong> Test a simple app with a teacher. Draw, point or say instead of writing.<ol><li>Tap each button once.</li><li>Check that each one does what its label says.</li><li>Write “works” or “does not work” beside each button.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="testing-issues">
+          <h2 class="syllabus-phase">Problems Found When Testing</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> issues encountered when testing solutions</em></p>
+
+          <p>An <strong>issue</strong> is a problem you find when you test. For example, a button may do nothing. Text may also be too small to read.</p>
+          <p>Write each issue in a log. A log is a list of what went wrong. Include what happened, where it happened and an idea for a fix.</p>
+          <div class="table-wrap"><table><thead><tr><th>What happened</th><th>Where</th><th>Fix idea</th></tr></thead><tbody><tr><td>The Send button does nothing</td><td>Message screen</td><td>Check what the button is set to do</td></tr></tbody></table></div>
+          <div class="callout tip"><strong>Try this</strong> Use a table on paper or a device. Draw, point or say instead of writing.<ol><li>Make three columns: What happened, Where and Fix idea.</li><li>Write one issue in the first row.</li><li>Show your log to a teacher or partner.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-data">
+          <h2 class="syllabus-phase">Using Test Data to Check Code</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Test</strong> data to check an algorithm and programming code</em></p>
+
+          <p><strong>Test data</strong> is sample input that you use to check code. You also write down the result you expect. Then you compare it with the real result.</p>
+          <p>Example: a password checker should say Too short for a short word. Use three test words to check it.</p>
+          <div class="table-wrap"><table><thead><tr><th>Test input</th><th>Expected result</th><th>Actual result</th></tr></thead><tbody><tr><td>cat</td><td>Too short</td><td>Fill in after you run it</td></tr><tr><td>A long practice word</td><td>Good length</td><td>Fill in after you run it</td></tr><tr><td>Nothing typed</td><td>Too short</td><td>Fill in after you run it</td></tr></tbody></table></div>
+          <div class="callout tip"><strong>Try this</strong> Use the table above with a teacher. Draw, point or say instead of writing.<ol><li>Run the code with each test input.</li><li>Write what actually happens in the last column.</li><li>Check: do the expected and actual results match?</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="ethics-cyber">
+          <h2 class="syllabus-phase">Ethics and Cybersecurity of Apps</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> the ethical and cybersecurity considerations of app and web software designs</em></p>
+
+          <p>An <strong>ethical</strong> design is fair, honest and kind. A <strong>cybersecurity</strong> design keeps data and devices safe from misuse.</p>
+          <p>Developers check these points:</p>
+          <ul>
+          <li>Does the app ask only for data it needs?</li>
+          <li>Does it ask permission before using your camera or location?</li>
+          <li>Are passwords kept safe and never shown on screen?</li>
+          </ul>
+          <p><strong>Phishing</strong> is a fake message. It tries to trick you into sharing a password or private details. To spot it, check the sender and avoid strange links.</p>
+          <p>Tell a trusted adult about anything that worries you.</p>
+          <div class="callout tip"><strong>Try this</strong> Use the points above with a teacher.<ol><li>Answer each point yes or no.</li><li>Circle any point you marked no.</li><li>Tell a trusted adult about any worry.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Point to a fair feature on an app and say why. Draw a test table with three rows. Say one safe choice you would make online.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsw-4"></div>
+      </div>
+
+        <nav class="topic-pager" aria-label="Previous and next topic">
+          <a class="pager-card pager-prev nav-item-core" href="ls-games.html" rel="prev"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="pager-text"><span class="pager-dir">Previous topic</span><span class="pager-title">Life Skills: Games and Simulations</span><span class="pager-desc">Making and testing games</span></span></a>
+          <span class="pager-card pager-next pager-empty" aria-hidden="true"></span>
+        </nav>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Life Skills: Apps and Web Software</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/quizzes/ls-apps-web.js?v=b66e2d57"></script>
+  <script src="../js/quiz.js?v=3e6185a0" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/anim.js?v=01170645" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- Diagram Lightbox Modal -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-modal" id="diagram-lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-container">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Diagram View</h2>
+        <button type="button" class="lightbox-close" aria-label="Close diagram view">✕</button>
+      </div>
+      <div class="lightbox-canvas">
+        <div class="lightbox-content" id="lightbox-content"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="zoom-level">100%</span>
+        <button type="button" class="lightbox-btn" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-btn" id="reset-view" aria-label="Reset view">⟲</button>
+      </div>
+      <div class="lightbox-info">
+        <p>Scroll to zoom • Drag to pan • <kbd>Esc</kbd> to close</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/progress.js?v=ef1cec3e" defer></script>
+  <script src="../js/topic-header.js?v=af48f2c4" defer></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+</body>
+</html>

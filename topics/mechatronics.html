@@ -1,0 +1,1602 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-focus="mech">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Building Mechatronic and Automated Systems | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/mechatronics.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Building Mechatronic and Automated Systems | Computing Technology 7–10" />
+  <meta property="og:description" content="Learn how mechatronic systems sense, decide and act. Design, code, test and judge a hands-free bin lid. Computing Technology notes for NSW Years 7 to 10." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/mechatronics.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Building Mechatronic and Automated Systems | Computing Technology 7–10" />
+  <meta name="twitter:description" content="Learn how mechatronic systems sense, decide and act. Design, code, test and judge a hands-free bin lid. Computing Technology notes for NSW Years 7 to 10." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Software development",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#sd"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Building Mechatronic and Automated Systems",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/mechatronics.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="Learn how mechatronic systems sense, decide and act. Design, code, test and judge a hands-free bin lid. Computing Technology notes for NSW Years 7 to 10." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
+  <link rel="stylesheet" href="../css/labs.css?v=9bf5d06c" />
+  <link rel="stylesheet" href="../css/pages/mechatronics.css?v=b15f629e" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#sd">Software development</a> <span>›</span>
+        <span>Building Mechatronic and Automated Systems</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-sd" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><h1>Building Mechatronic and Automated Systems</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        Mechatronic systems mix <strong>mechanics</strong>, <strong>electronics</strong> and <strong>computer control</strong> to <strong>sense</strong>, <strong>decide</strong> and <strong>act</strong>. You will follow one running example, a hands-free bin lid, from the first idea to a tested design.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill sd">Software development</span>
+        <span class="meta-pill">Stage 4 and Stage 5 · Years 7–10</span>
+        <span class="meta-pill">Outcomes: CT5 (10 outcomes)</span>
+      </div>
+      <div class="topic-actions"><a class="topic-start" data-start href="#what-mechatronic">Start learning <span aria-hidden="true">→</span></a><a class="topic-map-link" href="https://github.com/4BZDOG/Computing-Technology-7-10/blob/main/resources/Syllabus-Mapping.md" target="_blank" rel="noopener">Syllabus mapping ↗</a></div>
+      <div class="topic-viz" role="img" aria-label="A line-following buggy with a light sensor and motors on a track, beside a signal graph that switches on and off."><svg viewBox="0 0 560 340" role="presentation" focusable="false"><rect class="tv-panel" x=".5" y=".5" width="559" height="339" rx="10"/><circle class="tv-dim" cx="22" cy="20" r="4"/><circle class="tv-dim" cx="36" cy="20" r="4"/><circle class="tv-dim" cx="50" cy="20" r="4"/><text class="tv-text" x="68" y="24">mechatronics / line-following</text><circle class="tv-fill" cx="538" cy="20" r="3.5"/><line class="tv-grid" x1="0" y1="40" x2="560" y2="40"/><rect class="tv-inset" x="24" y="56" width="330" height="272" rx="6"/><text class="tv-text" x="40" y="77">LINE-FOLLOWING BUGGY</text><path d="M40 250 C110 250 120 180 180 180 C240 180 250 250 320 250" fill="none" stroke="#22324A" stroke-width="30" stroke-linecap="round"/><path class="tv-line" d="M40 250 C110 250 120 180 180 180 C240 180 250 250 320 250" style="stroke-width:3"/><rect class="tv-card" x="148" y="152" width="66" height="18" rx="5"/><rect class="tv-soft" x="162" y="136" width="30" height="16" rx="4"/><circle class="tv-node" cx="164" cy="178" r="10"/><circle class="tv-node" cx="198" cy="178" r="10"/><circle class="tv-amber" cx="164" cy="178" r="3.5"/><circle class="tv-amber" cx="198" cy="178" r="3.5"/><circle class="tv-halo" cx="222" cy="178" r="9"/><circle class="tv-amber" cx="222" cy="178" r="3"/><line class="tv-edge" x1="222" y1="168" x2="234" y2="130"/><text class="tv-text" x="206" y="122">SENSOR</text><line class="tv-edge" x1="134" y1="146" x2="156" y2="170"/><text class="tv-text" x="92" y="150">MOTOR</text><text class="tv-text" x="40" y="316">FOLLOW THE LINE</text><rect class="tv-inset" x="370" y="56" width="166" height="272" rx="6"/><text class="tv-text" x="386" y="77">SIGNAL</text><line class="tv-axis" x1="390" y1="96" x2="390" y2="270"/><line class="tv-axis" x1="390" y1="270" x2="520" y2="270"/><line class="tv-today" x1="390" y1="186" x2="520" y2="186"/><path class="tv-line thin" d="M390 146 H416 V222 H446 V146 H470 V222 H520"/><text class="tv-text" x="396" y="136">ON LINE</text><text class="tv-text" x="396" y="240">OFF</text><text class="tv-text" x="390" y="292">TIME →</text><text class="tv-text" x="390" y="308">DASHED = THRESHOLD</text></svg></div>
+      <div class="topic-stats"><div class="topic-stat"><span class="topic-stat-num">37</span><span class="topic-stat-label">Dot points</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Parts</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Years</span></div><div class="topic-stat"><span class="topic-stat-num">10</span><span class="topic-stat-label">Outcomes</span></div></div>
+      <nav class="topic-parts" aria-label="Parts of this focus area"><a class="topic-part" href="#what-mechatronic" data-sections="what-mechatronic,real-world-impact,human-autonomous-control,inputs-storage-outputs,functional-requirements,non-functional-requirements,social-ethical-legal,diverse-perspectives"><span class="topic-part-num">Part 1</span><span class="topic-part-name">Identifying and defining</span><span class="topic-part-count">8 dot points →</span></a><a class="topic-part" href="#evolution-of-systems" data-sections="evolution-of-systems,design-principles,alternative-designs,control-systems,choosing-sensors,choosing-actuators,choosing-end-effectors,motion-requirements,data-privacy-security,data-types-code,flowcharts-pseudocode,design-modify-algorithms,desk-checking"><span class="topic-part-num">Part 2</span><span class="topic-part-name">Researching and planning</span><span class="topic-part-count">13 dot points →</span></a><a class="topic-part" href="#define-problem-need" data-sections="define-problem-need,existing-solutions,modify-existing-code,modular-programs,iterative-project,build-the-system,apply-algorithms,test-and-debug,specialist-terms,project-record"><span class="topic-part-num">Part 3</span><span class="topic-part-name">Producing and implementing</span><span class="topic-part-count">10 dot points →</span></a><a class="topic-part" href="#evaluate-own-project" data-sections="evaluate-own-project,test-criteria,trace-and-test,propose-modifications,social-ethical-evaluation,careers-mechatronics"><span class="topic-part-num">Part 4</span><span class="topic-part-name">Testing and evaluating</span><span class="topic-part-count">6 dot points →</span></a></nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-sd" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Part 1 — Identifying and defining</li>
+        <li><a href="#what-mechatronic"><span class="toc-num">1</span>What Mechatronic Systems Are</a></li>
+        <li><a href="#real-world-impact"><span class="toc-num">2</span>Real-World Mechatronic Systems and Their Impact</a></li>
+        <li><a href="#human-autonomous-control"><span class="toc-num">3</span>Human-Controlled and Autonomous Systems</a></li>
+        <li><a href="#inputs-storage-outputs"><span class="toc-num">4</span>Inputs, Storage, Processes and Outputs</a></li>
+        <li><a href="#functional-requirements"><span class="toc-num">5</span>Functional Requirements of a Mechatronic System</a></li>
+        <li><a href="#non-functional-requirements"><span class="toc-num">6</span>Non-Functional Requirements of a System</a></li>
+        <li><a href="#social-ethical-legal"><span class="toc-num">7</span>Social, Ethical and Legal Responsibilities</a></li>
+        <li><a href="#diverse-perspectives"><span class="toc-num">8</span>Diverse Perspectives on Automation</a></li>
+        <li class="sidebar-label">Part 2 — Researching and planning</li>
+        <li><a href="#evolution-of-systems"><span class="toc-num">9</span>How Mechatronic Systems Have Evolved</a></li>
+        <li><a href="#design-principles"><span class="toc-num">10</span>Design Principles for Mechatronic Systems</a></li>
+        <li><a href="#alternative-designs"><span class="toc-num">11</span>Comparing Alternative Designs</a></li>
+        <li><a href="#control-systems"><span class="toc-num">12</span>Choosing Control Systems and Microcontrollers</a></li>
+        <li><a href="#choosing-sensors"><span class="toc-num">13</span>Choosing Sensors for Input</a></li>
+        <li><a href="#choosing-actuators"><span class="toc-num">14</span>Choosing Actuators for Movement</a></li>
+        <li><a href="#choosing-end-effectors"><span class="toc-num">15</span>Choosing End Effectors and Manipulators</a></li>
+        <li><a href="#motion-requirements"><span class="toc-num">16</span>Motion Needed by Mechatronic Systems</a></li>
+        <li><a href="#data-privacy-security"><span class="toc-num">17</span>Collecting Data with Privacy and Security</a></li>
+        <li><a href="#data-types-code"><span class="toc-num">18</span>Data Types and Structured Code</a></li>
+        <li><a href="#flowcharts-pseudocode"><span class="toc-num">19</span>Planning Algorithms with Flowcharts and Pseudocode</a></li>
+        <li><a href="#design-modify-algorithms"><span class="toc-num">20</span>Designing and Changing Algorithms</a></li>
+        <li><a href="#desk-checking"><span class="toc-num">21</span>Desk Checking Your Algorithms</a></li>
+        <li class="sidebar-label">Part 3 — Producing and implementing</li>
+        <li><a href="#define-problem-need"><span class="toc-num">22</span>Identifying a Real-World Problem to Solve</a></li>
+        <li><a href="#existing-solutions"><span class="toc-num">23</span>Reviewing Existing Solutions</a></li>
+        <li><a href="#modify-existing-code"><span class="toc-num">24</span>Reading and Changing Existing Code</a></li>
+        <li><a href="#modular-programs"><span class="toc-num">25</span>Building Modular Programs with Functions</a></li>
+        <li><a href="#iterative-project"><span class="toc-num">26</span>Managing an Iterative Project</a></li>
+        <li><a href="#build-the-system"><span class="toc-num">27</span>Building Your Mechatronic System</a></li>
+        <li><a href="#apply-algorithms"><span class="toc-num">28</span>Applying Algorithms and Data Structures</a></li>
+        <li><a href="#test-and-debug"><span class="toc-num">29</span>Testing Programs and Debugging Errors</a></li>
+        <li><a href="#specialist-terms"><span class="toc-num">30</span>Using Specialist Terms Correctly</a></li>
+        <li><a href="#project-record"><span class="toc-num">31</span>Keeping a Project Development Record</a></li>
+        <li class="sidebar-label">Part 4 — Testing and evaluating</li>
+        <li><a href="#evaluate-own-project"><span class="toc-num">32</span>Evaluating Projects Against Requirements</a></li>
+        <li><a href="#test-criteria"><span class="toc-num">33</span>Setting Test Criteria for Components</a></li>
+        <li><a href="#trace-and-test"><span class="toc-num">34</span>Tracing Algorithms and Running Test Cases</a></li>
+        <li><a href="#propose-modifications"><span class="toc-num">35</span>Proposing Improvements to Systems</a></li>
+        <li><a href="#social-ethical-evaluation"><span class="toc-num">36</span>Evaluating Ethics and Cybersecurity</a></li>
+        <li><a href="#careers-mechatronics"><span class="toc-num">37</span>Careers in Mechatronic and Automated Systems</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="sd topic-breakout" aria-label="Topic introduction">
+          <span class="breakout-label">Why this matters now</span>
+          <p>Machines that sense and move are all around you. Automatic doors and robot vacuums both sense their surroundings, decide and then act. After this page, you will be able to explain how one works, name its parts and say what each part does.</p>
+          <p>You will also plan and test a system of your own. You will write clear requirements, draw a flowchart, check your algorithm by hand and judge the result. You will think about who a machine affects, and how to protect any data it collects. Hardware work uses only low-voltage, battery-powered kits, and a teacher supervises it.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you learn</span> How would you test that a machine you use each day works as it should?</p>
+        </aside>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  IDENTIFYING AND DEFINING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 1</span>
+          <span class="part-name">Identifying and defining</span>
+        </div>
+
+        <aside class="sd topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about understanding a system before you build it. You will learn what a mechatronic system is, how it senses, decides and acts, and who it affects. You will also learn to write clear requirements, so you can check whether your system works.</p>
+          <p class="breakout-question">Think of a machine at school or at home that moves by itself. What does it sense, and what does it do when it senses something?</p>
+        </aside>
+
+        <section id="what-mechatronic">
+          <h2 class="syllabus-phase">What Mechatronic Systems Are</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> mechatronic systems</em></p>
+
+          <p>A <strong>mechatronic system</strong> joins three areas of engineering: <strong>mechanics</strong>, <strong>electronics</strong> and <strong>computer control</strong>. Mechanics means moving parts such as wheels, gears and arms. Electronics means circuits and power. Computer control means a program that makes decisions. The name mixes “mechanical” and “electronics”.</p>
+          <p>Most mechatronic systems do three jobs:</p>
+          <ul>
+          <li><strong>Sense.</strong> A <strong>sensor</strong> detects some kind of input from the world around it, such as light, distance or sound.</li>
+          <li><strong>Decide.</strong> A <strong>microcontroller</strong> is a small computer built to handle specific tasks. It reads the sensor and decides what to do.</li>
+          <li><strong>Act.</strong> An <strong>actuator</strong> turns a signal into movement or action, such as a motor that turns.</li>
+          </ul>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Mechatronic system</strong><span>Mechanics, electronics and computer control working together.</span></div>
+          <div class="key-term-item"><strong>Sensor</strong><span>A device that detects an input from the physical environment.</span></div>
+          <div class="key-term-item"><strong>Microcontroller</strong><span>A small computer built to handle specific tasks.</span></div>
+          <div class="key-term-item"><strong>Actuator</strong><span>A device that turns a control signal into movement or action.</span></div>
+          </div>
+          <p>Here is an example: a <strong>hands-free bin</strong> for the canteen. A hand near the bin makes the lid open. When the hand moves away, the lid closes.</p>
+          <div class="callout info"><strong>Scenario</strong> The sensor notices a hand. The microcontroller checks whether the hand is close enough. If it is, the motor lifts the lid. Each part does one job, and together they make one system.</div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Block diagram</span></p>
+              <h4 class="figure-title">The three parts of a mechatronic system</h4>
+              <p class="figure-lead">A block diagram: each box is one part of the bin, and the arrows show how signals travel. The dashed lines show power.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-sense-decide-act"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each box does one job: the sensor senses, the microcontroller decides and the actuator acts.</li><li>Signals move from left to right along the arrows.</li><li>The power box feeds all three parts, but it does not sense, decide or act.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Pick a machine you know, such as an automatic door. Label its sensor, microcontroller and actuator. If one part is missing, say what it would need to do.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Describe, say what the system is, name its parts and give one example. A strong answer names a sensor, a controller and an actuator. A common slip is to describe only the movement, such as “the lid goes up”.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Add a <strong>feedback loop</strong> to the bin, where the output changes what happens next. The lid stays open while the sensor still sees a hand, and closes only after the hand has gone. Draw the loop with arrows. Explain why this can be safer than a lid that always closes after a set time.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="real-world-impact">
+          <h2 class="syllabus-phase">Real-World Mechatronic Systems and Their Impact</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate</strong> the development and impact of a mechatronic, robotic and/or automated system in a real-world application</em></p>
+
+          <p>To investigate a real-world system, look at how it works, how it developed and who it affects. A good example is the <strong>automatic sliding door</strong> found at many shops and public buildings.</p>
+          <p><strong>How it works.</strong> A sensor detects a person walking towards the door. A microcontroller decides to open it. A motor slides the door open, and the door closes again after a short time.</p>
+          <p><strong>How it developed.</strong> Early doors were opened by hand. Some older automatic designs used a push button or a pressure mat. Newer doors use sensors, so people do not need to touch anything. Each change met a need, such as easier access for people with prams, wheelchairs or heavy shopping.</p>
+          <p><strong>Impact.</strong> Look at more than one view. Consider who gains and who may be at risk.</p>
+          <ul>
+          <li><strong>Benefit:</strong> less effort for people with limited hand strength, or anyone whose hands are full.</li>
+          <li><strong>Risk:</strong> a door that closes too quickly could hit someone. A fault could leave an entrance stuck.</li>
+          <li><strong>Who is affected:</strong> shoppers, staff, people with disability, and the technicians who maintain the door.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Investigate one door in three steps.
+          <ol>
+          <li><strong>Describe</strong> the parts: sensor, microcontroller, motor and door.</li>
+          <li><strong>Trace</strong> the change: hand-opened, then a button or mat, then a sensor.</li>
+          <li><strong>Judge</strong> one benefit, one risk, and who each one affects.</li>
+          </ol>
+          </div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Investigate, name the system, trace how it changed, give at least one benefit and one risk, and say who each one affects. A common slip is to describe the door without saying what it changed for people.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="human-autonomous-control">
+          <h2 class="syllabus-phase">Human-Controlled and Autonomous Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> mechatronic and automated systems that operate through human or autonomous control</em></p>
+
+          <p>Some systems wait for a person to decide each move. Others sense their surroundings and decide for themselves. Knowing the difference helps you judge who is in control, and who is responsible.</p>
+          <ul>
+          <li><strong>Human-controlled</strong> systems move because a person tells them to, using a joystick, a remote or an app. A remote-controlled toy car is one example.</li>
+          <li><strong>Autonomous</strong> systems sense their surroundings and choose their own actions. Nobody picks each move. A robot vacuum cleaner that works out its own path around a room is one example.</li>
+          <li><strong>Automated</strong> systems follow a set routine. A timer that switches on the school lights at the same time each day is one example. Automated does not always mean autonomous.</li>
+          </ul>
+          <p>Ask who decides the next move. If a person decides, it is human-controlled. If the system uses its own sensor data to decide, it is autonomous. If it follows a fixed routine, it is automated. Some systems mix these types, so give a reason for your choice.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Block diagram</span></p>
+              <h4 class="figure-title">Who makes the next move?</h4>
+              <p class="figure-lead">Two loop diagrams side by side. In the left loop a person sends commands. In the right loop the system senses, decides and acts with no person in the loop.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-control-loops"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>In the left loop, the person decides each move and watches the result.</li><li>In the right loop, the sensor data goes straight to the system, which makes the decision.</li><li>Both loops contain a machine, but only the right-hand loop does not need a person to choose its next move.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Draw both loops for a remote-controlled toy car and for a robot vacuum cleaner. Label who decides the next move in each.</p>
+            </div>
+          </figure>
+          <div class="callout info"><strong>Scenario</strong> A teacher drives a school robot with a tablet while the class watches. Later, the same robot follows a line on the floor using light sensors, with nobody in the room. It is human-controlled in the first case and autonomous in the second.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Identify, name the system, say whether a person or the system makes the decisions, and give one reason from how it behaves. A common slip is to call every robot autonomous. A remote-controlled robot is human-controlled, even though it has its own motor and battery.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="inputs-storage-outputs">
+          <h2 class="syllabus-phase">Inputs, Storage, Processes and Outputs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> inputs, storage, transmission, processes and outputs in mechatronic and automated systems</em></p>
+
+          <p>Every mechatronic system takes in data, keeps some of it, works on it and produces a result. Think of a recipe. Ingredients go in, you cook them, and a meal comes out.</p>
+          <ul>
+          <li><strong>Input</strong> is data that goes into the system, such as a reading from a sensor or a button press.</li>
+          <li><strong>Storage</strong> is where data is kept while the system works. The microcontroller keeps the latest reading and the trigger distance (the distance at which the lid opens) in its memory.</li>
+          <li><strong>Transmission</strong> is moving data from one part to another, along a wire or by radio signals.</li>
+          <li><strong>Process</strong> is what the program does with the data. For example, it compares the reading with the trigger distance.</li>
+          <li><strong>Output</strong> is what the system produces. For example, the motor turns and the lid rises.</li>
+          </ul>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Part</th><th>Hands-free bin example</th></tr></thead>
+          <tbody>
+          <tr><td>Input</td><td>The distance reading from the sensor.</td></tr>
+          <tr><td>Storage</td><td>The trigger distance, saved as a setting in memory.</td></tr>
+          <tr><td>Transmission</td><td>The reading sent by a wire from the sensor to the microcontroller.</td></tr>
+          <tr><td>Process</td><td>The program checks whether the reading is less than the trigger distance (30 cm).</td></tr>
+          <tr><td>Output</td><td>The motor turns and the lid lifts.</td></tr>
+          </tbody></table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Block diagram</span></p>
+              <h4 class="figure-title">Input, storage, process and output in the bin</h4>
+              <p class="figure-lead">A block diagram of one system. Each box is one part of the data’s journey, and the arrows show which way the data moves.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-ipos-bin"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The distance reading enters at the input and travels to the process along a wire (transmission).</li><li>The trigger distance is kept in storage, so the process can compare each new reading with it.</li><li>The output is the motor turning and the lid moving. It goes out of the system.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Draw this four-box diagram for an automatic door. Name one input, one stored value, the process and one output. Mark where the transmission happens.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Describe, name each part, explain its job and give one example from the system. A common slip is to mix up input and output. A motor turning is an output. The distance reading is an input.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Follow one piece of data through the bin. The distance starts as a number, becomes a yes or no decision in the process, and finally becomes a signal that drives the motor. For each stage, name what kind of value it is. Explain why the same data changes form as it moves.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="functional-requirements">
+          <h2 class="syllabus-phase">Functional Requirements of a Mechatronic System</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> the functional requirements of a mechatronic or automated system, including stating the purpose of a system, describing use cases and developing test cases of inputs and expected outputs</em></p>
+
+          <p>A <strong>functional requirement</strong> says what a system must do. Each one must be clear enough to test. Write each one as “The system must …”.</p>
+          <p>To specify functional requirements, do four things:</p>
+          <ol>
+          <li><strong>State the purpose.</strong> Say in one sentence why the system exists.</li>
+          <li><strong>Describe a use case.</strong> A use case is one user doing one task, step by step.</li>
+          <li><strong>List the requirements.</strong> Number each one.</li>
+          <li><strong>Write test cases.</strong> Each test has an input (what you do) and an expected output (what should happen).</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> This continues the hands-free bin.
+          <p><strong>Purpose:</strong> to let students throw rubbish away without touching the lid.</p>
+          <p><strong>Use case:</strong> a student walks up with a tray and holds a hand near the sensor. The lid opens, the student drops the rubbish in, and the lid closes when the hand moves away.</p>
+          <p><strong>Requirements:</strong></p>
+          <ul>
+          <li>FR1: The system must open the lid when a hand is closer than 30 cm to the sensor. (30 cm is a made-up trigger distance.)</li>
+          <li>FR2: The system must keep the lid closed when no hand is near.</li>
+          <li>FR3: The system must close the lid when the hand moves away.</li>
+          </ul>
+          </div>
+          <p>Write each expected output before you run the test, so the result cannot change your answer.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Test</th><th>Requirement</th><th>Input</th><th>Expected output</th></tr></thead>
+          <tbody>
+          <tr><td>FT1</td><td>FR2</td><td>No hand near the sensor.</td><td>The lid stays closed.</td></tr>
+          <tr><td>FT2</td><td>FR1</td><td>A hand moves to 25 cm from the sensor.</td><td>The lid opens.</td></tr>
+          <tr><td>FT3</td><td>FR3</td><td>The hand moves away after the lid has opened.</td><td>The lid closes.</td></tr>
+          </tbody></table></div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer gives a purpose and a short use case. It lists numbered requirements that start “The system must”, and it includes test cases with an input and an expected output. A common slip is to describe how the bin looks, such as “the bin should be bright blue”. That is a non-functional point.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Test the edges of a rule with a <strong>boundary test</strong>. Using the made-up 30 cm trigger, test a hand at 31 cm (the lid stays closed), at 30 cm (the lid stays closed, because 30 is not closer than 30) and at 29 cm (the lid opens). Errors often hide at the edges.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="non-functional-requirements">
+          <h2 class="syllabus-phase">Non-Functional Requirements of a System</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> the non-functional requirements of a mechatronic or automated system</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Battery disposal.</li><li>Improved wellbeing as result of implementation.</li><li>Ease of manufacturing the system.</li></ul>
+
+          <p>A <strong>non-functional requirement</strong> describes how well a system must work, or what it must be like. It covers qualities such as cost, safety, size and ease of use. Write each one so that you can check it.</p>
+          <p>NESA gives three examples. Here is how each one could look for the bin.</p>
+          <h3>Battery disposal</h3>
+          <p>The bin runs on batteries, and batteries wear out. A possible requirement: <em>the battery must be removable without special tools, so staff can recycle it</em>. A possible test: a staff member removes the battery and follows the school’s recycling rules. Never put a battery in the general rubbish, and never cut open, heat or puncture one.</p>
+          <h3>Improved wellbeing as a result of implementation</h3>
+          <p>A tidier canteen may help students feel more comfortable. Some students may also prefer not to touch a shared lid. A possible requirement: <em>the lid must open without anyone touching it</em>. A possible test: survey a small group of students before and after two weeks of use, then compare their answers.</p>
+          <h3>Ease of manufacturing the system</h3>
+          <p>A class may need to build several bins. The design should use parts that a team can fit and wire in one lesson, with no cutting. A possible requirement: <em>a team of three must build one lid in a single lesson, using only the kit parts</em>. A possible test: time the team as they build one lid.</p>
+          <p><strong>Safety.</strong> A moving lid can pinch fingers, so it must be slow enough for a hand to move clear. A possible requirement: <em>the lid must take at least a made-up 2 seconds to close</em>. A possible test: time each closing with a stopwatch.</p>
+          <div class="callout warning"><strong>Watch out</strong> “The lid should be safe” is too vague to test. “The lid takes at least a made-up 2 seconds to close” can be checked with a stopwatch.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, write each requirement as a statement you can check, and give a test for it. A common slip is to write a feeling, such as “the bin should be nice”. A strong answer uses a measure or a yes or no check.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="social-ethical-legal">
+          <h2 class="syllabus-phase">Social, Ethical and Legal Responsibilities</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Consider</strong> the social impacts and ethical and legal responsibilities associated with mechatronic and automated systems</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Companion robots, job loss due to automation, the impact of surveillance.</li><li>Asimov’s laws of robotics, military robots.</li><li>Safety and liability, privacy acts.</li></ul>
+
+          <p>When a system acts in the real world, its effects reach beyond the technology. To <strong>consider</strong> these effects, look at them from three angles: social, ethical and legal. For each one, ask who is affected and whether it is fair.</p>
+          <h3>Social impacts</h3>
+          <ul>
+          <li><strong>Companion robots</strong> keep people company. They may comfort some people, but they could also replace time with other people.</li>
+          <li><strong>Job loss due to automation.</strong> Automation can remove some tasks, while new jobs may appear in building, checking and repairing machines.</li>
+          <li><strong>Surveillance.</strong> A sensor that records faces or movements can watch people who have not agreed to be watched.</li>
+          </ul>
+          <h3>Ethical responsibilities</h3>
+          <p><strong>Asimov’s laws</strong> are rules for robots, written by the science fiction writer Isaac Asimov. The first law says a robot must not harm a human, or allow a human to come to harm through doing nothing. They are fiction, not a safety standard, but they start useful discussions.</p>
+          <p><strong>Military robots</strong> raise hard questions. Should a machine ever choose when to use force? People disagree, so give reasons on both sides.</p>
+          <h3>Legal responsibilities</h3>
+          <ul>
+          <li><strong>Safety and liability.</strong> Liability means being legally responsible for harm. If a machine injures someone, who is responsible? The owner, maker and programmer may share responsibility. The answer depends on the law where you live.</li>
+          <li><strong>Privacy acts.</strong> In Australia, the <em>Privacy Act 1988</em> (Cth) is a national law. Its Australian Privacy Principles set rules for many organisations about how they collect, use and store personal information.</li>
+          </ul>
+          <div class="callout info"><strong>Scenario</strong> A school installs a bin with a camera that records faces to count users. Nobody has asked the students. A sensor that only counts lid openings collects far less personal information.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Consider, name a social, ethical or legal effect and say who it affects. Give one view for and one against, then a sensible response. A common slip is to list effects without saying who is affected.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Asimov’s laws do not say how to build a safe machine. Write one situation where the laws are unclear, such as a robot that cannot tell whether a person is hurt. Explain why real designs need more than these laws.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="diverse-perspectives">
+          <h2 class="syllabus-phase">Diverse Perspectives on Automation</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> mechatronic and automated systems considering the perspectives of diverse groups, including Aboriginal and Torres Strait Islander Peoples, culturally and linguistically diverse people, people of different ages and gender, and people with disability</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Permissions and protocols for capturing images, voice or video of Aboriginal Peoples.</li><li>Understanding of Native Title and access to land for automated vehicles.</li><li>Supporting independence for some people with disability through autonomous transport or robotic prosthetics.</li></ul>
+
+          <p>The same system can affect different people in different ways. A design that suits one group may fail another. To <strong>explore</strong> a system, ask who it was designed for, and who was left out of the design.</p>
+          <h3>Images, voice and video of Aboriginal Peoples</h3>
+          <p>A bin or robot with a camera or microphone may capture images, voices or video. For Aboriginal and Torres Strait Islander Peoples, this can involve cultural protocols and consent. Ask the local Aboriginal community what permission and protocols apply before you record. Do not assume one rule fits every community. Recordings of stories or cultural material can be <strong>Indigenous Cultural and Intellectual Property (ICIP)</strong>, so the community may have rights over them.</p>
+          <h3>Native Title and access to land</h3>
+          <p>An automated mower or a delivery robot may need to travel over land. <strong>Native Title</strong> is a recognition in Australian law of some Aboriginal and Torres Strait Islander Peoples’ rights and interests in land, where those rights still exist. Before you test on any land, find out who has rights to it, and talk with the community or the people who manage it. Permission matters more than convenience.</p>
+          <h3>Supporting independence for people with disability</h3>
+          <p>An autonomous wheelchair or a robotic prosthetic (an artificial limb with motors) can help a person move or do tasks on their own. Design with people with disability, not just for them. Ask what they need, and test with them.</p>
+          <h3>Age, gender, language and background</h3>
+          <p>A voice-controlled bin might not understand every accent. Small buttons may be hard for young children or older people to press. Test with a varied group of users, so you find problems early.</p>
+          <p>People of different genders can have different needs and experiences with the same system. Do not assume what one group needs. Ask each tester what worked for them, and what did not.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, a strong answer names one group and a specific effect on that group. It also gives a question you would ask them and a change to the design. A common slip is to make claims about a whole group, such as “older people cannot use technology”. Ask people instead of guessing.</div>
+        </section>
+
+        <div class="quiz" data-quiz="mech-1"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  RESEARCHING AND PLANNING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 2</span>
+          <span class="part-name">Researching and planning</span>
+        </div>
+
+        <aside class="sd topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>Before you build, you research and plan. This part helps you compare designs, choose sensors, motors and control boards, and write clear algorithms. Good planning saves time, money and mistakes later.</p>
+          <p class="breakout-question">Which part of the hands-free bin would you choose first, and what would you need to find out before you chose it?</p>
+        </aside>
+
+        <section id="evolution-of-systems">
+          <h2 class="syllabus-phase">How Mechatronic Systems Have Evolved</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> how mechatronic and automated systems have evolved in response to people&#x27;s needs and opportunities</em></p>
+
+          <p>Early machines were mostly <strong>mechanical</strong>. They used gears, levers and simple switches to do their work. Over time, people added sensors, then computer control. Each change grew from a need or an opportunity.</p>
+          <ul>
+          <li><strong>Mechanical stage.</strong> Machines used gears, levers and timers. A simple timer could run a washing machine through a set cycle.</li>
+          <li><strong>Electronic stage.</strong> Sensors and simple circuits let machines react to change. An automatic door could open when a sensor noticed a person.</li>
+          <li><strong>Computer-controlled stage.</strong> Small microcontrollers let a program decide how a machine behaves. The same parts can do different jobs when the program changes.</li>
+          </ul>
+          <p>The three stages are a simplified model of how automatic doors developed, not a precise history. Real doors did not all change in these neat steps. Some older automatic doors used a push button or a pressure mat, as Part 1 described.</p>
+          <p>Parts also became smaller and cheaper. This made machines easier to place in new locations. The table shows some needs and the changes that met them.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Need</th><th>Change that met it</th><th>Example</th></tr></thead>
+          <tbody>
+          <tr><td>Save effort on routine tasks</td><td>Mechanical timers and switches</td><td>A washing machine that runs a set cycle</td></tr>
+          <tr><td>Respond to people without touching anything</td><td>Sensors</td><td>An automatic door</td></tr>
+          <tr><td>Do repeated or dangerous work accurately</td><td>Programmed robot arms</td><td>A robot arm that repeats the same weld in a factory</td></tr>
+          <tr><td>Help people do tasks on their own</td><td>Robotic prosthetics and autonomous wheelchairs</td><td>A prosthetic hand that responds to the user’s control</td></tr>
+          </tbody></table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Timeline</span></p>
+              <h4 class="figure-title">Three stages of change for an automatic door</h4>
+              <p class="figure-lead">A timeline that runs from earlier (left) to later (right). Under each stage is the need, or the opportunity, that the change met. It is a simplified model of how automatic doors developed, not a precise history.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-timeline-door"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each stage grew from a need or an opportunity, not from a new gadget alone.</li><li>The electronic stage added sensors, so people no longer had to touch the door.</li><li>In the computer-controlled stage, the same parts can do a new job when the program changes.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Choose another everyday device, such as a washing machine. Put its changes in order, and write the need that each change met.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Describe, name a need, the change it led to and one example. A common slip is to describe only the newest device. A strong answer shows the change over time, not just the final product.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="design-principles">
+          <h2 class="syllabus-phase">Design Principles for Mechatronic Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> design principles and issues relevant to mechatronic and automated systems</em></p>
+
+          <p><strong>Design principles</strong> are guidelines that help you make good choices. They are not rules that must always be followed. Use each one as a question you ask about your design.</p>
+          <ul>
+          <li><strong>Safety first.</strong> Can the system hurt someone? A moving lid can pinch fingers, so its speed and stopping points matter.</li>
+          <li><strong>Keep it simple.</strong> Fewer parts usually mean fewer faults. One sensor is easier to test than five.</li>
+          <li><strong>Build in modules.</strong> A module is a separate part, such as the sensor unit or the lid unit. Each one can be built and tested on its own.</li>
+          <li><strong>Design for testing.</strong> Include a way to check each part, such as a test button or a printed sensor reading.</li>
+          <li><strong>Plan for power.</strong> Batteries run out. A bigger battery often lasts longer, but it is heavier and costs more.</li>
+          <li><strong>Design for the user.</strong> Think about height, reach and how easy the bin is to use for different people.</li>
+          </ul>
+          <p>Principles often pull against each other. This is a <strong>trade-off</strong>. A bigger battery helps the bin run all day, but it adds weight and cost, and it must be disposed of carefully later.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, name two principles, explain how each one shapes a decision, and give one issue or trade-off. A common slip is to list principles with no link to a design. A strong answer says, for example, “Safety first means the lid must move slowly enough for a hand to clear.”</div>
+          <div class="callout tip"><strong>Try this</strong> Sketch a bin lid on paper. Mark where a hand could be and where a finger could get trapped. Then write one principle that would change your sketch.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="alternative-designs">
+          <h2 class="syllabus-phase">Comparing Alternative Designs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Generate</strong> alternative designs and evaluate them against the requirements to select a preferred design</em></p>
+
+          <p>A good designer does not stop at the first idea. They <strong>generate</strong> two or three <strong>alternative designs</strong>, check each one against the requirements, and pick the best.</p>
+          <ol>
+          <li>List the requirements to check, such as FR1 (the lid opens when a hand is close).</li>
+          <li>Sketch two or three designs that might meet them.</li>
+          <li>Check each design against each requirement. Mark it Yes, Partly or No.</li>
+          <li>Choose the preferred design, and give a reason based on the requirements.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> Three designs for the hands-free bin lid:
+          <ul>
+          <li><strong>Design A:</strong> a distance sensor and a motor that lift the lid.</li>
+          <li><strong>Design B:</strong> a foot pedal that lifts the lid with a lever. There are no electronics.</li>
+          <li><strong>Design C:</strong> a push button on the lid, with a microcontroller and a motor.</li>
+          </ul>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Check</th><th>Design A</th><th>Design B</th><th>Design C</th></tr></thead>
+          <tbody>
+          <tr><td>FR1: opens when a hand is close</td><td>Yes</td><td>No</td><td>No</td></tr>
+          <tr><td>Non-functional: built in one lesson</td><td>Partly</td><td>Yes</td><td>Partly</td></tr>
+          </tbody></table></div>
+          <p>Design A is the preferred design. It is the only one that meets FR1. Its wiring takes longer than Design B, but the main requirement comes first. Design B is simple to build, but it does not meet the hands-free need. Another student could mark some cells differently, as long as they give a reason.</p>
+          </div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Generate and evaluate, show at least two alternatives, check each one against the requirements, and choose one with a reason. A common slip is to pick the design you like first, then look for reasons to support it.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Weight your requirements. Give 2 points for Yes, 1 for Partly and 0 for No, and count the FR1 row double. Work out each design’s total. Does the weighting change your choice? Explain when a weighted table is useful.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="control-systems">
+          <h2 class="syllabus-phase">Choosing Control Systems and Microcontrollers</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select and justify</strong> control systems, components, microcontrollers and co-processors for a mechatronic or automated system</em></p>
+
+          <p>The <strong>control system</strong> reads the inputs and decides the outputs. In most school projects it is a <strong>microcontroller</strong> running a program. Choose it by matching what your system needs to do.</p>
+          <p>Check these criteria when you choose a control system or another component:</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Criterion</th><th>Question to ask</th></tr></thead>
+          <tbody>
+          <tr><td>Connections</td><td>Does it have enough connections for every sensor and actuator?</td></tr>
+          <tr><td>Memory and speed</td><td>Can it hold the program and respond fast enough for the job?</td></tr>
+          <tr><td>Power use</td><td>Will it run for as long as the system needs on its battery?</td></tr>
+          <tr><td>Size</td><td>Will it fit inside the bin without touching the lid?</td></tr>
+          <tr><td>Language and support</td><td>Does it work with the language your class uses, and are there clear instructions?</td></tr>
+          <tr><td>Cost</td><td>Do the parts fit the budget?</td></tr>
+          </tbody></table></div>
+          <p>A <strong>co-processor</strong> is a separate chip that helps the main processor with one job. Many school systems do not need one. Add one only if the main processor cannot keep up.</p>
+          <p>Justify each choice in one sentence, such as: “I chose this board because it has enough free connections for the sensor and motor.”</p>
+          <div class="callout warning"><strong>Watch out</strong> Use only low-voltage, battery-powered kits, with a teacher or adult supervising. Never connect a system to mains power, and never solder without adult supervision.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Select and justify, name the choice, give two criteria and link each one to a need of the system. A common slip is to pick the most powerful board when a simple one does the job.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Compare a microcontroller with a single-board computer. A microcontroller usually runs one program for one job. A single-board computer usually runs an operating system, so it can run many programs. Decide which one the bin needs, and justify your choice.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="choosing-sensors">
+          <h2 class="syllabus-phase">Choosing Sensors for Input</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select and justify</strong> sensors for a mechatronic or automated system</em></p>
+
+          <p>A <strong>sensor</strong> detects an input. Choose one by asking what the system must detect, and how reliably. Sensors give readings in two main forms.</p>
+          <ul>
+          <li>A switch gives an <strong>on or off</strong> signal, such as a button that is pressed or not.</li>
+          <li>A light sensor gives a <strong>value across a range</strong>, such as how bright a room is.</li>
+          </ul>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Sensor</th><th>What it detects</th><th>Possible use</th></tr></thead>
+          <tbody>
+          <tr><td>Push button or switch</td><td>Whether it is pressed</td><td>A manual override on the bin</td></tr>
+          <tr><td>Light sensor</td><td>How bright the light is</td><td>Turning a light on at night</td></tr>
+          <tr><td>Temperature sensor</td><td>How warm something is</td><td>Warning that a room is too warm</td></tr>
+          <tr><td>Distance sensor (ultrasonic or infrared)</td><td>How far away an object is</td><td>Detecting a hand near the bin</td></tr>
+          <tr><td>Motion sensor (passive infrared, PIR)</td><td>Movement of a warm object nearby</td><td>Turning on a light when someone walks in</td></tr>
+          </tbody></table></div>
+          <p>To justify a sensor, name it, say what it detects and give two reasons linked to the system. For the bin, these could include its range and how well it works in the canteen’s light. Bright light can affect some sensors, so test in the real room.</p>
+          <div class="callout tip"><strong>Try this</strong> If your class has a light sensor, cover it with your hand, then uncover it. Record what the reading does. Then explain why a switch would not give you the same kind of information.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Select and justify, name the sensor, what it detects and two linked reasons. A common slip is to choose a sensor that detects the wrong thing, such as a light sensor for a hand.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="choosing-actuators">
+          <h2 class="syllabus-phase">Choosing Actuators for Movement</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select and justify</strong> actuators for a mechatronic or automated system</em></p>
+
+          <p>An <strong>actuator</strong> turns a signal into movement or action. Choose one by asking what movement the system needs. Then check the strength, speed, precision and power it needs.</p>
+          <ul>
+          <li><strong>DC motor.</strong> Spins continuously while it has power. Useful for wheels or a fan.</li>
+          <li><strong>Servo motor.</strong> Turns to a set angle and holds it there. Useful for lifting a lid to a fixed position.</li>
+          <li><strong>Stepper motor.</strong> Moves in small, counted steps. Useful when a position must be precise.</li>
+          <li><strong>Solenoid.</strong> A coil that pushes or pulls a rod when it is switched on. Useful for a short, sharp movement.</li>
+          </ul>
+          <p>Lights and buzzers are output devices, and some systems treat them as actuators. Check how your class uses the word.</p>
+          <p>For the bin lid, a servo motor suits the job well. It can turn to an open position and hold it. A DC motor with gears could also work. Unless you add a way to check its position, the lid might not stop in the same place every time.</p>
+          <div class="callout warning"><strong>Watch out</strong> Moving parts can pinch fingers and catch hair. Use battery-powered, low-voltage kits only, keep hands clear, and work under a teacher’s supervision.</div>
+          <div class="callout tip"><strong>Try this</strong> List every movement your system needs. Next to each one, write “spin”, “turn to an angle”, “step” or “push and pull”. Then match an actuator to each word.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Select and justify, name the actuator, the movement it makes and two reasons. A common slip is to use a motor that spins continuously when the job needs a fixed angle.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A servo is told which angle to move to. A stepper moves a counted number of steps from its start point. Say which one suits the bin lid, and describe what could go wrong if a stepper motor missed steps.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="choosing-end-effectors">
+          <h2 class="syllabus-phase">Choosing End Effectors and Manipulators</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select and justify</strong> end effectors/manipulators for a mechatronic or automated system</em></p>
+
+          <p>A <strong>manipulator</strong> is a robot arm made of links and joints. The <strong>end effector</strong> is the tool at the end of the arm that touches the object. Examples include a two-finger gripper, a suction cup and a magnet.</p>
+          <p>Choose the end effector by looking closely at the object. Ask:</p>
+          <ul>
+          <li>Is it flat, round or an odd shape?</li>
+          <li>Is it heavy, light or easily damaged?</li>
+          <li>Is it metal? A magnet only picks up magnetic metals.</li>
+          <li>Must it be released quickly, or held for a long time?</li>
+          </ul>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Object</th><th>Suitable end effector</th><th>Reason</th></tr></thead>
+          <tbody>
+          <tr><td>A plastic cup</td><td>Two-finger gripper</td><td>The cup has sides a gripper can hold. Check that it does not crush the cup.</td></tr>
+          <tr><td>A flat, smooth card</td><td>Suction cup</td><td>The cup can seal onto a flat, smooth surface.</td></tr>
+          <tr><td>A steel paperclip</td><td>Magnet</td><td>Steel is magnetic, so a magnet can hold it.</td></tr>
+          </tbody></table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Parts of a robot arm</h4>
+              <p class="figure-lead">A manipulator is a robot arm made of links and joints. The end effector is the tool at its end. The dashed box shows the whole manipulator.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-robot-arm"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>A joint is where two parts of the arm meet and can turn. A link is the solid part between two joints, or between a joint and the gripper.</li><li>The end effector, here a two-finger gripper, is the only part that touches the object.</li><li>Changing the end effector changes what the arm can pick up, even if the arm itself stays the same.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Hold your arm out and find your elbow and shoulder. Label them as joints, your upper arm and forearm as links, and your hand as the end effector.</p>
+            </div>
+          </figure>
+          <p>Safety matters too. Classroom robots should not use sharp, hot or heavy tools as end effectors. Keep fingers clear of the gripper while it moves.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick three objects from your desk. For each one, choose an end effector and give one reason. Then say what could go wrong with your choice.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Select and justify, name the object’s key feature, pick the end effector and give a reason. A common slip is to choose a gripper for a fragile object that it could crush.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="motion-requirements">
+          <h2 class="syllabus-phase">Motion Needed by Mechatronic Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate</strong> motion required for mechatronic and automated systems</em></p>
+
+          <p>Motion is what the system must do with its parts. Before you choose an actuator, list every movement the system must make. Then describe each one.</p>
+          <ul>
+          <li><strong>Linear motion</strong> is movement in a straight line, such as a door sliding along a track.</li>
+          <li><strong>Rotational motion</strong> is turning around a point or axis, such as a lid turning on a hinge.</li>
+          <li><strong>Oscillating motion</strong> is swinging back and forth through a set arc, such as a windscreen wiper.</li>
+          </ul>
+          <p>For each movement, record:</p>
+          <ul>
+          <li>the type of motion and its direction</li>
+          <li>how far it must go, such as to a set angle</li>
+          <li>how fast it must move</li>
+          <li>what could block it, such as a bag hanging in the lid’s path</li>
+          <li>whether it must return to its start position</li>
+          </ul>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Movement</th><th>Type</th><th>How far and how fast</th><th>Possible actuator</th></tr></thead>
+          <tbody>
+          <tr><td>Lid opens</td><td>Rotational</td><td>To a made-up open angle, slowly enough to be safe</td><td>Servo motor</td></tr>
+          <tr><td>Lid closes</td><td>Rotational, in reverse</td><td>Back to the closed position, at the same safe speed</td><td>Servo motor</td></tr>
+          </tbody></table></div>
+          <p>Many students forget the return movement. A lid that opens but never closes has failed, even if the opening worked well.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Linear, rotational and oscillating motion</h4>
+              <p class="figure-lead">Three sketches of the three types of motion. Each arrow shows the direction the moving part travels.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-motion-types"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Linear motion goes in a straight line, like a door sliding along a track.</li><li>Rotational motion turns around one point, like a lid on a hinge.</li><li>Oscillating motion swings back and forth, so its arrow points both ways.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Sketch a windscreen wiper on paper. Label its motion with one of the three types, and write how far it moves.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Find a moving object in your classroom, such as a door, a chair or a window. Write its type of motion, then one thing that might block it.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Investigate, name each movement, its type, and how far and how fast it must go. Say what could limit it. A common slip is to forget the return movement.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-privacy-security">
+          <h2 class="syllabus-phase">Collecting Data with Privacy and Security</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate</strong> data collection and interpretation adhering to privacy and cybersecurity principles, including specify what data is collected, who owns it, and how it will be protected</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Data collected: recording smartphone GPS data.</li><li>Ownership: users and vendors, suspending collection of data, cultural considerations such as Indigenous Cultural and Intellectual Property (ICIP).</li><li>Who has access: onselling of data to a third party; law enforcement access to data.</li><li>Protection: password protection, encryption or legal protection over how the data can be used.</li></ul>
+
+          <p>A mechatronic system can collect data. Before it collects anything, answer four questions:</p>
+          <ol>
+          <li><strong>What data is collected?</strong> Be specific, not vague.</li>
+          <li><strong>Who owns it?</strong> The user, the company that makes the device, or both?</li>
+          <li><strong>Who can access it?</strong> Think about selling data to a third party, or sharing it with law enforcement.</li>
+          <li><strong>How is it protected?</strong> Passwords, encryption and privacy law can each help.</li>
+          </ol>
+          <p>Consider a running app that records GPS data. A GPS route can show where a person lives, plays sport and goes to school. Ownership, access and protection matter because that information is personal.</p>
+          <div class="callout info"><strong>Worked example</strong> A school tests a bin lid that only counts how many times it opens.
+          <ol>
+          <li><strong>Data:</strong> a count of lid openings, with no names or faces.</li>
+          <li><strong>Owner:</strong> the school.</li>
+          <li><strong>Access:</strong> only the bin team can see the count.</li>
+          <li><strong>Protection:</strong> the count is stored in a password-protected account.</li>
+          </ol>
+          </div>
+          <p><strong>Encryption</strong> converts data into a form that only the intended person can read. A password controls who can log in. Encryption protects the data itself.</p>
+          <p>Some data is about communities. Aboriginal and Torres Strait Islander communities may have rights over data about them. The idea is called <em>Indigenous Data Sovereignty</em>, which means communities have a right to decide how data about them is collected, owned and used. Recordings of stories or cultural material can also be <em>Indigenous Cultural and Intellectual Property (ICIP)</em>. Ask the community before you collect anything about them.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Investigate, answer all four questions for one set of data, then name one risk and one protection. A common slip is to skip “who owns it?”. Ownership and access are different questions.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Explain the difference between a password and encryption. A password controls who can log in. Encryption scrambles the data itself, so it cannot be read without the right key. Then explain when a system should suspend data collection, and what to do with data already collected.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-types-code">
+          <h2 class="syllabus-phase">Data Types and Structured Code</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Represent</strong> data and code to facilitate computation, including selecting appropriate data types, understanding data type limitations and structuring code systematically</em></p>
+
+          <p>A <strong>data type</strong> tells the computer what kind of value a <strong>variable</strong> holds. A variable is a labelled box that stores a value. Choosing the right type prevents many errors.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Data type</th><th>Holds</th><th>Example</th><th>Limit</th></tr></thead>
+          <tbody>
+          <tr><td>Integer</td><td>Whole numbers</td><td>3 bins</td><td>Cannot store a decimal part</td></tr>
+          <tr><td>Float</td><td>Numbers with decimals</td><td>21.5</td><td>Some decimals can only be stored as approximations</td></tr>
+          <tr><td>String</td><td>Text</td><td>“Canteen bin”</td><td>Cannot be used in sums until it is converted</td></tr>
+          <tr><td>Boolean</td><td>True or False</td><td>lid_open = False</td><td>Only two values</td></tr>
+          </tbody></table></div>
+          <div class="code-block"><pre><code class="language-python"># Example only: the names are made up and are not tied to one board.
+lid_distance = 15.5        # float: a sensor reading can have decimals
+trigger_distance = 30      # integer: a whole-number setting
+bin_name = "Canteen bin"   # string: text
+lid_open = False           # boolean: True or False only</code></pre></div>
+          <p>Structured code is easier to read and check:</p>
+          <ul>
+          <li>Use names that say what a variable holds, such as <code>trigger_distance</code>.</li>
+          <li>Group related steps into a <strong>function</strong>, a named block of code that can be reused.</li>
+          <li>Indent the steps inside an IF or a loop, so the structure is clear.</li>
+          <li>Add comments that explain why, not just what.</li>
+          </ul>
+          <div class="callout assessor"><strong>Show what you know</strong> For Represent, choose a type for each value, give a reason from the data and name one limit. A common slip is to store a decimal reading in an integer, which cannot hold the decimal part.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> In Python, "20" + "5" gives "205", because both values are text and adding text joins it. Converting first gives 25: int("20") + int("5"). Explain why a sensor reading stored as text must be converted before it is compared with the trigger distance.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="flowcharts-pseudocode">
+          <h2 class="syllabus-phase">Planning Algorithms with Flowcharts and Pseudocode</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Represent</strong> algorithms using flowcharts and pseudocode</em></p>
+
+          <p>A <strong>flowchart</strong> shows the steps of an <strong>algorithm</strong> as shapes and arrows. <strong>Pseudocode</strong> writes the same steps as short, plain-English lines. Both help you plan before you code.</p>
+          <ul>
+          <li><strong>Terminator</strong> (rounded): START or BEGIN at the top, END at the bottom.</li>
+          <li><strong>Process</strong> (rectangle): an action, such as “open lid”.</li>
+          <li><strong>Decision</strong> (diamond): a yes or no question. Label both exits.</li>
+          <li><strong>Input or output</strong> (parallelogram): data coming in or going out.</li>
+          </ul>
+          <p>Pseudocode for the bin. This is an example, not tied to any one board:</p>
+          <div class="code-block"><pre><code class="language-text">START
+REPEAT forever
+    SET distance TO read distance sensor
+    IF distance is less than trigger distance THEN
+        open lid
+    ELSE
+        close lid
+    END IF
+END REPEAT</code></pre></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Flowchart</span></p>
+              <h4 class="figure-title">The bin lid as a flowchart</h4>
+              <p class="figure-lead">A flowchart of the pseudocode above. Terminators are rounded, steps are rectangles, the decision is a diamond, and both of its exits are labelled.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-flow-bin"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>After each action, the program goes back to read the sensor. This is the loop.</li><li>The decision has two exits, Yes and No, and each one is labelled.</li><li>END is reached only when the program stops. The loop itself does not end on its own.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>With a trigger distance of 30, follow the flowchart for readings of 40, 29 and 30. Write down what the lid does for each reading.</p>
+            </div>
+          </figure>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Algorithm</strong><span>A step-by-step procedure for solving a problem.</span></div>
+          <div class="key-term-item"><strong>Flowchart</strong><span>A diagram that shows the steps of an algorithm using shapes and arrows.</span></div>
+          <div class="key-term-item"><strong>Pseudocode</strong><span>Short, plain-English lines that describe an algorithm before it is coded.</span></div>
+          <div class="key-term-item"><strong>Decision</strong><span>A step that asks a yes or no question, with a labelled exit for each answer.</span></div>
+          </div>
+          <div class="callout tip"><strong>Try this</strong> Draw the bin algorithm as a flowchart on paper. Check that every decision has a Yes exit and a No exit.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Represent, use START and END, label every decision exit, and write pseudocode with indentation. A common slip is to leave the No arrow unlabelled, which makes the flow unclear.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="design-modify-algorithms">
+          <h2 class="syllabus-phase">Designing and Changing Algorithms</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design or modify</strong> existing algorithms for mechatronic or automated systems</em></p>
+
+          <p>To <strong>modify</strong> an algorithm, read the existing one first. Then decide the smallest change that meets the new need. Update the flowchart and the pseudocode together, so they still match.</p>
+          <ol>
+          <li>Say what the existing algorithm does, in one sentence.</li>
+          <li>State the change, in one sentence.</li>
+          <li>Find the place where the new check belongs.</li>
+          <li>Update the pseudocode and the flowchart.</li>
+          <li>Desk check the new version (see the next section).</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> The bin needs a new rule: <em>if the bin is full, keep the lid closed and light a warning light</em>. A second sensor reports whether the bin is full. The example pseudocode below is not tied to any one board.
+          <div class="code-block"><pre><code class="language-text">START
+REPEAT forever
+    SET distance TO read distance sensor
+    SET full TO read bin-full sensor
+    IF full is true THEN
+        close lid
+        turn on warning light
+    ELSE IF distance is less than trigger distance THEN
+        open lid
+        turn off warning light
+    ELSE
+        close lid
+        turn off warning light
+    END IF
+END REPEAT</code></pre></div>
+          <p>The new check goes first. A full bin then always keeps the lid closed, even when a hand is near.</p>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Flowchart</span></p>
+              <h4 class="figure-title">Changing the bin algorithm</h4>
+              <p class="figure-lead">Two flowcharts side by side. The new version checks whether the bin is full before it checks the distance, and turns on the warning light on the full path.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-flow-compare"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The new decision, bin full?, sits before the distance decision, so a full bin always keeps the lid closed.</li><li>Only the full path turns on the warning light.</li><li>The loop in each version goes back to read the sensors, so the flowcharts still match the pseudocode.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Trace a full bin with a hand near the lid. Follow the new flowchart and say which decision the program reaches first, and what the lid does.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Write a new rule for the bin, such as “play a short sound when the lid opens”. Decide where it goes in the algorithm, then write its new line of pseudocode.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Design or modify, state the change, show where it goes and update both the pseudocode and the flowchart. A common slip is to change the pseudocode and forget the flowchart, so the two no longer match.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Explain what happens if the full check comes after the distance check. A hand near a full bin then opens the lid, and the full check is never reached. Describe a change that stops this, and say which rule should have priority, and why.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="desk-checking">
+          <h2 class="syllabus-phase">Desk Checking Your Algorithms</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Validate</strong> algorithms with desk checking</em></p>
+
+          <p>A <strong>desk check</strong> tests an algorithm by hand, before any code runs. You follow the steps on paper with sample inputs, and write down the value of each variable as you go. This is called <strong>tracing</strong>. It costs only paper and a pencil.</p>
+          <p>Use a <strong>trace table</strong>. Each row is one run, and each column is a value you need to watch. These are made-up readings for a trigger distance of 30 cm.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Run</th><th>Distance read</th><th>Is distance less than 30?</th><th>Action</th><th>Matches FR1?</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>40</td><td>No</td><td>Close lid</td><td>Yes</td></tr>
+          <tr><td>2</td><td>18</td><td>Yes</td><td>Open lid</td><td>Yes</td></tr>
+          <tr><td>3</td><td>25</td><td>Yes</td><td>Open lid</td><td>Yes</td></tr>
+          <tr><td>4</td><td>30</td><td>No</td><td>Close lid</td><td>Yes</td></tr>
+          </tbody></table></div>
+          <p>Run 4 is an edge case. The reading equals the trigger distance, and FR1 says “closer than 30 cm”, so the lid must stay closed. Now suppose a student wrote “is distance at most 30?” instead. Run 4 would open the lid, and the trace would show a fault. The desk check finds the error before any hardware is built.</p>
+          <div class="callout tip"><strong>Try this</strong> Take the pseudocode from the flowchart section. Choose four readings, including one exactly on the trigger value. Fill in a trace table, and circle any row that does not match the requirement.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Validate, fill in every column for each run. Compare the result with the requirement, and say whether the algorithm passes or what to fix. A common slip is to trace only typical values and never the edge case, such as a reading exactly equal to the trigger.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A desk check can catch a logic error, such as a wrong comparison, before anything is built. A test on the real system can catch faults a desk check misses, such as a sensor that reads badly in bright light. Explain one example of each, using the bin.</div>
+        </section>
+
+        <div class="quiz" data-quiz="mech-2"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  PRODUCING AND IMPLEMENTING                            -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 3</span>
+          <span class="part-name">Producing and implementing</span>
+        </div>
+
+        <aside class="sd topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about making. You will investigate a real problem, choose the best way to solve it, and write code that controls a machine. You will also keep a record of what you tried, so anyone can see how your project grew.</p>
+          <p>Hardware work is always low-voltage, battery-powered or simulated, and a teacher or adult supervises it. Most early work uses paper and simulated readings, so you can find mistakes before anything moves.</p>
+          <p class="breakout-question">Which everyday machine would you like to control with code, and what would its sensor need to notice first?</p>
+        </aside>
+
+        <section id="define-problem-need">
+          <h2 class="syllabus-phase">Identifying a Real-World Problem to Solve</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate</strong> a real-world problem or need that can be solved by mechatronic and/or automated systems, including breaking it down into manageable parts and interviewing stakeholders to identify their needs</em></p>
+
+          <p>Before you build anything, you need to know exactly what the problem is. To <strong>investigate</strong> a problem means to look closely at it, ask the people it affects, and write down what you find.</p>
+          <p>Students and staff touch the canteen bin lid all lunchtime. This makes the lid messy and can spread germs. A <strong>problem statement</strong> says what is wrong, who it affects and what a good answer would do.</p>
+          <p>A big problem is hard to solve in one go, so you <strong>decompose</strong> it. That means breaking it into smaller parts. Each part should be small enough to test on its own.</p>
+          <p>To learn what people need, you can <strong>interview</strong> them with a set of planned questions. Every person affected by the problem or the solution is a <strong>stakeholder</strong>, even if they never touch the machine.</p>
+          <div class="callout info"><strong>Worked example</strong> A hands-free bin lid.
+          <ol>
+          <li><strong>Write the problem:</strong> the lid is touched by many hands, so it gets dirty and can spread germs.</li>
+          <li><strong>Decompose it</strong> into four parts. (a) Notice a hand near the bin. (b) Open the lid. (c) Close it again when the hand leaves. (d) Do not close the lid on a hand or bag.</li>
+          <li><strong>Name the stakeholders:</strong> canteen staff who clean the bins, students carrying trays, and people who find lids hard to lift or press.</li>
+          <li><strong>Plan the interview:</strong> ask a canteen worker, “What happens to the lid at lunch?” and “What would help you most?”</li>
+          </ol>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Breaking the bin problem into parts</h4>
+              <p class="figure-lead">A decomposition tree. The problem sits in the top box, and each box below is one smaller part of it.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-decomp-tree"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The top box is the whole problem. Each box below it is small enough to test on its own.</li><li>The four parts together cover the problem: noticing a hand, opening, closing again and staying safe.</li><li>The last part is a safety rule, so it needs its own test.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Add a fifth box to the tree for the bin-full warning light. Say whether it is small enough to test on its own.</p>
+            </div>
+          </figure>
+          <div class="callout warning"><strong>Watch out</strong> Ask a teacher before you interview anyone at school. Say why you are asking, and let people say no. If your problem affects an Aboriginal or Torres Strait Islander community, ask that community how it would like to be consulted before you start.</div>
+          <div class="callout tip"><strong>Try this</strong> Pick a problem in your school, such as a crowded bike rack. Write it in one sentence, split it into three parts, and write two questions you would ask a stakeholder.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="existing-solutions">
+          <h2 class="syllabus-phase">Reviewing Existing Solutions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> existing solutions to the problem or related problems</em></p>
+
+          <p>An <strong>existing solution</strong> is a product, device or method that already solves the problem, or part of it. Look at these first. They save time and show what has worked for other people.</p>
+          <p>To <strong>evaluate</strong> a solution, judge it against <strong>criteria</strong>. Criteria are the things you measure it by. For the bin lid, useful criteria are: does it work without hands, does it need power, is it safe, what does it cost, and can everyone use it?</p>
+          <p>Three existing solutions could help you:</p>
+          <ul>
+          <li><strong>A foot-pedal bin.</strong> It needs no power. It does need a foot, which can be hard for some people to use.</li>
+          <li><strong>A sensor-lid bin.</strong> It opens when a sensor detects something close. It is hands-free, but it needs power, and a sensor can react to things other than hands, such as a swinging bag.</li>
+          <li><strong>A sign asking people to close the lid.</strong> It costs almost nothing, but it depends on people remembering.</li>
+          </ul>
+          <p>Evaluating means making a judgement, not just listing points. Say which criterion matters most for this canteen, which solution fits it best, and why. For a canteen where hygiene matters most, a hands-free design is the strongest of these three.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For <em>Evaluate</em>, a strong answer names at least three criteria. It gives a point for and a point against each solution. It ends with a judgement that has one clear reason. A common slip is to describe each solution and stop. Describing is not evaluating: you must say how well each one meets your criteria.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Give each criterion a weight from 1 to 3, where 3 means most important for this canteen. Score each solution from 1 to 5 on each criterion, multiply by the weight and add the totals. Then explain why the total does not settle the question alone. A solution can score well overall and still fail a safety criterion.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="modify-existing-code">
+          <h2 class="syllabus-phase">Reading and Changing Existing Code</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Interpret and modify</strong> existing programs (code) for mechatronic and/or automated systems</em></p>
+
+          <p>Most programmers spend a lot of their time changing code that already exists. To <strong>interpret</strong> code is to work out what each line does. To <strong>modify</strong> code is to change it so it does something new.</p>
+          <p>Here is a short program written by someone else. It is an example only. It uses a list of simulated distances, so no hardware is needed.</p>
+          <div class="code-block"><pre><code class="language-python"># Example only: a simulated bin lid. No hardware is used.
+readings = [80, 60, 25, 20, 90]    # simulated distances in cm
+
+for distance in readings:
+    if distance &lt; 30:              # a hand is close
+        print(distance, "cm: open the lid")
+    else:
+        print(distance, "cm: keep the lid closed")</code></pre></div>
+          <p>Read it line by line. The <code>for</code> line repeats the code once for each reading. The <code>if</code> line checks one rule. The two <code>print</code> lines show what the lid should do.</p>
+          <p>Your task: open the lid when a hand is closer than 70 cm, and count how many times it opens. Change one thing at a time, then run the program again.</p>
+          <div class="code-block"><pre><code class="language-python"># Example only: the same program, changed.
+readings = [80, 60, 25, 20, 90]
+opens = 0                          # NEW: count the times the lid opens
+for distance in readings:
+    if distance &lt; 70:              # CHANGED: threshold from 30 to 70
+        print(distance, "cm: open the lid")
+        opens = opens + 1          # NEW
+    else:
+        print(distance, "cm: keep the lid closed")
+print("Lid opened", opens, "times")   # NEW</code></pre></div>
+          <p>Now the 60 cm reading opens the lid, and the last line says <em>Lid opened 3 times</em>. If the output does not change where you expected, check that you edited the line that actually runs.</p>
+          <div class="callout warning"><strong>Watch out</strong> If you change three lines and the output goes wrong, you will not know which change caused it. Change one line, run the program, check the result, then go on.</div>
+          <div class="callout tip"><strong>Try this</strong> Add a comment that says NEW or CHANGED to every new or changed line. Your teacher can then see exactly what you did.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="modular-programs">
+          <h2 class="syllabus-phase">Building Modular Programs with Functions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design and implement</strong> modular programs (code) with functions for mechatronic and/or automated systems</em></p>
+
+          <p>A <strong>module</strong> is a part of a program that does one job. In Python, you usually build a module from one or more <strong>functions</strong>. A module can also be saved as its own file, so other programs can use it. A function is a named block of code. It takes an input, does its job and gives back a result.</p>
+          <p>Why split a program this way? You can test one function on its own. You can reuse it in another program. And when something breaks, you know where to look first.</p>
+          <p>Here is the lid rule written as two small functions. The first answers one question. The second turns that answer into a message. It uses simulated readings, so it is an example only.</p>
+          <div class="code-block"><pre><code class="language-python"># Example only: simulated readings, no hardware.
+def lid_should_open(distance, threshold=30):
+    """Return True if the lid should open."""
+    return distance &lt; threshold
+
+def describe(distance):
+    if lid_should_open(distance):
+        return "open the lid"
+    return "keep the lid closed"
+
+for d in [80, 25, 20]:
+    print(d, "cm:", describe(d))</code></pre></div>
+          <p>Read it from the top. <code>def</code> starts a function, and its name tells you what the function is for. <code>return</code> sends an answer back to the line that called the function.</p>
+          <p>To design a modular program, follow three steps. First, list the jobs the program must do. Second, give each job one function. Third, write the main loop last, so it only calls the functions in order.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Flowchart</span></p>
+              <h4 class="figure-title">The lid rule as a flowchart</h4>
+              <p class="figure-lead">A flowchart of the lid rule in the code above. The decision is a diamond, both exits are labelled, and both paths join at END.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-flow-lid-rule"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The decision asks one question: is the distance less than 30?</li><li>Yes and No each lead to one action, and both actions lead to END.</li><li>The 30 cm limit is a made-up threshold for this example. A real bin would need its own limit, tested on the hardware.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Change the decision to “distance at most 30?” and trace a reading of exactly 30. Does the lid open? Explain your answer.</p>
+            </div>
+          </figure>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Save <code>lid_should_open</code> in its own file called <code>lid_rules.py</code>, then use <code>import lid_rules</code> in the main program. Test the rule in its own file first. Think about what could go wrong if two people change the same shared rule at once, and how a team could prevent that.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="iterative-project">
+          <h2 class="syllabus-phase">Managing an Iterative Project</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Plan and manage</strong> a project using an iterative approach</em></p>
+
+          <p>An <strong>iterative approach</strong> builds a project in small cycles. Each cycle, called an <strong>iteration</strong>, makes a small working version, tests it and improves it. Each repeat gets you a little closer to the goal.</p>
+          <p><strong>Project management</strong> is the process of planning, organising, controlling resources, monitoring timelines and activities, and completing a project to reach a goal that meets identified criteria. An iterative plan helps here, because every iteration has a clear goal you can check.</p>
+          <p>A plan for the hands-free bin lid could look like this:</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Iteration</th><th>Goal</th><th>Test</th><th>Review question</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>Run the lid rule on paper and on a list of simulated readings.</td><td>Does the output match the desk check?</td><td>Is the rule right?</td></tr>
+          <tr><td>2</td><td>Read a distance sensor on a low-voltage, battery-powered set-up that a teacher has checked, and print the readings.</td><td>Are the readings steady for a flat card held still at 20 cm?</td><td>Are the readings steady enough to use?</td></tr>
+          <tr><td>3</td><td>Add the lid motor and the two-readings check.</td><td>Does the lid open for a hand and ignore one odd reading?</td><td>Is the lid safe to use?</td></tr>
+          <tr><td>4</td><td>Test with several people and fix what goes wrong.</td><td>Do all test cases pass?</td><td>What is left to improve?</td></tr>
+          </tbody>
+          </table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Cycle</span></p>
+              <h4 class="figure-title">One iteration, repeated</h4>
+              <p class="figure-lead">A cycle of four steps. Each trip round the cycle is one iteration, and the arrow from Review back to Plan starts the next one.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-cycle-iteration"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each iteration has a small goal you can check, as in the plan table above.</li><li>The Review step asks what is left to improve. Its answer feeds the next Plan step.</li><li>Each trip round the cycle gives a working version you can test, not a finished product.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Write one goal, one test and one review question for the next iteration of the bin lid.</p>
+            </div>
+          </figure>
+          <p>Write the plan before you start, and record the date you finish each iteration. You will need these notes for the project record later in this part.</p>
+          <div class="callout warning"><strong>Watch out</strong> A plan that says only “make it work” is hard to finish. Give each iteration one goal and one test, so you can tell when it is done.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="build-the-system">
+          <h2 class="syllabus-phase">Building Your Mechatronic System</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Build</strong> a mechatronic system using the preferred design and code in a general-purpose programming language</em></p>
+
+          <p>To <strong>build</strong> a mechatronic system, you join three kinds of part. A <strong>sensor</strong> detects input from the world around it. A <strong>microcontroller</strong> is a small computer that reads the sensor and makes decisions. An <strong>actuator</strong> is a device that turns a control signal into movement or action, such as a motor.</p>
+          <div class="callout warning"><strong>Safety first</strong> Use only low-voltage, battery-powered or simulated systems. Never work with mains power, and never solder unless a trained adult is supervising. A teacher or adult must supervise any hardware. If a part gets hot, smells or makes a strange noise, stop, switch it off and tell the adult.</div>
+          <p>The control code runs in a <strong>control loop</strong>. A loop repeats three steps: read the sensor, decide what to do, then act. The example below is a simulated control loop written in Python. It is not tied to one board. Boards that run MicroPython use similar code.</p>
+          <div class="code-block"><pre><code class="language-python"># Example only: a control loop for a bin lid.
+# read_distance() and set_lid() are stand-ins for real hardware code.
+simulated = iter([80, 25, 20, 90])   # made-up sensor readings
+THRESHOLD = 30                       # made-up limit in cm
+
+def read_distance():
+    return next(simulated)           # stand-in for the sensor
+def set_lid(is_open):
+    print("lid", "OPEN" if is_open else "CLOSED")
+
+for step in range(4):                # four checks
+    if read_distance() &lt; THRESHOLD:
+        set_lid(True)                # hand close: open
+    else:
+        set_lid(False)               # nothing close: keep closed</code></pre></div>
+          <p>Trace the program on paper first. Each row is one step.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Reading (cm)</th><th>Under 30?</th><th>Lid</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>80</td><td>No</td><td>Closed</td></tr>
+          <tr><td>2</td><td>25</td><td>Yes</td><td>Open</td></tr>
+          <tr><td>3</td><td>20</td><td>Yes</td><td>Open</td></tr>
+          <tr><td>4</td><td>90</td><td>No</td><td>Closed</td></tr>
+          </tbody>
+          </table></div>
+          <p>Run the simulated version first. Connect real hardware only when your teacher says so.</p>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Sensor</strong><span>A device that detects and responds to some type of input from the physical environment.</span></div>
+          <div class="key-term-item"><strong>Microcontroller</strong><span>A small computer built for specific tasks, which reads data from sensors and makes decisions.</span></div>
+          <div class="key-term-item"><strong>Actuator</strong><span>A device that turns a control signal into movement or action.</span></div>
+          <div class="key-term-item"><strong>Control loop</strong><span>A set of steps that repeats: read, decide, act.</span></div>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Make the loop stop when the readings run out, and explain why a real control loop needs a planned stop. Ask your teacher why motors are often driven through a separate circuit, not straight from a small board’s pins.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="apply-algorithms">
+          <h2 class="syllabus-phase">Applying Algorithms and Data Structures</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Apply</strong> selected algorithms and data structures for mechatronic or automated systems</em></p>
+
+          <p>A <strong>data structure</strong> is a way of storing many items so a program can use them. A <strong>list</strong> is one example. It holds several values in order, like a row of labelled boxes. An <strong>algorithm</strong> is a step-by-step procedure that solves a problem.</p>
+          <p>A single reading can be wrong. A bag swinging past the sensor can give one close reading for a moment. To avoid opening the lid for one odd reading, use a simple algorithm: open only after <strong>two close readings in a row</strong>. This is a similar idea to <strong>debouncing</strong>, which usually means ignoring the fast on-off bounce from a switch. Both wait to make sure a signal is real.</p>
+          <p>The program below uses a list of readings and a variable called <code>previous_close</code>, which remembers the last reading.</p>
+          <div class="code-block"><pre><code class="language-python"># Example only: open only after two close readings in a row.
+readings = [80, 25, 90, 20, 22, 95]   # simulated distances in cm
+THRESHOLD = 30
+lid_open = False
+previous_close = False                # was the last reading close?
+
+for distance in readings:
+    close_now = distance &lt; THRESHOLD
+    if close_now and previous_close:  # two close readings in a row
+        lid_open = True
+    elif not close_now:
+        lid_open = False
+    previous_close = close_now
+    print(distance, "lid open" if lid_open else "lid closed")</code></pre></div>
+          <p>Trace it with the table. Each row is one reading.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Reading (cm)</th><th>Under 30 now?</th><th>Under 30 before?</th><th>Lid</th></tr></thead>
+          <tbody>
+          <tr><td>80</td><td>No</td><td>No</td><td>Closed</td></tr>
+          <tr><td>25</td><td>Yes</td><td>No</td><td>Closed</td></tr>
+          <tr><td>90</td><td>No</td><td>Yes</td><td>Closed</td></tr>
+          <tr><td>20</td><td>Yes</td><td>No</td><td>Closed</td></tr>
+          <tr><td>22</td><td>Yes</td><td>Yes</td><td>Open</td></tr>
+          <tr><td>95</td><td>No</td><td>Yes</td><td>Closed</td></tr>
+          </tbody>
+          </table></div>
+          <p>The reading of 25 cm is close, but the reading before it was not, so the lid stays closed. The reading of 22 cm is close, and so was the one before it (20 cm), so the lid opens.</p>
+          <div class="callout tip"><strong>Try this</strong> Change the rule so it needs three close readings in a row. Trace the new version on paper first, then run it and check that the two results match.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-and-debug">
+          <h2 class="syllabus-phase">Testing Programs and Debugging Errors</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Validate</strong> programs using test cases and debug a range of errors</em></p>
+
+          <p>To <strong>validate</strong> a program is to check that it does what it should. You do this with <strong>test cases</strong>. A test case has an input (what the program receives), an expected output (what should happen) and a result (what actually happened). Write the expected output before you run the test.</p>
+          <p>Test the edges of a rule, not just the middle. A <strong>boundary test</strong> uses a value just below a limit, the limit itself and a value just above it.</p>
+          <p>Here are five test cases. The lid should open when the distance is less than 30 cm.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Test</th><th>Input (cm)</th><th>Expected output</th><th>Actual output</th><th>Result</th></tr></thead>
+          <tbody>
+          <tr><td>PT1</td><td>80</td><td>Keep closed</td><td>Keep closed</td><td>Pass</td></tr>
+          <tr><td>PT2</td><td>25</td><td>Open</td><td>Open</td><td>Pass</td></tr>
+          <tr><td>PT3</td><td>30</td><td>Keep closed (30 is not less than 30)</td><td>Keep closed</td><td>Pass</td></tr>
+          <tr><td>PT4</td><td>29</td><td>Open</td><td>Open</td><td>Pass</td></tr>
+          <tr><td>PT5</td><td>-5</td><td>Keep closed and report a fault</td><td>Open</td><td>Fail</td></tr>
+          </tbody>
+          </table></div>
+          <p>PT5 fails. A distance cannot be negative, so -5 means something has gone wrong with the sensor or its data. The program opens the lid anyway. It runs without a crash, but its answer is wrong. That is a <strong>logic error</strong>.</p>
+          <p><strong>Debugging</strong> means finding and fixing errors. Three common kinds are:</p>
+          <ul>
+          <li>a <strong>syntax error</strong>, where the code breaks Python’s grammar, such as a missing colon;</li>
+          <li>a <strong>logic error</strong>, where the code runs but the rule is wrong, such as using the wrong comparison sign;</li>
+          <li>a <strong>runtime error</strong>, where the program crashes while it runs, such as trying to change the text “abc” into a number.</li>
+          </ul>
+          <p>The fix for PT5 is a check placed before the rule:</p>
+          <div class="code-block"><pre><code class="language-python">def lid_should_open(distance, threshold=30):
+    if distance &lt; 0:             # a distance cannot be negative
+        print("Fault: negative distance")
+        return False             # keep closed
+    return distance &lt; threshold</code></pre></div>
+          <p>Run all five tests again. Every test should pass.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For <em>Validate</em>, a strong answer lists test cases that include a boundary value and an invalid input. It writes each expected output before testing, and records what happened. A common slip is to test only easy values, such as 80 cm. Those tests pass, but they never check the edge.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Give each test a reason, such as “checks the boundary”. Keep a test log of passes and fails for each iteration. Does the number of failures fall over time? If not, what is the program missing?</div>
+
+          <h3 id="try-bin-lid">Try the bin lid</h3>
+          <p>The tool below is a simulation of the bin lid. It has no hardware. It uses the same rule as this section, and it runs the five test cases from the table above against that rule. Move the hand, change the trigger distance, then see which tests pass.</p>
+          <div data-lab="binlid" class="lab">
+            <p>Without JavaScript this tool cannot run. The rule it checks is simple: the bin lid opens when the sensor reads less than 30 cm, and closes otherwise. The five test cases above, PT1 to PT5, check that rule. PT5 fails until a check for a negative distance is added.</p>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="specialist-terms">
+          <h2 class="syllabus-phase">Using Specialist Terms Correctly</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select and use</strong> specialist terminology in context</em></p>
+
+          <p>Specialist terms are words with a precise meaning in computing and engineering. Use them correctly, so your teacher and your team know exactly what you mean. A word used in a sentence is easier to remember than a word on a list.</p>
+          <p>The table gives terms from this part. Where the NESA glossary gives a meaning, this table uses it in shorter words. Your own sentence shows how to use each term.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Term</th><th>Meaning</th><th>Use it in a sentence</th></tr></thead>
+          <tbody>
+          <tr><td>Algorithm</td><td>A step-by-step procedure required to solve a problem.</td><td>“My algorithm reads the sensor, checks the distance and then sets the lid.”</td></tr>
+          <tr><td>Function</td><td>A self-contained set of instructions that does a specific task and can be reused.</td><td>“I wrote a function called lid_should_open so I could test that rule alone.”</td></tr>
+          <tr><td>Iteration</td><td>One repeated cycle of a process that builds towards a result.</td><td>“Iteration 3 added the two-readings check.”</td></tr>
+          <tr><td>Desk check</td><td>Checking the logic of an algorithm on paper, or in your head, using sample inputs.</td><td>“I desk checked the loop before I ran it.”</td></tr>
+          <tr><td>Trace</td><td>Following an algorithm step by step to check its logic.</td><td>“I traced the loop to see what the variable held after each reading.”</td></tr>
+          <tr><td>Test case</td><td>An input with the output you expect.</td><td>“Test case PT3 checks the edge of the rule.”</td></tr>
+          <tr><td>Debug</td><td>To find and fix errors in a program.</td><td>“I debugged PT5 by adding a check for negative numbers.”</td></tr>
+          </tbody>
+          </table></div>
+          <p>A common slip is using a vague word such as “the thing” or “the code” when you mean a particular sensor, loop or line. Say “the sensor reads the distance” and “the loop stops after four checks”. Precise words show that you understand the system.</p>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="project-record">
+          <h2 class="syllabus-phase">Keeping a Project Development Record</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> a record of project development demonstrating iterative design and evaluation</em></p>
+
+          <p>A <strong>project record</strong> is a log of what you did, when you did it, what happened and what you changed. It shows your <strong>iterative design</strong>: each iteration built on the one before, and you evaluated each one before you went on.</p>
+          <p>Keep the record as you go. Do not write it all at the end, because you will forget what went wrong. Use the same headings for every iteration, so the record is easy to follow.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Heading</th><th>What to write</th></tr></thead>
+          <tbody>
+          <tr><td>Iteration and goal</td><td>Which iteration this is, and what you set out to do.</td></tr>
+          <tr><td>What I did</td><td>The steps you took, any new parts, and the version of your code.</td></tr>
+          <tr><td>What I tested</td><td>The test cases you used and their results.</td></tr>
+          <tr><td>What went wrong</td><td>Problems and errors, written honestly.</td></tr>
+          <tr><td>What I changed</td><td>The change you made, and why.</td></tr>
+          <tr><td>Evaluation</td><td>Did you meet the goal? What is left to do?</td></tr>
+          </tbody>
+          </table></div>
+          <p>Here is a made-up entry for iteration 2 of the hands-free bin lid.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Heading</th><th>Entry</th></tr></thead>
+          <tbody>
+          <tr><td>Iteration and goal</td><td>Iteration 2. Read the distance sensor and print steady readings.</td></tr>
+          <tr><td>What I did</td><td>Connected the sensor to a battery kit while my teacher checked the wiring. Ran the code that prints each reading.</td></tr>
+          <tr><td>What I tested</td><td>Held a flat card still at 20 cm for 10 readings, then swung a bag past the sensor.</td></tr>
+          <tr><td>What went wrong</td><td>The still card gave steady readings. The bag made the readings jump between 20 cm and 80 cm.</td></tr>
+          <tr><td>What I changed</td><td>Planned a two-readings-in-a-row check for iteration 3.</td></tr>
+          <tr><td>Evaluation</td><td>Goal partly met. Steady for a still card, but not when things move. Add the check and test again.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Add the date to every entry.</p>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Give each saved copy of your code a version number (v1, v2, v3) and link each record entry to one version. In every evaluation, compare your results with the requirements you wrote at the start, and give one reason the next iteration is needed. A record that only shows success is not honest, and it is hard for anyone to judge the design.</div>
+        </section>
+
+        <div class="quiz" data-quiz="mech-3"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  TESTING AND EVALUATING                                -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 4</span>
+          <span class="part-name">Testing and evaluating</span>
+        </div>
+
+        <aside class="sd topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about checking your work and deciding what to do next. You will test each part of a system, judge the whole project against the requirements you set, and suggest changes. You will also think about who a system affects, and how to keep it safe and secure.</p>
+          <p>Testing is not a one-off task at the end. It shows you what is true, so you can improve your design with evidence.</p>
+          <p class="breakout-question">If your system worked perfectly in your bedroom, what would still need checking before other people relied on it?</p>
+        </aside>
+
+        <section id="evaluate-own-project">
+          <h2 class="syllabus-phase">Evaluating Projects Against Requirements</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> their own project and that of their peers using predetermined functional and non-functional requirements</em></p>
+
+          <p>To <strong>evaluate</strong> a project, check it against the requirements you set at the start. A <strong>functional requirement</strong> says what the system must do. A <strong>non-functional requirement</strong> says how well it must do it, such as being safe, quick to use or easy to keep clean.</p>
+          <p>Make a table. For each requirement, write the evidence: a test result, a timing, a photo or a comment from a user. Then say whether it was met, partly met, or not yet shown. Do not write “met” unless you have evidence to back it up.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Requirement</th><th>Type</th><th>Evidence</th><th>Result</th></tr></thead>
+          <tbody>
+          <tr><td>The lid opens when a hand is closer than 30 cm.</td><td>Functional</td><td>Tests PT1 to PT5 in Part 3 all pass.</td><td>Met</td></tr>
+          <tr><td>The lid closes when the hand moves away.</td><td>Functional</td><td>Waved a hand away and watched the lid close.</td><td>Met</td></tr>
+          <tr><td>The lid does not close on a hand or bag.</td><td>Non-functional (safety)</td><td>Not tested yet.</td><td>Not yet shown</td></tr>
+          <tr><td>The system runs on batteries only.</td><td>Non-functional</td><td>Ran on batteries for one iteration. No test of battery life.</td><td>Partly met</td></tr>
+          </tbody>
+          </table></div>
+          <p>When you evaluate a classmate’s project, judge the work against the requirements, not the person. Say what works, what is missing and one next step. Be kind, and be specific.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For <em>Evaluate</em>, a strong answer uses the requirements as criteria, gives evidence for each result and ends with a judgement. A common slip is to write “It works well” with no evidence. Say which requirement is met, how you know, and what is still missing.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Weight each requirement by how much it matters to the people who use the system. An unmet safety requirement can outweigh several met ones. Write one paragraph that says whether the project is ready for real use, and why. A lid that could close on a hand is not ready, however well it opens.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-criteria">
+          <h2 class="syllabus-phase">Setting Test Criteria for Components</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Develop and apply</strong> test criteria for components of a mechatronic and/or automated system</em></p>
+
+          <p><strong>Test criteria</strong> are rules that say what a part of the system must do, and how you will check it. Set them before you test. A <strong>component</strong> is one part of a system, such as a sensor. Test each component first, then test the whole system.</p>
+          <p>To write one test criterion, follow four steps:</p>
+          <ol>
+          <li>Name the part, such as the distance sensor.</li>
+          <li>Name the property you are checking, such as accuracy.</li>
+          <li>Say how you will measure it.</li>
+          <li>Write the pass rule before you test.</li>
+          </ol>
+          <p>Here are three criteria for a distance sensor, tested with a flat card and a ruler. The pass limits are made-up class limits for this example.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Criterion</th><th>How to test</th><th>Pass rule (made-up class limit)</th></tr></thead>
+          <tbody>
+          <tr><td>Accuracy</td><td>Place the card at 10 cm, 30 cm and 60 cm, each measured with a ruler. Compare each reading with the ruler.</td><td>Each reading is within 2 cm of the ruler.</td></tr>
+          <tr><td>Repeatability</td><td>Keep the card still at 30 cm and take 10 readings.</td><td>All 10 readings are within 2 cm of each other.</td></tr>
+          <tr><td>Lid response</td><td>Move the card from 60 cm to 20 cm and back. Watch what the lid code does.</td><td>The lid opens below 30 cm and stays closed at 30 cm or more.</td></tr>
+          </tbody>
+          </table></div>
+          <div class="callout warning"><strong>Watch out</strong> Pass limits should come from the sensor’s <strong>data sheet</strong>, the document the manufacturer publishes. If you cannot find one, say so, and say which limit you used. Never guess a limit and present it as a fact.</div>
+          <p>A part that fails its own test cannot be trusted inside a bigger system. That is why component tests come before the whole-system test.</p>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Test criteria</strong><span>Rules that say what a part must do, and how you will check it.</span></div>
+          <div class="key-term-item"><strong>Accuracy</strong><span>How close a reading is to the true value.</span></div>
+          <div class="key-term-item"><strong>Repeatability</strong><span>How close repeated readings are to each other when nothing has changed.</span></div>
+          <div class="key-term-item"><strong>Data sheet</strong><span>A document from the maker that describes a part and its limits.</span></div>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="trace-and-test">
+          <h2 class="syllabus-phase">Tracing Algorithms and Running Test Cases</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Validate</strong> algorithms and programs through tracing and test cases</em></p>
+
+          <p><strong>Tracing</strong> and <strong>test cases</strong> check different things. Tracing follows an algorithm step by step, on paper, to check its logic. Test cases run the real program on chosen inputs, to check its output. Use both. A trace can catch a logic error before you run the code.</p>
+          <p>Here is the counting program from Part 3, with the threshold set to 70 cm. Its readings are 80, 60, 25, 20 and 90. Trace it step by step. Each row is one step, and the last column shows the count after that step.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Step</th><th>Reading (cm)</th><th>Under 70?</th><th>Opens so far</th></tr></thead>
+          <tbody>
+          <tr><td>Start</td><td>(none yet)</td><td>(none)</td><td>0</td></tr>
+          <tr><td>1</td><td>80</td><td>No</td><td>0</td></tr>
+          <tr><td>2</td><td>60</td><td>Yes</td><td>1</td></tr>
+          <tr><td>3</td><td>25</td><td>Yes</td><td>2</td></tr>
+          <tr><td>4</td><td>20</td><td>Yes</td><td>3</td></tr>
+          <tr><td>5</td><td>90</td><td>No</td><td>3</td></tr>
+          </tbody>
+          </table></div>
+          <p>Your trace ends with 3 opens. The program prints the same result: its last line says <em>Lid opened 3 times</em>. When the trace and the program agree, your reasoning is probably right. When they disagree, one of them is wrong, so find out which.</p>
+          <p>Now run test cases. Write each expected output before you run the test.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Test</th><th>Input (list of readings)</th><th>Expected output</th><th>Actual output</th><th>Result</th></tr></thead>
+          <tbody>
+          <tr><td>TT1</td><td>[] (no readings)</td><td>Lid opened 0 times</td><td>Lid opened 0 times</td><td>Pass</td></tr>
+          <tr><td>TT2</td><td>[70]</td><td>Lid opened 0 times</td><td>Lid opened 0 times</td><td>Pass</td></tr>
+          <tr><td>TT3</td><td>[60, 25]</td><td>Lid opened 2 times</td><td>Lid opened 2 times</td><td>Pass</td></tr>
+          </tbody>
+          </table></div>
+          <p>Tracing and testing work best together. The trace shows <em>why</em> the answer is right. The test cases show that it is right for the inputs you chose. No set of tests proves a program right for every input, so keep adding cases when you find a new one.</p>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="propose-modifications">
+          <h2 class="syllabus-phase">Proposing Improvements to Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Propose</strong> software and hardware modifications to increase the effectiveness of a mechatronic and/or automated system</em></p>
+
+          <p>To <strong>propose</strong> a modification is to suggest a change to the software (the code) or the hardware (the physical parts) that would make the system work better. A good proposal names the problem, shows the evidence, describes the change and says what it costs.</p>
+          <p>Every change has a <strong>trade-off</strong>: something you gain and something you give up. A faster lid may be less safe. A more sensitive sensor may react to more things. Name the trade-off in every proposal.</p>
+          <p>Here are two proposals for the bin lid. The evidence is made-up test data.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Problem found in testing</th><th>Evidence</th><th>Proposed change</th><th>Likely effect</th><th>Trade-off</th></tr></thead>
+          <tbody>
+          <tr><td>The lid opens for one odd reading, such as a bag swinging past.</td><td>3 false openings in 10 bag tests.</td><td>Software: open only after two close readings in a row.</td><td>Fewer false openings.</td><td>The lid opens one reading later.</td></tr>
+          <tr><td>The lid closes while a hand is still under it.</td><td>The lid closed on a hand in 2 of 10 made-up hand tests.</td><td>Software: do not start closing while the sensor still reads a hand close. Hardware: point the sensor down into the bin opening, not across the rim.</td><td>The lid waits while a hand is close, and the sensor looks at the opening.</td><td>The lid stays open a little longer. The sensor may also pick up rubbish near the top of the bin.</td></tr>
+          </tbody>
+          </table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Moving the sensor to point into the bin</h4>
+              <p class="figure-lead">A side view of the bin. The solid sensor is the first design, on the rim. The dashed sensor is the proposed position, pointing down into the opening.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-bin-sensor-side"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>In the first design, the sensor sits on the rim and looks across the top of the bin.</li><li>In the proposed position, the sensor points down into the opening.</li><li>The trade-off: the sensor may also pick up rubbish near the top of the bin, so the change must be tested.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Sketch the bin from the side with your own sensor position. Draw an arrow for where it looks, and write one thing it might pick up by mistake.</p>
+            </div>
+          </figure>
+          <p>Judge each proposal against your criteria, not by how clever it sounds. Ask three questions: Which one fixes the most important problem? Which one is safe? Which one can we build in the time we have?</p>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Score each proposal from 1 to 3 for effect, safety and cost, and double the safety score. Add the scores, then explain why a high total does not settle the choice. A change that saves money but leaves a pinch risk should not go ahead until that risk is fixed.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="social-ethical-evaluation">
+          <h2 class="syllabus-phase">Evaluating Ethics and Cybersecurity</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> social, ethical and cybersecurity considerations of mechatronic and automated systems</em></p>
+
+          <p>Every system affects people, even a small one. To <strong>evaluate</strong> its social, ethical and cybersecurity considerations, ask four questions: Who is affected? What data does it collect? Could it hurt someone? Who can change or access it?</p>
+          <p>Use this table to organise your thinking about the hands-free bin lid.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Consideration</th><th>Question</th><th>Points to consider</th></tr></thead>
+          <tbody>
+          <tr><td>People</td><td>Who does the lid affect?</td><td>Staff, students, and people who find it hard to lift or press a lid. Each may need something different.</td></tr>
+          <tr><td>Privacy</td><td>Does it collect data about people?</td><td>The lid only measures distance. If you add a counter that logs each use, tell people and protect the data.</td></tr>
+          <tr><td>Safety</td><td>Could it hurt someone?</td><td>A moving lid can pinch a finger. Test the rule that stops it closing on a hand, once you have one.</td></tr>
+          <tr><td>Security</td><td>Who can change its settings?</td><td>A system that connects to a network could be changed by anyone who can log in. Use a strong password that is not the factory default, and keep its software up to date.</td></tr>
+          </tbody>
+          </table></div>
+          <div class="callout warning"><strong>Watch out</strong> Test security only on systems you own or have permission to test. Never try to get into another person’s device or network.</div>
+          <p>After the table, write one paragraph that answers three questions: Is the system fair to everyone who uses it? Is it safe enough to use? Could its data hurt anyone? Name the first change you would make.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For <em>Evaluate</em>, a strong answer covers people, privacy, safety and security. It gives a reason for each, and ends with a judgement and one first change. A common slip is to list risks without saying how likely or how serious they are, or to write “it is safe” with no reason.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Ask who would be responsible for any data the system keeps, and which privacy rules might apply. The Privacy Act 1988 (Cth) is one place to start, and the Office of the Australian Information Commissioner (OAIC) explains it. The answer depends on who runs the system, so check with your teacher rather than guessing.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="careers-mechatronics">
+          <h2 class="syllabus-phase">Careers in Mechatronic and Automated Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> careers in mechatronic and automated systems design, production, installation or maintenance</em></p>
+
+          <p>Mechatronic and automated systems need people to design them, make them, install them and keep them working. Some jobs focus on the hardware, some on the code, and many need both.</p>
+          <p>These are some roles you may hear about. Job titles and duties vary between employers, so treat this list as a starting point.</p>
+          <ul>
+          <li><strong>Design:</strong> a design or robotics engineer plans new systems, builds prototypes and tests them.</li>
+          <li><strong>Production:</strong> a production technician sets up and checks machines on a factory floor.</li>
+          <li><strong>Installation:</strong> an installer or automation technician fits systems into buildings or factories, then checks the wiring and programs.</li>
+          <li><strong>Maintenance:</strong> a maintenance technician finds and fixes faults so machines keep running.</li>
+          <li><strong>Control software:</strong> a programmer writes the code that tells a machine what to do.</li>
+          </ul>
+          <p>Each of these roles uses skills you practise in this part: breaking a problem into parts, writing and running test cases, reading code and keeping a clear record. Good habits here are useful in any of them.</p>
+          <p>Many of these roles need further study after school, such as a trade qualification, a diploma or a university degree. Entry paths differ, so check the requirements for each role in official careers information. Your school careers adviser can help you compare these roles and the study paths into them.</p>
+          <div class="callout tip"><strong>Try this</strong> Talk to someone who works with machines, such as a technician or a teacher with an industry background. Ask what a normal day looks like and which part they enjoy most. Get permission first, and use the interview questions from Part 3.</div>
+        </section>
+
+        <div class="quiz" data-quiz="mech-4"></div>
+      </div>
+
+        <nav class="topic-pager" aria-label="Previous and next topic">
+          <a class="pager-card pager-prev nav-item-eis" href="analysing-data.html" rel="prev"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="pager-text"><span class="pager-dir">Previous topic</span><span class="pager-title">Analysing Data</span><span class="pager-desc">Collect, store, analyse and show data</span></span></a>
+          <a class="pager-card pager-next nav-item-sd" href="games-simulations.html" rel="next"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="pager-text"><span class="pager-dir">Next topic</span><span class="pager-title">Creating Games and Simulations</span><span class="pager-desc">Game logic, events and models</span></span></a>
+        </nav>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Building Mechatronic and Automated Systems</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/quizzes/mechatronics.js?v=0c878ea7"></script>
+  <script src="../js/quiz.js?v=3e6185a0" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/anim.js?v=01170645" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <script src="../js/labs.js?v=aaf76492"></script>
+  <script src="../js/pages/mechatronics.js?v=ba325f9f"></script>
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- Diagram Lightbox Modal -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-modal" id="diagram-lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-container">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Diagram View</h2>
+        <button type="button" class="lightbox-close" aria-label="Close diagram view">✕</button>
+      </div>
+      <div class="lightbox-canvas">
+        <div class="lightbox-content" id="lightbox-content"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="zoom-level">100%</span>
+        <button type="button" class="lightbox-btn" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-btn" id="reset-view" aria-label="Reset view">⟲</button>
+      </div>
+      <div class="lightbox-info">
+        <p>Scroll to zoom • Drag to pan • <kbd>Esc</kbd> to close</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/progress.js?v=ef1cec3e" defer></script>
+  <script src="../js/topic-header.js?v=af48f2c4" defer></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+</body>
+</html>

@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Example Project | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/example-project.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Example Project | Computing Technology 7–10" />
+  <meta property="og:description" content="A made-up Year 8 project, Canteen Pre-Order, from problem statement to evaluation, with a working order calculator you can try in your browser." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/example-project.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Example Project | Computing Technology 7–10" />
+  <meta name="twitter:description" content="A made-up Year 8 project, Canteen Pre-Order, from problem statement to evaluation, with a working order calculator you can try in your browser." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Resources",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#resources"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Example Project",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/example-project.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="A made-up Year 8 project, Canteen Pre-Order, from problem statement to evaluation, with a working order calculator you can try in your browser." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
+  <link rel="stylesheet" href="../css/labs.css?v=9bf5d06c" />
+  <link rel="stylesheet" href="../css/pages/example-project.css?v=b608a80d" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#resources">Resources</a> <span>›</span>
+        <span>Example Project</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><h1>Example Project</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        A made-up Year 8 project, Canteen Pre-Order, followed from problem to evaluation, with a calculator you can try in the browser.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill">Resources</span>
+        <span class="meta-pill">Worked example</span>
+      </div>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Start here</li>
+        <li><a href="#about"><span class="toc-num">1</span>About this example</a></li>
+        <li class="sidebar-label">Stage 1: Identifying and defining</li>
+        <li><a href="#problem"><span class="toc-num">2</span>The problem statement</a></li>
+        <li><a href="#decomposition"><span class="toc-num">3</span>Breaking it into parts</a></li>
+        <li><a href="#users"><span class="toc-num">4</span>Users and stakeholders</a></li>
+        <li><a href="#requirements"><span class="toc-num">5</span>Requirements</a></li>
+        <li><a href="#use-cases"><span class="toc-num">6</span>Three use cases</a></li>
+        <li><a href="#test-cases"><span class="toc-num">7</span>Test cases</a></li>
+        <li class="sidebar-label">Stage 2: Researching and planning</li>
+        <li><a href="#designs"><span class="toc-num">8</span>Two designs</a></li>
+        <li><a href="#decision"><span class="toc-num">9</span>The decision table</a></li>
+        <li><a href="#privacy"><span class="toc-num">10</span>Privacy and safety</a></li>
+        <li><a href="#plan"><span class="toc-num">11</span>The task plan</a></li>
+        <li><a href="#data"><span class="toc-num">12</span>Data and owners</a></li>
+        <li class="sidebar-label">Stage 3: Producing and implementing</li>
+        <li><a href="#wireframe"><span class="toc-num">13</span>The wireframe</a></li>
+        <li><a href="#flowchart"><span class="toc-num">14</span>The flowchart</a></li>
+        <li><a href="#calculator"><span class="toc-num">15</span>The price calculator</a></li>
+        <li><a href="#checks"><span class="toc-num">16</span>Checking an order</a></li>
+        <li><a href="#form"><span class="toc-num">17</span>A tiny form</a></li>
+        <li><a href="#try-calculator"><span class="toc-num">18</span>Try the calculator</a></li>
+        <li><a href="#record"><span class="toc-num">19</span>Project record and journal</a></li>
+        <li class="sidebar-label">Stage 4: Testing and evaluating</li>
+        <li><a href="#test-results"><span class="toc-num">20</span>Test results and the fix</a></li>
+        <li><a href="#peer-feedback"><span class="toc-num">21</span>Peer feedback</a></li>
+        <li><a href="#evaluation"><span class="toc-num">22</span>Evaluation</a></li>
+        <li><a href="#review"><span class="toc-num">23</span>Social, ethical and cyber review</a></li>
+        <li><a href="#next-steps"><span class="toc-num">24</span>What comes next</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="core topic-breakout" aria-label="Why this example">
+          <span class="breakout-label">Why this example</span>
+          <p>A finished project hides most of its work. This page opens one up: the problem, the choices, the code, a test that failed and the honest judgement at the end. Each stage shows what a real project file would hold.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you read</span> Pick one artefact, such as the test table, and ask whether a classmate could repeat the check using only what is written down. If not, what is missing?</p>
+        </aside>
+
+        <section id="about">
+          <h2>About this worked example</h2>
+          <div class="callout info"><strong>Made-up example</strong> Sam, Noor, the canteen manager, the made-up school, every menu price, every quote and every result on this page were invented for these notes. None of them is a real school, a real person or real data.</div>
+          <p>This page follows one project, <strong>Canteen Pre-Order</strong>, from the first idea to the final evaluation. Sam is a Year 8 student. Sam builds a way for students to order lunch before first break and collect it at lunch.</p>
+          <p>Every focus area in this course moves through the same four stages. The table shows what Sam made in each one.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Stage</th><th>What Sam made</th><th>Jump to</th></tr></thead>
+              <tbody>
+                <tr><td>1. Identifying and defining</td><td>A problem statement, parts, users, requirements, use cases and test cases</td><td><a href="#stage-1">Stage 1</a></td></tr>
+                <tr><td>2. Researching and planning</td><td>Two designs, a weighted decision table, privacy decisions, a task plan and a data plan</td><td><a href="#stage-2">Stage 2</a></td></tr>
+                <tr><td>3. Producing and implementing</td><td>A wireframe, a flowchart, Python code, a tiny form, a project record and a working calculator</td><td><a href="#stage-3">Stage 3</a></td></tr>
+                <tr><td>4. Testing and evaluating</td><td>Test results and a fix, peer feedback, an evaluation and a review of effects</td><td><a href="#stage-4">Stage 4</a></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Read the example as a model, not a template. For each piece, ask: could someone who was not there use it to check or repeat the work?</p>
+        </section>
+
+        <section id="stage-1">
+          <h2 class="syllabus-phase">Stage 1: Identifying and defining</h2>
+          <p>Before anyone writes code, a project needs a clear problem. In this stage Sam writes the problem down, breaks it into parts, names the people it affects and turns wishes into rules that can be tested.</p>
+
+          <h3 id="problem">The problem statement</h3>
+          <p>A <strong>problem statement</strong> says who has a problem, what goes wrong and what a solution must let them do. It does not describe the solution. Sam’s statement reads:</p>
+          <div class="callout info"><strong>Problem statement</strong> Students at this school often queue for a long time at lunch. Some miss out on their favourite food because it sells out first. The canteen cannot tell how much to make each day. A solution must let students choose and collect their food without a long queue, and let the canteen plan what to make.</div>
+          <p>Notice that Sam did not write “build an app”. A paper system or a better stock sheet might solve the problem too. Choosing between options is part of the project.</p>
+
+          <h3 id="decomposition">Breaking the problem into parts</h3>
+          <p><strong>Decomposition</strong> means breaking a big problem into smaller parts. Each part is easier to build and test on its own. Sam’s project has four parts:</p>
+          <ul>
+            <li><strong>Order screen.</strong> Students see the menu and choose a quantity for each item.</li>
+            <li><strong>Price calculator.</strong> Works out each line, takes off any discount and gives the total.</li>
+            <li><strong>Order checker.</strong> Looks at each number and gives a friendly message if something is wrong.</li>
+            <li><strong>Pick-up list.</strong> Shows canteen staff each order and its pick-up code, sorted by pick-up time.</li>
+          </ul>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Structure chart</span></p>
+              <h4 class="figure-title">Canteen Pre-Order: the project and its four parts</h4>
+              <p class="figure-lead">A structure chart, read from top to bottom. The project sits in the top box, and each of the four parts sits below it, joined to it by a line.</p>
+            </figcaption>
+            <div class="figure-canvas"><div class="nesa-diagram" data-diagram="ex-canteen-structure"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>Each box is one part, and each part does one job. That is why each can be built and tested on its own.</li>
+                <li>A line joins the project to each part. No part is joined to another part.</li>
+                <li>The four boxes match the four bullet points above.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong>Name a fifth part the project might need, such as a menu page the canteen manager can update. Write its one job in a single sentence, and say which box it would join.</p>
+            </div>
+          </figure>
+
+          <h3 id="users">Users and stakeholders</h3>
+          <p>A <strong>user</strong> uses the system. A <strong>stakeholder</strong> is anyone the system affects, even if they never touch it. Sam listed both kinds of people.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Who</th><th>Role</th><th>What they need</th></tr></thead>
+              <tbody>
+                <tr><td>Students who order</td><td>User</td><td>An order that is quick on a phone and shows a total they can trust</td></tr>
+                <tr><td>Canteen staff</td><td>User</td><td>A pick-up list that is easy to read during a busy lunch</td></tr>
+                <tr><td>Canteen manager</td><td>Client and stakeholder</td><td>Correct totals, information for planning and no extra work for staff</td></tr>
+                <tr><td>Students who do not use a phone</td><td>Stakeholder</td><td>A way to order that does not depend on a phone</td></tr>
+                <tr><td>School leaders</td><td>Stakeholder</td><td>Privacy, safety and tools the school is comfortable using</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="requirements">Functional and non-functional requirements</h3>
+          <p>A <strong>functional requirement</strong> says what the system must do. A <strong>non-functional requirement</strong> says how well it must do it, such as how fast, how easy or how safe. Each requirement must be something you can check.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>ID</th><th>Functional requirement</th><th>How it will be checked</th></tr></thead>
+              <tbody>
+                <tr><td>FR1</td><td>A student can choose any of the five menu items and a quantity from 0 to 10</td><td>Use the order screen with every item</td></tr>
+                <tr><td>FR2</td><td>The system shows a line total for each item and a total for the whole order</td><td>Tests T1 to T4, against hand calculations</td></tr>
+                <tr><td>FR3</td><td>Orders over $10.00 get $1.00 off. Orders of exactly $10.00 do not</td><td>Tests T2, T3 and T4</td></tr>
+                <tr><td>FR4</td><td>The system gives a friendly message when an item or quantity is wrong</td><td>Tests T5 to T8</td></tr>
+                <tr><td>FR5</td><td>Canteen staff can see the orders as a pick-up list</td><td>Staff read the list during a trial</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>ID</th><th>Non-functional requirement</th><th>How it will be checked</th></tr></thead>
+              <tbody>
+                <tr><td>NF1</td><td>A Year 8 student can place an order in two minutes or less, without help</td><td>Timed trial with three classmates</td></tr>
+                <tr><td>NF2</td><td>The order screen works on a phone-sized screen, with no sideways scrolling</td><td>Check at a phone width</td></tr>
+                <tr><td>NF3</td><td>The project asks for, and shows, only a first name or a pick-up code</td><td>Check every field on the form and the pick-up list</td></tr>
+                <tr><td>NF4</td><td>Every total is correct to the cent</td><td>Compare each test result with a hand calculation</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="use-cases">Three use cases</h3>
+          <p>A <strong>use case</strong> describes one thing a user wants to do, and the steps that follow. Sam wrote three.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Use case</th><th>Who and why</th><th>Main steps</th></tr></thead>
+              <tbody>
+                <tr><td>UC1 Place a pre-order</td><td>A student who wants lunch ready at the canteen</td><td>Open the order screen. Choose quantities. Read the total and any message. Place the order and note the pick-up code.</td></tr>
+                <tr><td>UC2 Check an order</td><td>The system, before a total is shown</td><td>Check each item and quantity. List any problem in plain words. The student fixes it and the order is checked again.</td></tr>
+                <tr><td>UC3 Prepare the pick-up list</td><td>Canteen staff, who need to know what to make</td><td>Open the pick-up list. Read the orders in pick-up order. Tick each order when it is collected.</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="test-cases">Test cases</h3>
+          <p>A <strong>test case</strong> gives an input and the output you expect from it. Write the expected output before you run the test. That way you cannot change the expected answer to match a result you did not want. Sam wrote eight test cases. The lab in stage 3 runs the same eight.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Test</th><th>Input (the order)</th><th>Expected output</th><th>What it checks</th></tr></thead>
+              <tbody>
+                <tr><td>T1</td><td>Meat pie × 1</td><td>$4.50</td><td>One line, no discount</td></tr>
+                <tr><td>T2</td><td>Meat pie × 2, Bottled water × 1</td><td>$10.50</td><td>Subtotal $11.50 is over $10.00, so $1.00 off</td></tr>
+                <tr><td>T3</td><td>Veggie wrap × 1, Muesli bar × 2</td><td>$10.00</td><td>Subtotal is exactly $10.00, so no discount (a boundary test)</td></tr>
+                <tr><td>T4</td><td>Veggie wrap × 1, Muesli bar × 3</td><td>$11.00</td><td>Subtotal $12.00, so $1.00 off</td></tr>
+                <tr><td>T5</td><td>No items (every quantity 0)</td><td>Choose at least one item.</td><td>An empty order is refused</td></tr>
+                <tr><td>T6</td><td>Meat pie × 11</td><td>Meat pie: pick a whole number from 0 to 10.</td><td>A quantity above the limit</td></tr>
+                <tr><td>T7</td><td>Meat pie × 2.5</td><td>Meat pie: pick a whole number from 0 to 10.</td><td>A quantity that is not a whole number</td></tr>
+                <tr><td>T8</td><td>Pizza × 1</td><td>Pizza is not on the menu.</td><td>An item that is not on the menu</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="key-terms">
+            <div class="key-term-item"><strong>Problem statement</strong><span>A short description of who has a problem, what goes wrong and what a solution must let them do.</span></div>
+            <div class="key-term-item"><strong>Decomposition</strong><span>Breaking a large problem into smaller parts that can be built and tested one at a time.</span></div>
+            <div class="key-term-item"><strong>Stakeholder</strong><span>Anyone affected by a system, including people who never use it.</span></div>
+            <div class="key-term-item"><strong>Functional requirement</strong><span>Something the system must do.</span></div>
+            <div class="key-term-item"><strong>Non-functional requirement</strong><span>How well the system must do something, such as how fast, easy or safe.</span></div>
+            <div class="key-term-item"><strong>Test case</strong><span>An input, and the output expected from it, used to check the system.</span></div>
+          </div>
+
+          <div class="callout assessor"><strong>Show what you know</strong> A strong problem statement names one group, one problem and what the solution must let them do, in plain words. A common slip is writing the solution, such as “build an app”, in place of the problem. A strong set of test cases includes at least one test on each edge of a rule, not only typical orders.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Errors often hide at the edges of a rule. T3 tests a subtotal of exactly $10.00, the edge of the discount rule. T6 tests 11, just above the limit of 10. Check that each requirement can be tested. “The order screen should be cool” cannot be checked, so it needs rewriting as something measurable.</div>
+        </section>
+
+        <section id="stage-2">
+          <h2 class="syllabus-phase">Stage 2: Researching and planning</h2>
+          <p>In this stage Sam looks at options, chooses one and plans the work. Good planning uses evidence: what canteen staff said, what the menu costs and what a student can do on a phone.</p>
+
+          <h3 id="designs">Two alternative designs</h3>
+          <p>A <strong>design</strong> is one possible way to solve the problem. Sam wrote two alternatives, each in the same format, so they could be compared fairly.</p>
+          <ul>
+            <li><strong>Design A: paper order slips.</strong> Students fill in a slip at roll call, with items and quantities. Staff add up the slips by hand from a price list.</li>
+            <li><strong>Design B: an online order form.</strong> Students fill in a web page on a phone or laptop. The page works out the total and checks each number as it is typed. It also gives the canteen a list it can print.</li>
+          </ul>
+          <p>Both designs could work. The real question is which one works better for the people who matter most.</p>
+
+          <h3 id="decision">Choosing with a weighted decision table</h3>
+          <p>A <strong>weighted decision table</strong> scores each design against several criteria. Some criteria matter more than others, so each one gets a weight. Sam followed four steps:</p>
+          <ol>
+            <li>List the criteria, in plain words.</li>
+            <li>Give each criterion a weight from 1 (least important) to 3 (most important).</li>
+            <li>Score each design from 1 (poor) to 5 (very good).</li>
+            <li>Multiply each score by its weight, then add up the results for each design.</li>
+          </ol>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Criterion</th><th>Weight</th><th>Design A: paper slips</th><th>Design B: online form</th></tr></thead>
+              <tbody>
+                <tr><td>Accuracy of totals</td><td>3</td><td>2 × 3 = 6</td><td>5 × 3 = 15</td></tr>
+                <tr><td>Ease for students</td><td>3</td><td>3 × 3 = 9</td><td>4 × 3 = 12</td></tr>
+                <tr><td>Privacy protection</td><td>2</td><td>2 × 2 = 4</td><td>3 × 2 = 6</td></tr>
+                <tr><td>Cost to the canteen</td><td>1</td><td>5 × 1 = 5</td><td>4 × 1 = 4</td></tr>
+                <tr><td>Time to build</td><td>1</td><td>5 × 1 = 5</td><td>2 × 1 = 2</td></tr>
+                <tr><td>Total (out of 50)</td><td>10</td><td>29</td><td>39</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p>Design B scored 39 out of 50, and design A scored 29, so Sam chose design B. Design B takes longer to build, so Sam will also keep paper slips as a backup for students who cannot use a phone. The scores are Sam’s own judgement, not measured results. The canteen manager should check them before the choice is final.</p>
+
+          <h3 id="privacy">Privacy and safety decisions</h3>
+          <p><strong>Privacy</strong> means collecting only what is needed, and keeping it safe. Sam made these decisions before building anything:</p>
+          <ul>
+            <li><strong>First names only.</strong> Students type a first name or nickname, never a surname. The pick-up list shows the first name and the pick-up code.</li>
+            <li><strong>No contact details.</strong> The form never asks for a phone number, an email address, a home address or a birthday.</li>
+            <li><strong>No payments.</strong> The project does not handle money or card details. How students pay stays the same as it is now.</li>
+            <li><strong>No health information.</strong> The form does not ask about allergies. A student with an allergy talks to the canteen manager directly, as now.</li>
+            <li><strong>Short-lived lists.</strong> The pick-up list is used on the day, then deleted or shredded after lunch.</li>
+            <li><strong>No logins.</strong> The prototype has no login and stores no passwords. If a login were ever added, the school’s IT team would need to approve it first.</li>
+          </ul>
+          <div class="callout tip"><strong>Tip</strong> Keep real names, photos and screenshots of real students out of your files and reports. Use made-up names in test data. If anything about an online system worries you, tell a trusted adult.</div>
+
+          <h3 id="plan">A simple task plan</h3>
+          <p>A task plan shows what needs doing, in what order and by when. Sam planned six weeks, with a check at the end of each week.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Week</th><th>Main jobs</th><th>Finished when</th></tr></thead>
+              <tbody>
+                <tr><td>1</td><td>Write the problem statement, users, requirements and test cases. Talk to the canteen manager.</td><td>Sam’s teacher has read the problem statement and the tests</td></tr>
+                <tr><td>2</td><td>Compare the two designs, score them and write the privacy decisions.</td><td>The decision table and the privacy list are complete</td></tr>
+                <tr><td>3</td><td>Build the price calculator and the order checks. Run tests T1 to T8.</td><td>Every test has been run, and any failure is written down</td></tr>
+                <tr><td>4</td><td>Build the order form and the pick-up list.</td><td>Noor can place an order on a phone in a trial</td></tr>
+                <tr><td>5</td><td>Run trials with classmates. Fix problems and run the tests again.</td><td>A new test run shows every row passing</td></tr>
+                <tr><td>6</td><td>Evaluate against the requirements. Write next steps. Present.</td><td>Each requirement has a judgement and some evidence</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <h3 id="data">Data to collect and who owns it</h3>
+          <p><strong>Data</strong> is any information a project uses or collects. Every set of data needs an <strong>owner</strong>: the person who decides who can see it, how it is kept and when it is deleted.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Data</th><th>Why it is needed</th><th>How it is collected</th><th>Who owns it</th><th>Kept until</th></tr></thead>
+              <tbody>
+                <tr><td>Menu and prices</td><td>To work out totals</td><td>Copied from the canteen’s price list</td><td>The canteen manager</td><td>The menu changes</td></tr>
+                <tr><td>Queue timings</td><td>To show the problem is real</td><td>Sam times the lunch queue on three days, with a stopwatch</td><td>Sam</td><td>The end of the project. Only a summary is shared.</td></tr>
+                <tr><td>Survey answers (no names)</td><td>To learn what students would use</td><td>A short paper survey, answered only by students who agree</td><td>Sam</td><td>The end of the project</td></tr>
+                <tr><td>Pre-order records</td><td>To prepare the food</td><td>Typed into the order form by students</td><td>The canteen manager</td><td>The end of lunch on the day</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout info"><strong>Ask first</strong> People should know what you are collecting and why, and they can say no. Sam read each survey question out loud and said that answering was optional.</div>
+
+          <div class="callout assessor"><strong>Show what you know</strong> In a decision table, a strong response gives a reason for each weight and each score, then says which design wins and why. A common slip is adding the scores without multiplying by the weights, which lets a heavy criterion count for no more than a light one.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Test how fragile the answer is. Change the weights so that Ease for students has weight 1 and Time to build has weight 3, then add the totals again. Design B still wins, but only just: 35 to 33. The gap has shrunk from 10 points to 2, so the evaluation should say how sure Sam is of the choice.</div>
+        </section>
+
+        <section id="stage-3">
+          <h2 class="syllabus-phase">Stage 3: Producing and implementing</h2>
+          <p>Now the project gets built. Sam designed the screen and the rules first, then wrote code that follows them. The code is short on purpose, so you can run it in your head before you trust it.</p>
+
+          <h3 id="wireframe">The wireframe, in words</h3>
+          <p>A <strong>wireframe</strong> is a plan of a screen. It shows where things go, without colours or the final look. Sam’s order screen, described in words:</p>
+          <ul>
+            <li>A title at the top: “Canteen pre-order”.</li>
+            <li>One row for each of the five menu items, with the name, the price and a box for the quantity.</li>
+            <li>A total line under the list, which changes as the quantities change.</li>
+            <li>A message area under the total, for friendly messages.</li>
+            <li>A large Place order button at the bottom, easy to tap with a thumb.</li>
+          </ul>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Wireframe</span></p>
+              <h4 class="figure-title">The phone order screen, as a wireframe</h4>
+              <p class="figure-lead">A wireframe is a plan of one screen. It has no colours or final look, only grey boxes. The five numbered markers match the parts in the list above.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ex-order-wireframe"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>Every row shows a name, a price and a quantity box, so a student can see the price before ordering.</li>
+                <li>The total line changes as the quantities change. The message area is where friendly messages appear.</li>
+                <li>The Place order button is large, so it is easy to tap with a thumb.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong>Move the Place order button to the top of the screen. Write one sentence on whether that would be easier or harder to use with a thumb, then decide where it should go.</p>
+            </div>
+          </figure>
+
+          <h3 id="flowchart">The flowchart</h3>
+          <p>A <strong>flowchart</strong> shows the steps and decisions in order. Sam used ovals for START and END, rectangles for steps, parallelograms for input and output, and diamonds for decisions. Every diamond has a Yes exit and a No exit, and each exit is labelled.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Flowchart</span></p>
+              <h4 class="figure-title">The order calculator, step by step</h4>
+              <p class="figure-lead">A flowchart in the standard symbols: ovals for START and END, rectangles for steps, parallelograms for input and output, and diamonds for decisions. Every diamond has a Yes exit and a No exit, and each exit is labelled. The checks and the discount follow the Python code above.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ex-order-flowchart"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>The order is checked before any price is worked out. A No answer sends the student back to the input, so a bad order is never priced.</li>
+                <li>A subtotal over $10.00 gets $1.00 off. A subtotal of exactly $10.00 does not, because the rule says over $10.00.</li>
+                <li>Both No exits from the checks loop back to the input, so the student can fix the order and try again.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong>Follow the arrows for two Meat pies and one Bottled water. Work out the subtotal in cents and compare your answer with the Python code, which prints 1050.</p>
+            </div>
+          </figure>
+
+          <h3 id="calculator">The price calculator (Python)</h3>
+          <p>The price calculator works out the total. Sam keeps money in <strong>cents</strong>, so $4.50 is stored as 450. Whole numbers are exact. Decimal numbers can round in odd ways on a computer: in Python, 0.1 + 0.2 gives 0.30000000000000004.</p>
+          <p>The code below is the version after the fix in stage 4, which uses <code>&gt;</code> (more than) rather than <code>&gt;=</code> (at least).</p>
+          <div class="code-block"><pre><code class="language-python"># MENU holds prices in cents: 450 means $4.50
+MENU = {"Meat pie": 450, "Veggie wrap": 600, "Fruit cup": 350,
+        "Bottled water": 250, "Muesli bar": 200}
+def order_total(order):
+    # order is a dictionary: item name -&gt; quantity
+    total = 0                               # running subtotal, in cents
+    for item, qty in order.items():
+        total = total + MENU[item] * qty    # one line: price x quantity
+    # The rule: $1.00 off only when the subtotal is MORE than $10.00
+    if total &gt; 1000:
+        total = total - 100
+    return total
+
+print(order_total({"Meat pie": 2, "Bottled water": 1}))  # prints 1050, which is $10.50
+</code></pre></div>
+          <p><strong>Try it by hand.</strong> The order has two Meat pies (2 × 450 = 900) and one Bottled water (250). The subtotal is 1150 cents. That is more than 1000, so 100 comes off. The answer is 1050 cents, which is $10.50.</p>
+
+          <h3 id="checks">Checking an order (Python)</h3>
+          <p>The order checker runs before a total is shown. It returns a list of friendly messages. An empty list means the order is fine, and the screen shows the same messages that the code returns.</p>
+          <div class="code-block"><pre><code class="language-python">def check_order(order):
+    # Returns a list of messages. An empty list means the order is valid.
+    problems = []
+    for item, qty in order.items():
+        if item not in MENU:
+            problems.append(item + " is not on the menu.")
+        elif type(qty) is not int or qty &lt; 0 or qty &gt; 10:
+            problems.append(item + ": pick a whole number from 0 to 10.")
+    if not problems and sum(order.values()) == 0:
+        problems.append("Choose at least one item.")
+    return problems
+</code></pre></div>
+          <p><strong>Try it by hand.</strong> With <code>{"Meat pie": 11}</code> the list holds one message, so the order is refused. With <code>{"Meat pie": 0}</code> nothing is wrong with the numbers, but the sum is 0, so the list holds “Choose at least one item.”. The last check only runs when nothing else is wrong, so a student never gets two messages for one mistake.</p>
+
+          <h3 id="form">A tiny order form (HTML)</h3>
+          <p>A <strong>form</strong> collects input from the user. Each box has a <strong>label</strong> that says what it is for. This form asks for a first name and a quantity for one item. The <code>min</code> and <code>max</code> settings tell the browser the allowed range, but the checker above still runs, because one setting in one place is not a full check.</p>
+          <div class="code-block"><pre><code class="language-html">&lt;form&gt;
+  &lt;label for="first-name"&gt;First name (not your surname)&lt;/label&gt;
+  &lt;input id="first-name" type="text" maxlength="20" required&gt;
+
+  &lt;label for="pie-qty"&gt;Meat pie (0 to 10)&lt;/label&gt;
+  &lt;input id="pie-qty" type="number" min="0" max="10" step="1" value="0"&gt;
+
+  &lt;button type="submit"&gt;Place order&lt;/button&gt;
+&lt;/form&gt;
+</code></pre></div>
+
+          <h3 id="try-calculator">A calculator you can try</h3>
+          <p>The tool below uses the same price rule and the same messages as the Python code. Change the quantities, then run the eight tests from stage 1. Try to break it: what happens with 2.5, with 11 or with a blank box? A blank box counts as 0. The tool sends nothing anywhere and keeps nothing, so the Place order button in the wireframe is not part of it.</p>
+          <div data-lab="canteen" class="lab">
+            <p>Without JavaScript this tool cannot add up an order, but the rules are simple. The made-up menu has five items, from a $2.00 muesli bar to a $6.00 veggie wrap. Quantities must be whole numbers from 0 to 10. An order with a subtotal over $10.00 gets $1.00 off. Stage 1 lists the eight tests the tool runs.</p>
+          </div>
+
+          <h3 id="record">Project record and journal</h3>
+          <p>Sam keeps a <strong>project record</strong>: a short summary of what the project is and who owns each part. Each week Sam adds a dated <strong>journal entry</strong>. A journal says what was done, what went wrong and what happens next.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Field</th><th>Entry</th></tr></thead>
+              <tbody>
+                <tr><td>Project</td><td>Canteen Pre-Order (made up)</td></tr>
+                <tr><td>Owner</td><td>Sam, Year 8</td></tr>
+                <tr><td>Client</td><td>The canteen manager</td></tr>
+                <tr><td>Status at Week 3</td><td>Calculator and order checks built and tested. Order form started. Pick-up list not started.</td></tr>
+                <tr><td>Data held</td><td>Menu prices, queue timings and a short survey with no names</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <h4>Week 1 · Friday 18 September 2026</h4>
+          <p>Met the canteen manager for twenty minutes and wrote the problem statement. Noor read it and asked who the “users” were, so I added a user table. Wrote the eight test cases before writing any code.</p>
+          <h4>Week 2 · Friday 25 September 2026</h4>
+          <p>Compared two designs and scored them. Design B scored 39 and design A scored 29. Wrote the privacy list: first names only, no payments and no health information. The canteen manager gave me the menu prices in writing, so the price list is checked against a source.</p>
+          <h4>Week 3 · Friday 2 October 2026</h4>
+          <p>Built the price calculator and the order checks. For the test order the calculator printed 1050, as I expected. I ran all eight tests and seven passed. T3 failed: an order of exactly $10.00 came out as $9.00. I had written the rule as “at least $10.00” by mistake. I have not fixed it yet, and next week I will fix it and keep both results.</p>
+
+          <div class="callout assessor"><strong>Show what you know</strong> A strong answer to “produce” or “implement” shows working code and evidence that it works: a hand check, a test table or a journal note. A common slip is showing code that has never been run. Another is deleting a failing test so that the record looks clean.</div>
+        </section>
+
+        <section id="stage-4">
+          <h2 class="syllabus-phase">Stage 4: Testing and evaluating</h2>
+          <p><strong>Testing</strong> asks whether the product does what the requirements say. <strong>Evaluating</strong> asks whether it is good enough, and what would make it better. Sam tested first, then judged the project against the requirements, then thought about its wider effects.</p>
+
+          <h3 id="test-results">Test results: one failure and its fix</h3>
+          <p>Sam ran the eight tests from stage 1 twice. The first run used the rule “at least $10.00”. The second run used the correct rule, “more than $10.00”. The table compares each result with the expected output.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Test</th><th>Expected</th><th>Actual (first run)</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr><td>T1</td><td>$4.50</td><td>$4.50</td><td>Pass</td></tr>
+                <tr><td>T2</td><td>$10.50</td><td>$10.50</td><td>Pass</td></tr>
+                <tr><td>T3</td><td>$10.00</td><td>$9.00</td><td>Fail</td></tr>
+                <tr><td>T4</td><td>$11.00</td><td>$11.00</td><td>Pass</td></tr>
+                <tr><td>T5</td><td>Choose at least one item.</td><td>Choose at least one item.</td><td>Pass</td></tr>
+                <tr><td>T6</td><td>Meat pie: pick a whole number from 0 to 10.</td><td>Meat pie: pick a whole number from 0 to 10.</td><td>Pass</td></tr>
+                <tr><td>T7</td><td>Meat pie: pick a whole number from 0 to 10.</td><td>Meat pie: pick a whole number from 0 to 10.</td><td>Pass</td></tr>
+                <tr><td>T8</td><td>Pizza is not on the menu.</td><td>Pizza is not on the menu.</td><td>Pass</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>The fix.</strong> Sam changed one symbol in the price rule. The line <code>if total &gt;= 1000:</code> became <code>if total &gt; 1000:</code>. T3 then gave $10.00, and all eight tests passed. Sam ran them again and kept both runs in the record.</p>
+          <div class="callout info"><strong>Keep the failure</strong> When T3 failed, Sam checked the expected answer first. $10.00 is not more than $10.00, so the expected answer was right and the rule was wrong. A clear failure followed by a clear fix is good evidence of testing. A table with only passes hides how the project improved.</div>
+
+          <h3 id="peer-feedback">Peer feedback</h3>
+          <p>Noor, a classmate, tried the order form on her phone and read the problem statement. She gave three notes, and Sam replied to each one.</p>
+          <ul>
+            <li>Noor said, “The message was tiny and under the total, so I missed it.” Sam replied, “I moved the message above the total and made it a clearer colour.”</li>
+            <li>Noor said, “I thought the $1.00 off applied to every order.” Sam replied, “The rule only applies over $10.00. I added a line on the screen that says so.”</li>
+            <li>Noor said, “On the pick-up list I could not tell which code was mine.” Sam replied, “The list now shows the first name next to each code. I did not add surnames.”</li>
+          </ul>
+
+          <h3 id="evaluation">Evaluation against the requirements</h3>
+          <p>To <strong>evaluate</strong> is to judge against criteria. Sam checked each requirement from stage 1, gave a judgement and pointed to the evidence.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Requirement</th><th>Judgement</th><th>Evidence</th></tr></thead>
+              <tbody>
+                <tr><td>FR1 Choose items and quantities from 0 to 10</td><td>Met</td><td>Tests T1 to T4, and the order screen</td></tr>
+                <tr><td>FR2 Line totals and a total</td><td>Met</td><td>Tests T1 to T4 match the hand calculations</td></tr>
+                <tr><td>FR3 $1.00 off only over $10.00</td><td>Met</td><td>T3 passes after the fix, so the boundary is tested</td></tr>
+                <tr><td>FR4 Friendly messages</td><td>Mostly met</td><td>T5 to T8 pass. Noor missed the first message, so it was moved.</td></tr>
+                <tr><td>FR5 Pick-up list for staff</td><td>Not met yet</td><td>Not built. It is the next step.</td></tr>
+                <tr><td>NF1 Order in two minutes or less</td><td>Met</td><td>Timed trial: all three classmates finished in under two minutes</td></tr>
+                <tr><td>NF2 Works at phone width</td><td>Met</td><td>Checked at a phone-sized width, with no sideways scrolling</td></tr>
+                <tr><td>NF3 First names or codes only</td><td>Met</td><td>The form has one name box and no contact fields</td></tr>
+                <tr><td>NF4 Totals correct to the cent</td><td>Met</td><td>Money kept in cents, and all tests match</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <p><strong>Overall judgement.</strong> The calculator and the order form meet most of the requirements. The project is not finished, because the pick-up list does not exist yet. Sam would offer the system to the canteen manager as a trial, not as a finished service.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> A strong evaluation gives each requirement a judgement and some evidence, and says clearly what was not met. A common slip is writing “it works” with no evidence, or leaving out the requirement that failed.</div>
+
+          <h3 id="review">Social, ethical and cybersecurity review</h3>
+          <p>A system affects people, not only computers. Sam asked three questions about the project.</p>
+          <div class="table-wrap">
+            <table>
+              <thead><tr><th>Area</th><th>The question Sam asked</th><th>What Sam decided</th></tr></thead>
+              <tbody>
+                <tr><td>Social</td><td>Who could be left out?</td><td>Students who do not use a phone can still order on a paper slip, so the paper backup stays.</td></tr>
+                <tr><td>Ethical</td><td>Could the data be used to tease or single out a student, for example about what they buy?</td><td>The pick-up list shows first names and codes only, and it is deleted at the end of lunch. Canteen staff agreed to use it only to prepare food.</td></tr>
+                <tr><td>Cybersecurity</td><td>Could someone see or change another student’s order?</td><td>The prototype has no login and stores nothing. Before any online version is used, the school’s IT team would need to review where it is hosted and who can open the list.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="callout tip"><strong>Protect yourself</strong> Do not share a pick-up code with someone who is not collecting the order. Do not post screenshots that show names. If you can see a list you should not be able to see, tell a teacher straight away. The Australian Cyber Security Centre and the eSafety Commissioner both publish free advice on staying safe online.</div>
+
+          <h3 id="next-steps">What comes next</h3>
+          <p>A good project ends with a plan, not just a finish line. Sam’s next steps, in order:</p>
+          <ol>
+            <li>Build the pick-up list and test it during a short trial at lunch.</li>
+            <li>Ask Noor and four other classmates to place orders while Sam watches. Write down every problem they have.</li>
+            <li>Check the price rules with the canteen manager. Do they match what the canteen really does?</li>
+            <li>Write a one-page guide for staff, and a short privacy note for students.</li>
+            <li>Decide whether the paper backup is still needed after the trial.</li>
+          </ol>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Judge trade-offs, not just scores. Design B wins on accuracy, but it needs a phone and more time to build. A strong evaluation says what each weakness would cost to fix, and which one matters most to the canteen. Try one sentence that begins “I would choose design A over design B if…”, then check whether it is true for your project.</div>
+          <div class="callout info"><strong>Try this</strong> Choose a group you know, such as a club, a sports team or a family business. Write a problem statement for it, then three test cases, before you plan anything else.</div>
+        </section>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Example Project</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/anim.js?v=01170645" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+  <script src="../js/labs.js?v=aaf76492"></script>
+  <script src="../js/pages/example-project.js?v=8225326f"></script>
+</body>
+</html>

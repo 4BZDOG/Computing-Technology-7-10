@@ -1,0 +1,1644 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-focus="data">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Analysing Data | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/analysing-data.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Analysing Data | Computing Technology 7–10" />
+  <meta property="og:description" content="Learn to collect, check, analyse and show data. Use spreadsheet formulas, filters and charts, build simple databases, and keep data private and safe." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/analysing-data.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Analysing Data | Computing Technology 7–10" />
+  <meta name="twitter:description" content="Learn to collect, check, analyse and show data. Use spreadsheet formulas, filters and charts, build simple databases, and keep data private and safe." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Enterprise information systems",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#eis"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Analysing Data",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/analysing-data.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="Learn to collect, check, analyse and show data. Use spreadsheet formulas, filters and charts, build simple databases, and keep data private and safe." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
+  <link rel="stylesheet" href="../css/labs.css?v=9bf5d06c" />
+  <link rel="stylesheet" href="../css/minisql.css?v=f89dc7ef" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#eis">Enterprise information systems</a> <span>›</span>
+        <span>Analysing Data</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-eis" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><h1>Analysing Data</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        Every score, survey and sales list is data. In this focus area you will <strong>collect and check data</strong>, <strong>analyse</strong> it with spreadsheets and databases, and <strong>show what it means</strong> clearly.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill eis">Enterprise information systems</span>
+        <span class="meta-pill">Stage 4 and Stage 5 · Years 7–10</span>
+        <span class="meta-pill">Outcomes: CT5 (10 outcomes)</span>
+      </div>
+      <div class="topic-actions"><a class="topic-start" data-start href="#data-vs-information">Start learning <span aria-hidden="true">→</span></a><a class="topic-map-link" href="https://github.com/4BZDOG/Computing-Technology-7-10/blob/main/resources/Syllabus-Mapping.md" target="_blank" rel="noopener">Syllabus mapping ↗</a></div>
+      <div class="topic-viz" role="img" aria-label="A spreadsheet table with one blank cell, a scatter plot with a trend line and three spreadsheet formulas."><svg viewBox="0 0 560 340" role="presentation" focusable="false"><rect class="tv-panel" x=".5" y=".5" width="559" height="339" rx="10"/><circle class="tv-dim" cx="22" cy="20" r="4"/><circle class="tv-dim" cx="36" cy="20" r="4"/><circle class="tv-dim" cx="50" cy="20" r="4"/><text class="tv-text" x="68" y="24">analysing-data / workbench</text><circle class="tv-fill" cx="538" cy="20" r="3.5"/><line class="tv-grid" x1="0" y1="40" x2="560" y2="40"/><rect class="tv-inset" x="24" y="56" width="270" height="272" rx="6"/><rect class="tv-soft" x="36" y="68" width="246" height="24" rx="3"/><text class="tv-text" x="44" y="84">ID</text><text class="tv-text" x="106" y="84">STATION</text><text class="tv-text" x="168" y="84">MINS</text><text class="tv-text" x="230" y="84">FARE</text><line class="tv-grid" x1="36" y1="122" x2="282" y2="122"/><rect class="tv-dim" x="44" y="106" width="22" height="7" rx="2"/><rect class="tv-dim" x="106" y="106" width="38" height="7" rx="2"/><rect class="tv-dim" x="168" y="106" width="26" height="7" rx="2"/><rect class="tv-dim" x="230" y="106" width="30" height="7" rx="2"/><line class="tv-grid" x1="36" y1="150" x2="282" y2="150"/><rect class="tv-dim" x="44" y="134" width="19" height="7" rx="2"/><rect class="tv-dim" x="106" y="134" width="35" height="7" rx="2"/><rect class="tv-dim" x="168" y="134" width="23" height="7" rx="2"/><rect class="tv-dim" x="230" y="134" width="27" height="7" rx="2"/><line class="tv-grid" x1="36" y1="178" x2="282" y2="178"/><rect class="tv-dim" x="44" y="162" width="16" height="7" rx="2"/><rect class="tv-dim" x="106" y="162" width="32" height="7" rx="2"/><rect class="tv-dim" x="168" y="162" width="20" height="7" rx="2"/><rect class="tv-dim" x="230" y="162" width="24" height="7" rx="2"/><line class="tv-grid" x1="36" y1="206" x2="282" y2="206"/><rect class="tv-dim" x="44" y="190" width="22" height="7" rx="2"/><rect class="tv-dim" x="106" y="190" width="38" height="7" rx="2"/><rect class="tv-dim" x="168" y="190" width="26" height="7" rx="2"/><rect class="tv-dim" x="230" y="190" width="30" height="7" rx="2"/><line class="tv-grid" x1="36" y1="234" x2="282" y2="234"/><rect class="tv-dim" x="44" y="218" width="19" height="7" rx="2"/><rect class="tv-dim" x="106" y="218" width="35" height="7" rx="2"/><rect class="tv-dim" x="168" y="218" width="23" height="7" rx="2"/><rect class="tv-dim" x="230" y="218" width="27" height="7" rx="2"/><line class="tv-grid" x1="36" y1="262" x2="282" y2="262"/><rect class="tv-dim" x="44" y="246" width="16" height="7" rx="2"/><rect class="tv-dim" x="106" y="246" width="32" height="7" rx="2"/><rect class="tv-dim" x="168" y="246" width="20" height="7" rx="2"/><rect class="tv-dim" x="230" y="246" width="24" height="7" rx="2"/><line class="tv-grid" x1="36" y1="290" x2="282" y2="290"/><rect class="tv-dim" x="44" y="274" width="22" height="7" rx="2"/><rect class="tv-dim" x="106" y="274" width="38" height="7" rx="2"/><rect class="tv-dim" x="168" y="274" width="26" height="7" rx="2"/><rect class="tv-dim" x="230" y="274" width="30" height="7" rx="2"/><line class="tv-grid" x1="36" y1="318" x2="282" y2="318"/><rect class="tv-dim" x="44" y="302" width="19" height="7" rx="2"/><rect class="tv-dim" x="106" y="302" width="35" height="7" rx="2"/><rect class="tv-dim" x="168" y="302" width="23" height="7" rx="2"/><rect class="tv-dim" x="230" y="302" width="27" height="7" rx="2"/><rect class="tv-flag" x="168" y="182" width="56" height="24" rx="3"/><text class="tv-text ink" x="176" y="198">BLANK</text><rect class="tv-inset" x="310" y="56" width="226" height="140" rx="6"/><text class="tv-text" x="326" y="77">TRIPS VS MINS</text><line class="tv-axis" x1="326" y1="180" x2="522" y2="180"/><line class="tv-line" x1="326" y1="176" x2="522" y2="94" stroke-dasharray="5 4" stroke-opacity=".7"/><circle class="tv-fill a-pop" style="--i:0" cx="334" cy="168" r="3.5"/><circle class="tv-fill a-pop" style="--i:1" cx="350" cy="156" r="3.5"/><circle class="tv-fill a-pop" style="--i:2" cx="364" cy="160" r="3.5"/><circle class="tv-fill a-pop" style="--i:3" cx="378" cy="142" r="3.5"/><circle class="tv-fill a-pop" style="--i:4" cx="392" cy="148" r="3.5"/><circle class="tv-fill a-pop" style="--i:5" cx="408" cy="130" r="3.5"/><circle class="tv-fill a-pop" style="--i:6" cx="420" cy="136" r="3.5"/><circle class="tv-fill a-pop" style="--i:7" cx="436" cy="118" r="3.5"/><circle class="tv-fill a-pop" style="--i:8" cx="452" cy="124" r="3.5"/><circle class="tv-fill a-pop" style="--i:9" cx="466" cy="104" r="3.5"/><circle class="tv-fill a-pop" style="--i:10" cx="482" cy="112" r="3.5"/><circle class="tv-fill a-pop" style="--i:11" cx="498" cy="96" r="3.5"/><rect class="tv-inset" x="310" y="208" width="226" height="120" rx="6"/><text class="tv-code" x="326" y="238"><tspan class="kw">=SUM</tspan>(C2:C9)</text><text class="tv-code" x="326" y="264"><tspan class="kw">=AVERAGE</tspan>(D2:D9)</text><text class="tv-code" x="326" y="290"><tspan class="kw">=MAX</tspan>(D2:D9)</text></svg></div>
+      <div class="topic-stats"><div class="topic-stat"><span class="topic-stat-num">41</span><span class="topic-stat-label">Dot points</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Parts</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Years</span></div><div class="topic-stat"><span class="topic-stat-num">10</span><span class="topic-stat-label">Outcomes</span></div></div>
+      <nav class="topic-parts" aria-label="Parts of this focus area"><a class="topic-part" href="#data-vs-information" data-sections="data-vs-information,purpose-of-analysis,inputs-storage-outputs,functional-requirements,non-functional-requirements,social-ethical-legal,diverse-perspectives,data-compression,small-and-big-datasets"><span class="topic-part-num">Part 1</span><span class="topic-part-name">Identifying and defining</span><span class="topic-part-count">9 dot points →</span></a><a class="topic-part" href="#evolution-of-analysis" data-sections="evolution-of-analysis,design-principles,collecting-and-interpreting,data-types-and-storage,entities-and-attributes,relationships-in-data,spreadsheets-vs-databases,cyber-safety-privacy,flat-file-and-relational,classifier-machine-learning,real-world-problems,alternative-designs"><span class="topic-part-num">Part 2</span><span class="topic-part-name">Researching and planning</span><span class="topic-part-count">12 dot points →</span></a><a class="topic-part" href="#digital-data-solution" data-sections="digital-data-solution,data-collection-ownership,interactive-online-sharing,project-notebooks,collecting-and-validating,spreadsheet-summaries,spreadsheet-filters-sorting,dashboards-predictions,database-reports,database-records,data-visualisation,specialist-terminology,project-development-record"><span class="topic-part-num">Part 3</span><span class="topic-part-name">Producing and implementing</span><span class="topic-part-count">13 dot points →</span></a><a class="topic-part" href="#evaluate-own-and-peers" data-sections="evaluate-own-and-peers,evaluate-responsibilities,three-vs-of-data,assess-calculations,verify-data-results,evaluate-tools-processes,careers-in-data-analysis"><span class="topic-part-num">Part 4</span><span class="topic-part-name">Testing and evaluating</span><span class="topic-part-count">7 dot points →</span></a></nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-eis" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Part 1 — Identifying and defining</li>
+        <li><a href="#data-vs-information"><span class="toc-num">1</span>Data and Information</a></li>
+        <li><a href="#purpose-of-analysis"><span class="toc-num">2</span>The Purpose of Data Analysis</a></li>
+        <li><a href="#inputs-storage-outputs"><span class="toc-num">3</span>Inputs, Storage, Transmission and Outputs</a></li>
+        <li><a href="#functional-requirements"><span class="toc-num">4</span>Functional Requirements</a></li>
+        <li><a href="#non-functional-requirements"><span class="toc-num">5</span>Non-Functional Requirements</a></li>
+        <li><a href="#social-ethical-legal"><span class="toc-num">6</span>Social, Ethical and Legal Responsibilities</a></li>
+        <li><a href="#diverse-perspectives"><span class="toc-num">7</span>Perspectives of Diverse Groups</a></li>
+        <li><a href="#data-compression"><span class="toc-num">8</span>Data Compression</a></li>
+        <li><a href="#small-and-big-datasets"><span class="toc-num">9</span>Small and Big Datasets</a></li>
+        <li class="sidebar-label">Part 2 — Researching and planning</li>
+        <li><a href="#evolution-of-analysis"><span class="toc-num">10</span>How Data Analysis Has Evolved</a></li>
+        <li><a href="#design-principles"><span class="toc-num">11</span>Design Principles and Data Ownership</a></li>
+        <li><a href="#collecting-and-interpreting"><span class="toc-num">12</span>Collecting and Interpreting Data</a></li>
+        <li><a href="#data-types-and-storage"><span class="toc-num">13</span>Data Types and Structuring Data</a></li>
+        <li><a href="#entities-and-attributes"><span class="toc-num">14</span>Modelling Entities and Attributes</a></li>
+        <li><a href="#relationships-in-data"><span class="toc-num">15</span>Modelling Relationships in Data</a></li>
+        <li><a href="#spreadsheets-vs-databases"><span class="toc-num">16</span>Spreadsheets and Databases</a></li>
+        <li><a href="#cyber-safety-privacy"><span class="toc-num">17</span>Cyber Safety and Privacy Issues</a></li>
+        <li><a href="#flat-file-and-relational"><span class="toc-num">18</span>Flat-File and Relational Databases</a></li>
+        <li><a href="#classifier-machine-learning"><span class="toc-num">19</span>Classifiers and Machine Learning</a></li>
+        <li><a href="#real-world-problems"><span class="toc-num">20</span>Real-World Problems and Users</a></li>
+        <li><a href="#alternative-designs"><span class="toc-num">21</span>Alternative Designs and Choices</a></li>
+        <li class="sidebar-label">Part 3 — Producing and implementing</li>
+        <li><a href="#digital-data-solution"><span class="toc-num">22</span>Digital Solutions from Data</a></li>
+        <li><a href="#data-collection-ownership"><span class="toc-num">23</span>Data Collection, Ownership and Protection</a></li>
+        <li><a href="#interactive-online-sharing"><span class="toc-num">24</span>Interactive Online Data Sharing</a></li>
+        <li><a href="#project-notebooks"><span class="toc-num">25</span>Project Notebooks</a></li>
+        <li><a href="#collecting-and-validating"><span class="toc-num">26</span>Collecting and Validating Data</a></li>
+        <li><a href="#spreadsheet-summaries"><span class="toc-num">27</span>Summary Formulas and Functions</a></li>
+        <li><a href="#spreadsheet-filters-sorting"><span class="toc-num">28</span>Spreadsheet Filters and Sorting</a></li>
+        <li><a href="#dashboards-predictions"><span class="toc-num">29</span>Dashboards, Predictions and Decisions</a></li>
+        <li><a href="#database-reports"><span class="toc-num">30</span>Database Reports and Decisions</a></li>
+        <li><a href="#database-records"><span class="toc-num">31</span>Adding and Updating Database Records</a></li>
+        <li><a href="#data-visualisation"><span class="toc-num">32</span>Data Visualisation: Trends and Outliers</a></li>
+        <li><a href="#specialist-terminology"><span class="toc-num">33</span>Specialist Terminology in Context</a></li>
+        <li><a href="#project-development-record"><span class="toc-num">34</span>Iterative Development Records</a></li>
+        <li class="sidebar-label">Part 4 — Testing and evaluating</li>
+        <li><a href="#evaluate-own-and-peers"><span class="toc-num">35</span>Project Reviews and Requirements</a></li>
+        <li><a href="#evaluate-responsibilities"><span class="toc-num">36</span>Security and Responsibility Checks</a></li>
+        <li><a href="#three-vs-of-data"><span class="toc-num">37</span>The 3Vs: Volume, Variety and Velocity</a></li>
+        <li><a href="#assess-calculations"><span class="toc-num">38</span>Calculations from Datasets</a></li>
+        <li><a href="#verify-data-results"><span class="toc-num">39</span>Verification of Data and Results</a></li>
+        <li><a href="#evaluate-tools-processes"><span class="toc-num">40</span>Tools and Processes for Validation</a></li>
+        <li><a href="#careers-in-data-analysis"><span class="toc-num">41</span>Careers in Data Analysis</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="eis topic-breakout" aria-label="Topic introduction">
+          <span class="breakout-label">Why this matters now</span>
+          <p>Data is all around you. Sports clubs keep scores, shops keep sales records, and games keep track of your progress. People who can read and organise this data can spot patterns and make better decisions.</p>
+          <p>After this page, you will be able to tell data from information. You will plan a simple data tool, and check data before you trust it. You will use spreadsheet formulas, filters and charts. You will also see how databases link tables, and why privacy matters when data is about people.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you learn</span> What could you learn by sorting or counting a list you already keep?</p>
+        </aside>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  IDENTIFYING AND DEFINING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 1</span>
+          <span class="part-name">Identifying and defining</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about getting the basics right before you analyse anything. You will learn what data is, why people analyse it, and how to write clear requirements for a data tool. You will also think about who is affected by data, and how files are made smaller so they are easier to store and send.</p>
+          <p class="breakout-question">Think of a time a list of numbers helped you make a decision. What did the numbers tell you that the list alone did not?</p>
+        </aside>
+
+        <section id="data-vs-information">
+          <h2 class="syllabus-phase">Data and Information</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Differentiate</strong> between data and information</em></p>
+
+          <p><strong>Data</strong> is a set of raw facts, such as numbers, words or pictures. On its own, data often means very little. Look at this list: 14, 9, 17, 12, 9.</p>
+          <p><strong>Information</strong> is what you get when data is presented in a way people can understand. NESA’s glossary describes it as “the presentation of data in a manner that is readily understood”.</p>
+          <p>Say the list is the quiz scores from a made-up Year 8 class. Sorted from lowest to highest, the scores are 9, 9, 12, 14, 17. Now you can say: “Two students scored 9, the most common score.” That sentence is information.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Chart</span></p>
+              <h4 class="figure-title">Quiz scores as a bar chart</h4>
+              <p class="figure-lead">A bar chart of the five made-up scores (14, 9, 17, 12, 9). Each bar shows how many students got that score, and the vertical axis starts at zero.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-score-bars"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The bar for 9 is the tallest, at 2 students. It is highlighted because two students scored 9.</li><li>The bars for 12, 14 and 17 are each 1 student high.</li><li>The five scores in the list are data. The chart counts them, which turns them into information.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Add a sixth made-up score of 12. Redraw the bar for 12, then say whether the most common score changes.</p>
+            </div>
+          </figure>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Feature</th><th>Data</th><th>Information</th></tr></thead>
+          <tbody>
+          <tr><td>What it is</td><td>Raw, unorganised facts</td><td>Organised data that people can understand</td></tr>
+          <tr><td>Example</td><td>14, 9, 17, 12, 9</td><td>Two students scored 9, the most common score.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Inside a computer, all data is stored as number codes. For example, the capital letter A is stored as the code 65 in ASCII, a common code for letters.</p>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Data</strong><span>Raw facts, such as numbers, words or measurements, before they are organised.</span></div>
+          <div class="key-term-item"><strong>Information</strong><span>Data that has been presented so people can understand what it means.</span></div>
+          <div class="key-term-item"><strong>Dataset</strong><span>A collection of data gathered together for a specific purpose.</span></div>
+          </div>
+          <div class="callout tip"><strong>Try this</strong> Write five numbers from your week, such as hours of sleep. Turn them into one sentence of information.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Differentiate, show how two things are different, and give an example of each. A strong answer says data is the raw list and information is what the list means. A common slip is to say information is “more important” than data. Both are needed.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Information is only as good as its data. If the data is wrong, the information will be wrong too, even if the chart looks neat. Make up a list of five test scores with one typing error. Explain how that error would change the information you report.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="purpose-of-analysis">
+          <h2 class="syllabus-phase">The Purpose of Data Analysis</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> the purpose of analysing data</em></p>
+
+          <p><strong>Analysing data</strong> means examining data to find out what it shows. You look for <strong>patterns</strong> (things that repeat), <strong>trends</strong> (changes that build up over time) and <strong>outliers</strong> (values that sit far away from the rest). Then you use what you found to answer a question or make a decision.</p>
+          <p>People analyse data for several reasons:</p>
+          <ul>
+          <li><strong>To answer a question</strong>, such as which snack sells best.</li>
+          <li><strong>To spot a problem early</strong>, such as a drop in attendance.</li>
+          <li><strong>To make a decision</strong>, such as which days to open the canteen for longer.</li>
+          <li><strong>To explain something to others</strong>, such as with a chart at a school assembly.</li>
+          </ul>
+          <div class="callout info"><strong>Scenario</strong> The Riverside Youth Club (a made-up club) keeps a list of who comes to each evening activity. The coordinator adds up the numbers for eight weeks. Table tennis has the most players in most of those weeks. She decides to run table tennis twice a week instead of once.</div>
+          <p>She did not need every name on the list. She needed the pattern. Finding the pattern is the purpose of the analysis.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Describe, say what the thing is or does, then give one detail and one example. For this dot point, a strong answer says that analysing data finds patterns that help people decide, and gives a short example. A common slip is to list the data without saying what it shows.</div>
+          <div class="callout tip"><strong>Try this</strong> Make a list of ten things you did last weekend. Count how many fall into each group, such as sport, screens or family. Write one pattern you can see.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="inputs-storage-outputs">
+          <h2 class="syllabus-phase">Inputs, Storage, Transmission and Outputs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> inputs, storage, transmission, processes and outputs in data analysis</em></p>
+
+          <p>Many data analyses use five stages. Not every analysis uses all five, but these are the five to know: <strong>input</strong>, <strong>storage</strong>, <strong>transmission</strong>, <strong>process</strong> and <strong>output</strong>.</p>
+          <ul>
+          <li><strong>Input</strong> is the data that goes into the system, such as answers typed into a form.</li>
+          <li><strong>Storage</strong> is where the data is kept, such as a spreadsheet file or a <strong>database</strong> (an organised collection of data).</li>
+          <li><strong>Transmission</strong> is sending data from one place to another over a network. The <strong>transmission media</strong> are the means it travels through, such as Wi-Fi or a cable.</li>
+          <li><strong>Process</strong> is what the system does with the data, such as sorting it, adding it up or working out averages.</li>
+          <li><strong>Output</strong> is the result, such as a chart, a table or a report.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> A school asks students which sports day activity they want most. Follow the data.
+          <ol>
+          <li><strong>Input:</strong> each student answers a short form on a phone.</li>
+          <li><strong>Storage:</strong> the answers are saved to a spreadsheet on the school’s shared drive.</li>
+          <li><strong>Transmission:</strong> each answer travels over the school Wi-Fi as it is sent to the shared drive. This overlaps with storage.</li>
+          <li><strong>Process:</strong> a formula counts how many students chose each activity.</li>
+          <li><strong>Output:</strong> a bar chart shows the most popular activity.</li>
+          </ol>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Block diagram</span></p>
+              <h4 class="figure-title">The five stages of a data analysis, with one example each</h4>
+              <p class="figure-lead">A block diagram: each block is one stage, and arrows show the usual order of the stages. The example is the sports-day survey from the worked example above.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-io-stages"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The stages usually run in this order, from input to output. Some, such as storage and transmission, can overlap.</li><li>Transmission is the stage where data travels between places. The dashed network line shows the connection.</li><li>Storage keeps the data. Processing changes it, such as by adding it up.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Draw the five blocks for a survey you could run at school, such as favourite lunch. Write one example in each block.</p>
+            </div>
+          </figure>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> For each stage, say whether the data is at rest (stored) or in motion (being sent or processed). Then name one risk at each stage and one way to protect the data. For example, a phone that anyone can unlock is a risk at the input stage.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="functional-requirements">
+          <h2 class="syllabus-phase">Functional Requirements</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> the functional requirements of a data analysis, including stating the purpose of a solution, describing use cases and developing test cases of inputs and expected outputs</em></p>
+
+          <p>A <strong>functional requirement</strong> says what the data tool must do. Each one starts with “The system must”. You should be able to test each one, so keep it specific.</p>
+          <p>To specify functional requirements, follow four steps:</p>
+          <ol>
+          <li><strong>State the purpose.</strong> Write one sentence that says why the tool exists.</li>
+          <li><strong>Describe a use case.</strong> This is a short story of one user doing one task.</li>
+          <li><strong>List the requirements.</strong> Number each one.</li>
+          <li><strong>Write test cases.</strong> Each test case has an input (what goes in) and an expected output (what should come out).</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> The youth club needs a tool that counts survey votes.
+          <p><strong>Purpose:</strong> to count how many members chose each activity, so the club can plan its evenings.</p>
+          <p><strong>Use case:</strong> the coordinator opens the survey file, chooses Count votes and sees a count for each activity.</p>
+          <p><strong>Requirements:</strong></p>
+          <ul>
+          <li>FR1: The system must open a file of survey answers.</li>
+          <li>FR2: The system must count the votes for each activity.</li>
+          <li>FR3: The system must show a warning, and no counts, if the file is empty.</li>
+          </ul>
+          </div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Test</th><th>Input</th><th>Expected output</th></tr></thead>
+          <tbody>
+          <tr><td>T1</td><td>A test file with five answers: chess, chess, netball, chess, netball.</td><td>Chess: 3. Netball: 2.</td></tr>
+          <tr><td>T2</td><td>An empty file.</td><td>A warning appears. No counts are shown.</td></tr>
+          <tr><td>T3</td><td>A file with one answer: basketball.</td><td>Basketball: 1.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Write each expected output before you run the test. If you decide what should happen after you see the result, you may accept a wrong answer.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer has four parts: a purpose, a short use case, numbered requirements that start with “must”, and test cases. Each test case has an input and an expected output. A common slip is to write a look-and-feel point, such as “the chart should look nice”. That belongs with the non-functional requirements.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Test a typing error. Suppose a survey answer reads “Chesss”. Decide what the tool should do with it, such as flag it as unknown and leave it uncounted. Write this as a new requirement, then add a test case with the input “Chesss” and the expected output.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="non-functional-requirements">
+          <h2 class="syllabus-phase">Non-Functional Requirements</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> the non-functional requirements of a data analysis</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Cost of access to data.</li><li>Social benefit or fraud prevention.</li><li>Scaling efficiently to large datasets.</li></ul>
+
+          <p>A <strong>non-functional requirement</strong> says how well a data analysis must work, or what it must be like. It covers qualities such as cost, speed and how useful the results are to people. Where you can, write it so that you can check it.</p>
+          <p>NESA gives three examples. Here is how each one could look for the youth club’s survey tool.</p>
+          <h3>Cost of access to data</h3>
+          <p>The club has a small budget. A possible requirement: <em>the total cost of the data and tools must stay within the club’s budget</em>. A possible test: add up every cost and compare the total with the committee’s budget.</p>
+          <h3>Social benefit or fraud prevention</h3>
+          <p>A <strong>social benefit</strong> is a good effect on people. <strong>Fraud</strong> is cheating to get money or other things. Suppose the club runs a made-up raffle. A possible requirement: <em>the tool must flag any ticket number that appears twice</em>. A possible test: enter the same ticket number twice and check that the tool flags it.</p>
+          <h3>Scaling efficiently to large datasets</h3>
+          <p>A tool that works well on 30 rows may slow down badly on 300,000 rows. A possible requirement: <em>the tool must count 300,000 made-up rows within two minutes</em>. A possible test: create a made-up file with that many rows, run the count and time it.</p>
+          <div class="callout warning"><strong>Watch out</strong> “The tool should be fast” is hard to test. “The count must finish within two minutes for 300,000 made-up rows” can be tested.</div>
+          <div class="callout tip"><strong>Try this</strong> Pick a spreadsheet or app you use. Write one functional and one non-functional requirement for it. Check that the non-functional one could be tested.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="social-ethical-legal">
+          <h2 class="syllabus-phase">Social, Ethical and Legal Responsibilities</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Consider</strong> the social impacts and ethical and legal responsibilities in analysing data</em></p>
+
+          <p>When you analyse data, the results affect real people. Your choices about what to collect, how to show it and who sees it all matter. To <strong>consider</strong> these effects, sort them into three groups: social, ethical and legal.</p>
+          <h3>Social impacts</h3>
+          <ul>
+          <li><strong>Labels.</strong> A chart can make a group look good or bad. If a club only shows its most frequent attenders, quieter members may feel left out.</li>
+          <li><strong>Trust.</strong> People are often less willing to share data when they are unsure how it will be used.</li>
+          </ul>
+          <h3>Ethical responsibilities</h3>
+          <ul>
+          <li><strong>Honesty.</strong> Do not hide results that do not match what you hoped to find.</li>
+          <li><strong>Consent.</strong> Ask people before you use information about them, and say what it is for.</li>
+          <li><strong>Credit.</strong> If you use someone else’s dataset, say where it came from.</li>
+          </ul>
+          <h3>Legal responsibilities</h3>
+          <ul>
+          <li><strong>Privacy.</strong> The <em>Privacy Act 1988</em> (Cth) and the Australian Privacy Principles set rules for how personal information is collected, used and kept safe. The Office of the Australian Information Commissioner (OAIC) explains these rules.</li>
+          <li><strong>Copyright.</strong> The <em>Copyright Act 1968</em> can protect some datasets and other creative works. Check the licence or permission before you copy or share them.</li>
+          </ul>
+          <div class="callout info"><strong>Scenario</strong> A club posts a chart of its members’ full names and home suburbs on social media. Every detail is accurate. Whether the <em>Privacy Act 1988</em> applies depends on the size and type of the organisation. A good habit is to follow the privacy principles anyway, even if the Act does not apply to the club. The chart may also harm members, whatever the law says.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Consider, name at least one social, one ethical and one legal issue, and say who each one affects. A common slip is to name a law without saying how it applies to the situation.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="diverse-perspectives">
+          <h2 class="syllabus-phase">Perspectives of Diverse Groups</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> data analysis considering the perspectives of diverse groups, including Aboriginal and Torres Strait Islander Peoples, culturally and linguistically diverse people, people of different ages and gender, and people with disability</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Sampling bias for underrepresented groups in machine learning.</li><li>Subtitles or closed captions for people who are d/Deaf or hard of hearing.</li><li>Indigenous Cultural and Intellectual Property (ICIP), such as recording Aboriginal languages.</li><li>World Wide Web Consortium (W3C) standards for machine-readable text.</li></ul>
+
+          <p>A <strong>perspective</strong> is a point of view. The same data can look different to different groups of people. Good data analysis thinks about the groups it affects. The syllabus names four groups: Aboriginal and Torres Strait Islander Peoples; culturally and linguistically diverse people; people of different ages and genders; and people with disability. Culturally and linguistically diverse people come from many cultural backgrounds, and some speak another language at home.</p>
+          <h3>Sampling bias</h3>
+          <p>A <strong>sample</strong> is the group of people or items you collect data from. <strong>Sampling bias</strong> happens when a sample leaves out some groups or has too many of others. In machine learning, a computer model learns from examples. If most examples come from one group, the model may work less well for the others. A made-up example: a voice app trained mostly on one accent may struggle with other accents.</p>
+          <h3>Captions and accessible text</h3>
+          <p><strong>Closed captions</strong> show spoken words as text on the screen. They help people who are d/Deaf or hard of hearing. The <strong>World Wide Web Consortium (W3C)</strong> writes web standards. Good standards mark up text so that a <strong>screen reader</strong> (software that reads the screen aloud) can read it.</p>
+          <h3>Indigenous Cultural and Intellectual Property (ICIP)</h3>
+          <p><strong>ICIP</strong> covers the cultural heritage of Aboriginal and Torres Strait Islander Peoples, such as their knowledge, stories, art and languages. It also covers the rights communities hold over them. Recording an Aboriginal language is a data task, and a cultural one too. The community should decide who records it, where it is stored and who can use it.</p>
+          <div class="callout warning"><strong>Watch out</strong> Never guess what a community wants from its data. If a project involves Aboriginal or Torres Strait Islander content, ask the community or your teacher for guidance first.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Plan a made-up survey about your local park. Write one way the sample could leave out a group, such as people without a phone. Suggest one change that would reduce this bias, and explain how you would check that it worked.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-compression">
+          <h2 class="syllabus-phase">Data Compression</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explain</strong> simple compression of data and types of compression</em></p>
+
+          <p><strong>Compression</strong> makes a file smaller. A smaller file takes up less storage and can be sent faster over a network. Think of packing a suitcase. Rolling and folding clothes lets more fit inside, but you can still unpack them.</p>
+          <p>There are two main types. They work in different ways.</p>
+          <ul>
+          <li><strong>Lossless compression</strong> keeps enough information to rebuild the original exactly. Nothing is lost. It suits text documents, program code and files that must stay exact. Examples: ZIP files and PNG images.</li>
+          <li><strong>Lossy compression</strong> throws away details that people are unlikely to notice. The file becomes much smaller, but the original cannot be rebuilt exactly. It suits photos, music and video, especially when they are streamed. Examples: JPEG photos and MP3 music.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Here is simple lossless compression, called run-length encoding. Each run of the same letter is written as a count and a letter.
+          <ol>
+          <li><strong>Start:</strong> AAAABBBCCD. This is 10 characters.</li>
+          <li><strong>Count the runs:</strong> four As, three Bs, two Cs and one D.</li>
+          <li><strong>Write each run:</strong> 4A 3B 2C 1D, which is 4A3B2C1D.</li>
+          <li><strong>Count again:</strong> 8 characters. The file is smaller, and you can rebuild the original exactly.</li>
+          </ol>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> Compression does not always help. The text ABCD has no repeats. Written with run-length encoding it becomes 1A1B1C1D, which is longer. Some files get bigger.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explain, say what happens and why. A strong answer names the type of compression and gives a reason for the choice. For example, lossy compression suits a streamed video, where the viewer is unlikely to notice the lost detail. A common slip is to say lossy compression is “bad”. It is a sensible trade-off in some cases.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Lossy compression adds up. Each time a JPEG photo is saved again, more detail can be lost. Explain why a ZIP file does not lose detail each time it is opened and saved. Then say which type a student should use for an original photo that will be edited many times, and why.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="small-and-big-datasets">
+          <h2 class="syllabus-phase">Small and Big Datasets</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> the applications of small and big datasets</em></p>
+
+          <p>A <strong>dataset</strong> is a collection of data gathered for a specific purpose. Datasets come in different sizes. Size changes what you can do with the data, and how you do it.</p>
+          <p>A <strong>small dataset</strong> is one you can check by eye. It might be a class’s birthdays or a team’s scores for one season. A spreadsheet holds it easily, and you can read every row yourself.</p>
+          <p>A <strong>big dataset</strong> is too large to check by hand. It may hold very many records, or it may come from many sources at once. Ordinary spreadsheets struggle with it, so people use special tools and storage.</p>
+          <ul>
+          <li><strong>Small:</strong> a canteen tallies the snacks sold each day for two weeks, to decide what to order next.</li>
+          <li><strong>Big:</strong> a city council combines traffic sensor readings from many roads over a year, to plan where to put bus lanes.</li>
+          <li><strong>Small:</strong> a family compares the costs of three phone plans before choosing one.</li>
+          <li><strong>Big:</strong> a weather service combines readings from many stations to study long-term change.</li>
+          </ul>
+          <p>Each size has trade-offs. A small dataset is easy to check, but it may be too small to show a reliable pattern. A big dataset can show more, but it is harder to store, protect and check.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one question you care about, such as which school sport is most popular. Write whether a small or a big dataset would answer it best, and why.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, give one small and one big dataset, say what each is used for, and name one advantage and one challenge. A common slip is to say a big dataset is always more accurate. More data is not always better if it is hard to check.</div>
+        </section>
+
+        <div class="quiz" data-quiz="data-1"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  RESEARCHING AND PLANNING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 2</span>
+          <span class="part-name">Researching and planning</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about planning. Before you collect or store anything, you need to know what the data is for, who it belongs to and how it will be kept safe. You will also learn how data is set out in tables, how spreadsheets and databases differ, and what a classifier (a program that sorts things into groups) does.</p>
+          <p class="breakout-question">If a free app asks for your birthday and your location, what should you ask yourself before you agree?</p>
+        </aside>
+
+        <section id="evolution-of-analysis">
+          <h2 class="syllabus-phase">How Data Analysis Has Evolved</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> how data analysis has evolved in response to people&#x27;s needs and opportunities</em></p>
+
+          <p>People have always counted things. At first that meant tally marks on paper, or lists kept in a notebook. As people needed to count more, and more quickly, they found better tools. Each change came from a <strong>need</strong> or a new <strong>opportunity</strong>, such as a new invention.</p>
+          <p>This table shows a simplified story. The stages overlap, and not everyone used each tool at the same time.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Stage</th><th>What people needed</th><th>New opportunity</th></tr></thead>
+          <tbody>
+          <tr><td>Paper records and tally marks</td><td>To keep track of stock, money or people</td><td>Pen and paper</td></tr>
+          <tr><td>Calculators</td><td>To add up long lists faster</td><td>Machines that do arithmetic</td></tr>
+          <tr><td>Databases and networks</td><td>To share records between many people</td><td>Computers linked by networks</td></tr>
+          <tr><td>Spreadsheets</td><td>To change a number and see the results at once</td><td>Personal computers and spreadsheet programs</td></tr>
+          <tr><td>Sensors, online data and machine learning</td><td>To find patterns in very large or fast-changing data</td><td>Small sensors, cloud storage and faster computers</td></tr>
+          </tbody>
+          </table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Timeline</span></p>
+              <h4 class="figure-title">Five stages, from earlier to later</h4>
+              <p class="figure-lead">A timeline of the five stages in the table above. It shows the order only, so no dates are given.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-analysis-timeline"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each stage answered a need or used a new opportunity, such as a new invention.</li><li>The arrows show the order, not a strict timetable. The stages overlap.</li><li>Older tools are still used today, so a later stage does not replace an earlier one.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Choose one tool you use today, such as a phone app, and add it to the end of the timeline. Write the need it meets.</p>
+            </div>
+          </figure>
+          <p>Each stage changed what people could ask. A spreadsheet lets you change one number and see the result straight away. A database lets many people use the same records. Sensors and online data let people study things that were too big or too fast to track by hand.</p>
+          <div class="callout info"><strong>Scenario</strong> A family business keeps its sales in a paper book and checks them once a month. Later, it moves the sales into a spreadsheet. Now it can see its busiest day of the week in a few clicks. The need stayed the same. The new tool changed how the work was done.</div>
+          <div class="callout tip"><strong>Try this</strong> Ask a family member how they kept records when they were young. Write down one thing that is easier now.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Describe, name the stages in order, say what need each stage met, and give one example. A common slip is to say each tool replaced the one before it. Many older methods are still used today.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="design-principles">
+          <h2 class="syllabus-phase">Design Principles and Data Ownership</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-DAT-02, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> design principles and issues relevant to analysing data, including visualisation principles, data trails and ownership of data</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Accessing and restricting your historical data or tracking users to customise advertising with browser cookies.</li><li>Indigenous Cultural and Intellectual Property (ICIP) or onselling of databases to third parties.</li></ul>
+
+          <p>A <strong>design principle</strong> is a guideline that helps a solution work well. For data analysis, three areas matter: <strong>visualisation principles</strong>, <strong>data trails</strong> and <strong>ownership of data</strong>.</p>
+          <h3>Visualisation principles</h3>
+          <p>A <strong>visualisation</strong> is a chart, graph or picture that helps an audience understand data. Good ones follow simple rules:</p>
+          <ul>
+          <li>Give the chart a clear title and labelled axes (the lines along the edges of a graph).</li>
+          <li>Start a bar chart’s scale at zero, so the bar lengths are honest.</li>
+          <li>Do not rely on colour alone. Some people cannot tell certain colours apart.</li>
+          <li>Use a chart type that fits the data. A bar chart compares categories. A line graph shows change over time.</li>
+          </ul>
+          <h3>Data trails</h3>
+          <p>A <strong>data trail</strong> is the record of where data came from, who changed it and where it went. A <strong>digital footprint</strong> is the traces a person leaves behind when they use digital systems.</p>
+          <h3>Ownership of data</h3>
+          <p><strong>Ownership</strong> asks who has the right to control data. It may be the person it describes, the business that collected it or the community it came from. Two NESA examples show the issues:</p>
+          <ul>
+          <li><strong>Browser cookies.</strong> A cookie is a small file a website stores in your browser. It can remember you, and it can track what you visit so that adverts can be customised.</li>
+          <li><strong>Onselling databases.</strong> This means a business sells its database to a third party, which is any organisation outside the original agreement. Community knowledge, such as Indigenous Cultural and Intellectual Property (ICIP), should not be sold on without the community’s agreement.</li>
+          </ul>
+          <div class="callout warning"><strong>Watch out</strong> Cookies are not always harmful. One can keep you logged in. The key questions are what the data is used for, and whether you agreed.</div>
+          <div class="callout tip"><strong>Try this</strong> Look at a chart in a news story. Write one thing that makes it clear and one thing that might mislead.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A sports app saves every training time you enter, and its owner wants to sell the list to a sports shop. Explain who owns the list, who should decide its use, and which design principle the app should have followed.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="collecting-and-interpreting">
+          <h2 class="syllabus-phase">Collecting and Interpreting Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Collect and interpret</strong> data adhering to privacy and cybersecurity principles</em></p>
+
+          <p>Collecting data is more than gathering it. You must respect the people the data is about, and keep it safe. Two ideas guide this work:</p>
+          <ul>
+          <li><strong>Privacy</strong> is the right of people to control their personal information. Personal information is anything that can identify a person.</li>
+          <li><strong>Cybersecurity</strong> is the protection of information technology elements, including hardware, software, data and network services.</li>
+          </ul>
+          <p>Use this checklist when you collect data:</p>
+          <ol>
+          <li><strong>Collect only what you need.</strong> If a survey only needs favourite sports, do not ask for a birthday.</li>
+          <li><strong>Tell people why.</strong> Say what the data is for, and who will see it.</li>
+          <li><strong>Ask for permission.</strong> Let people choose whether to take part, and tell them they can stop.</li>
+          <li><strong>Protect it.</strong> Use a password on the file, and share it only with people who need it.</li>
+          <li><strong>Remove names when you can.</strong> Many results make sense without them.</li>
+          </ol>
+          <p>When you <strong>interpret</strong> data, be careful about what it can prove. A survey of 20 students does not show what a whole school thinks.</p>
+          <div class="callout info"><strong>Scenario</strong> A club’s sign-up form asks for names, phone numbers and home addresses. The committee only wants to know each member’s favourite activity. A better form asks for the activity alone, so the answers are harder to link to a person.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Collect and interpret, name one privacy step and one cybersecurity step, and explain each. A common slip is to call a password a privacy step. A password protects data from people who should not access it, so it is a security step.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-types-and-storage">
+          <h2 class="syllabus-phase">Data Types and Structuring Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Represent and store</strong> data to facilitate computation, including selecting appropriate data types, understanding data type limitations and structuring data systematically</em></p>
+
+          <p>A <strong>data type</strong> tells a computer what kind of value it is storing. Common types are:</p>
+          <ul>
+          <li><strong>Text</strong> (also called a string): letters and symbols, such as names. Text cannot be added up.</li>
+          <li><strong>Whole number</strong> (integer): a number with no decimal point, such as 14 goals.</li>
+          <li><strong>Decimal</strong>: a number with a decimal point, such as 3.5 seconds.</li>
+          <li><strong>Date</strong>: a day, month and year, such as a training date.</li>
+          <li><strong>True or false</strong> (also called Boolean): a yes or no answer, such as “paid: true”.</li>
+          </ul>
+          <p>Each type has limits. A whole number cannot store 3.5, so use a decimal for times.</p>
+          <div class="callout warning"><strong>Watch out</strong> A postcode looks like a number, but store it as text. A postcode such as 0800 would become 800 if it were stored as a number, because the leading 0 disappears. Postcodes are also not added up, so text is the right choice.</div>
+          <p>Structure data in a systematic way. Use one table. Each row is a <strong>record</strong>, such as one student. Each column is a <strong>field</strong>, such as a name. Each field holds one data type.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>StudentID</th><th>Name</th><th>Age</th><th>Postcode (text)</th><th>Paid</th></tr></thead>
+          <tbody>
+          <tr><td>1001</td><td>Student A</td><td>13</td><td>0800</td><td>True</td></tr>
+          <tr><td>1002</td><td>Student B</td><td>14</td><td>2000</td><td>False</td></tr>
+          </tbody>
+          </table></div>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Data type</strong><span>The kind of value a field stores, such as text, a whole number or a date.</span></div>
+          <div class="key-term-item"><strong>Record</strong><span>One complete row in a table, such as the details of one student.</span></div>
+          <div class="key-term-item"><strong>Field</strong><span>One column in a table, such as Name or Age.</span></div>
+          </div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Represent and store, name a data type for each value and give one limit of that type. A strong answer also explains why the table has one row for each record. A common slip is to store a number-like value, such as a postcode, as a whole number.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Dates stored as text can sort in the wrong order. Sorted A to Z as text, 10/10/2026 comes before 3/3/2026, because the character 1 comes before 3. Explain how a date type fixes this. Then name one other limit of a whole number type.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="entities-and-attributes">
+          <h2 class="syllabus-phase">Modelling Entities and Attributes</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Model</strong> entities, events and their attributes using structured data</em></p>
+
+          <p>An <strong>entity</strong> is a person, place, thing or idea that you want to store data about. An <strong>attribute</strong> is a detail that describes an entity. An <strong>event</strong> is something that happens at a time and place, such as a match or a loan.</p>
+          <p>Think about a school library. The entities are books and members. A book has attributes such as title, author and shelf code. A member has attributes such as member number, name and year level. A loan is an event. It records when a book was borrowed and when it is due back.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Entity</th><th>Attributes</th></tr></thead>
+          <tbody>
+          <tr><td>Book</td><td>BookID, Title, Author, ShelfCode</td></tr>
+          <tr><td>Member</td><td>MemberID, Name, YearLevel</td></tr>
+          <tr><td>Loan (event)</td><td>LoanID, BookID, MemberID, DateBorrowed, DateDue</td></tr>
+          </tbody>
+          </table></div>
+          <p>To model an entity, follow three steps: name it, list its attributes and choose a data type for each one.</p>
+          <div class="callout info"><strong>Worked example</strong> Model the Member entity.
+          <ol>
+          <li><strong>Name the entity:</strong> Member.</li>
+          <li><strong>List the attributes:</strong> MemberID, Name and YearLevel.</li>
+          <li><strong>Choose a type for each:</strong> MemberID is a whole number. Name is text. YearLevel is a whole number from 7 to 10.</li>
+          <li><strong>Mark the unique ID:</strong> no two members share a MemberID, so it can tell members apart.</li>
+          <li><strong>Add a row:</strong> 1001, Student A, 9.</li>
+          </ol>
+          </div>
+          <div class="callout tip"><strong>Try this</strong> Choose an entity from your life, such as a sports team. Write three attributes and one event, such as a match. Draw a table with one column for each attribute.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Model, name the entity, list its attributes and give a data type for each. A strong answer includes a unique ID. A common slip is to mix up an entity with an attribute. For example, calling Title an entity is wrong, because it is a detail of a book.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="relationships-in-data">
+          <h2 class="syllabus-phase">Modelling Relationships in Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Model</strong> the relationships between entities and events using relational data</em></p>
+
+          <p>A <strong>relational database</strong> stores data in several linked tables. Each table holds one kind of entity or event. Tables are linked by IDs that appear in more than one table.</p>
+          <p>Two key words describe the links:</p>
+          <ul>
+          <li>A <strong>primary key</strong> is an attribute that uniquely identifies each row in its own table, such as MemberID.</li>
+          <li>A <strong>foreign key</strong> is an attribute in one table that holds the primary key of another table. In the Loan table, MemberID is a foreign key.</li>
+          </ul>
+          <p>The most common relationship is <strong>one-to-many</strong>. One member can have many loans, but each loan belongs to one member. One book can be loaned many times, but each loan is for one book.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>MemberID (primary key)</th><th>Name</th></tr></thead>
+          <tbody>
+          <tr><td>1001</td><td>Student A</td></tr>
+          <tr><td>1002</td><td>Student B</td></tr>
+          </tbody>
+          </table></div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>LoanID (primary key)</th><th>MemberID (foreign key)</th><th>BookID (foreign key)</th><th>DateDue</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>1001</td><td>501</td><td>24/10/2026</td></tr>
+          <tr><td>2</td><td>1002</td><td>502</td><td>24/10/2026</td></tr>
+          </tbody>
+          </table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Three linked tables for a school library</h4>
+              <p class="figure-lead">An entity-relationship sketch: one box for each entity (Member, Loan and Book). Underlined attributes are primary keys, and FK marks a foreign key.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-er-library"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each loan holds a MemberID and a BookID, so it links one member to one book.</li><li>A line labelled 1 to many means one row in the first table can match many rows in the second.</li><li>The primary key of each table is unique, so no two rows in one table share it.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Add a Genre attribute to the Book entity. Say which table it belongs in, and what data type it needs.</p>
+            </div>
+          </figure>
+          <div class="callout info"><strong>Worked example</strong> Who borrowed book 502?
+          <ol>
+          <li><strong>Search the Loan table</strong> for BookID 502. The row is LoanID 2.</li>
+          <li><strong>Read its foreign key.</strong> MemberID is 1002.</li>
+          <li><strong>Look up 1002</strong> in the Member table. The name is Student B.</li>
+          <li><strong>Answer:</strong> Student B borrowed book 502.</li>
+          </ol>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> No two rows in the same table should share a primary key. If two members both had MemberID 1001, the database could not tell them apart.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A book can have two authors, and an author can write many books. This is a <strong>many-to-many</strong> relationship. Explain why it needs a third table, such as BookAuthor, with one row for each pair of book and author.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="spreadsheets-vs-databases">
+          <h2 class="syllabus-phase">Spreadsheets and Databases</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Compare</strong> the usability of data using a spreadsheet or database to analyse the same dataset</em></p>
+
+          <p>A <strong>spreadsheet</strong> stores data in cells arranged in rows and columns. A <strong>database</strong> stores data in tables, and a database program manages them. Both can hold the same dataset, so you can compare how easy each one is to use for the same job.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Question</th><th>Spreadsheet</th><th>Database</th></tr></thead>
+          <tbody>
+          <tr><td>Easy to start?</td><td>Yes. Type into cells and add a chart.</td><td>Less so. You plan the tables first.</td></tr>
+          <tr><td>Good for one list?</td><td>Yes. Sorting and totals are simple.</td><td>Works, but may be more than you need.</td></tr>
+          <tr><td>Good for linked lists?</td><td>Harder. Data is copied between sheets, which can cause mistakes.</td><td>Yes. Tables are linked by keys.</td></tr>
+          <tr><td>Several people at once?</td><td>Possible, but edits can clash.</td><td>Designed for many users, depending on the system.</td></tr>
+          <tr><td>Checking entries</td><td>Some checks, such as data validation rules.</td><td>Rules can be set for each field.</td></tr>
+          </tbody>
+          </table></div>
+          <div class="callout info"><strong>Scenario</strong> A club keeps 30 loans in one spreadsheet. The question is “which books are overdue?” The spreadsheet is a good choice. Sort the due dates and colour the overdue rows. Later, the club adds a list of members and their details. Now the data is spread across two lists, and a database may suit better.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Compare, use the same points for each tool, then finish with a choice and a reason. A common slip is to say one tool is simply “better”. The right choice depends on the data and the question.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A spreadsheet with ten copied sheets can be harder to check than two linked tables. Explain why copies of the same data can end up disagreeing. Then explain how a database with one table for each kind of data avoids this.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="cyber-safety-privacy">
+          <h2 class="syllabus-phase">Cyber Safety and Privacy Issues</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate</strong> issues with the use of data, including cyber safety, security, privacy and ethics</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Breach of copyright.</li><li>On-selling of databases to third parties.</li><li>Storing online payment details, such as credit card numbers.</li><li>Sharing personal identifier details, such as age, address, gender, geolocation, MAC address.</li></ul>
+
+          <p><strong>Cyber safety</strong> is about the behaviour and precautions you take when you share personal information online. <strong>Security</strong> protects data from people who should not see or change it. <strong>Privacy</strong> is about who is allowed to know personal details. <strong>Ethics</strong> asks whether an action is fair and responsible, even when it is legal.</p>
+          <p>To <strong>investigate</strong> an issue, ask three questions: who is affected, what could go wrong, and what would reduce the risk? Here are four issues from the NESA examples.</p>
+          <ul>
+          <li><strong>Breach of copyright.</strong> This happens when someone copies or uses a work, such as a dataset or a chart, without permission. Use only data you are allowed to use, and say where it came from.</li>
+          <li><strong>Onselling databases to third parties.</strong> A business might sell a list of customers’ details to another business. People who shared their details for one reason may not expect that.</li>
+          <li><strong>Storing online payment details.</strong> A credit card number is very sensitive. Do not save card numbers in a spreadsheet or a school file. Payments should go through the trusted payment service itself.</li>
+          <li><strong>Sharing personal identifiers.</strong> A personal identifier is a detail that can point to one person. Examples include age, address, gender, geolocation (where a device is) and a MAC address. A MAC address is a code built into a device’s network card. Shared together, these details can reveal who someone is.</li>
+          </ul>
+          <div class="callout info"><strong>Scenario</strong> A student’s survey asks for name, age and home suburb. The survey is posted on a public website, so anyone can link the answers to real people. A safer version removes the identifiers and shares only the totals.</div>
+          <div class="callout warning"><strong>Watch out</strong> Never use real people’s personal details in a class project, even as an example. Use made-up data instead. If you see someone’s personal details shared online without permission, tell a trusted adult.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Investigate, name one issue, explain who is affected and how, and suggest one protection. A common slip is to list issues without explaining the effect on people.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="flat-file-and-relational">
+          <h2 class="syllabus-phase">Flat-File and Relational Databases</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Analyse</strong> data in both a flat-file and relational database using queries and reports</em></p>
+
+          <p>A <strong>flat-file database</strong> keeps all its data in one table. A <strong>relational database</strong> keeps data in several linked tables. You can ask either kind of database questions. A <strong>query</strong> is a question, such as “which books are overdue?” A <strong>report</strong> is a neat, readable summary of the answers.</p>
+          <p>Queries use keywords. This page uses a small set: SELECT, FROM, WHERE, ORDER BY, LIMIT, AND, INSERT INTO and UPDATE.</p>
+          <div class="code-block"><pre><code class="language-sql">-- Flat file: one table called Loans
+SELECT Title, Borrower, DateDue
+FROM Loans
+WHERE DaysLate &gt; 0
+ORDER BY DateDue
+LIMIT 5;</code></pre></div>
+          <p>Read it line by line. SELECT picks the columns. FROM names the table. WHERE keeps only the rows that match. ORDER BY sorts them. LIMIT shows only the first five.</p>
+          <p>In a flat file, the borrower’s name is repeated in every row. In a relational database, the Loans table holds only a MemberID, and the name lives in the Members table. A question about both tables can be answered in two simple steps. First, find the member. Then, list that member’s loans.</p>
+          <div class="code-block"><pre><code class="language-sql">-- Step 1: find the MemberID
+SELECT MemberID, Name
+FROM Members
+WHERE Name = 'Student B';
+
+-- Step 2: list that member's loans
+SELECT BookID, DateDue
+FROM Loans
+WHERE MemberID = 1002
+ORDER BY DateDue;</code></pre></div>
+          <p>A <strong>report</strong> turns results like these into a neat page. The club might print the five most overdue loans, with a title and the date, for the coordinator to read at a meeting.</p>
+          <div class="callout tip"><strong>Try this</strong> On paper, write a query that lists the names of members in Year 9 only, sorted by name. Use SELECT, FROM, WHERE and ORDER BY.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Analyse, show your query, explain what each line does and say what the answer means. A common slip is to leave out the quotation marks around text, as in WHERE Name = Student B. Another is to put LIMIT before ORDER BY.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="classifier-machine-learning">
+          <h2 class="syllabus-phase">Classifiers and Machine Learning</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> how a classifier uses data analysis for machine learning</em></p>
+
+          <p>A <strong>classifier</strong> is a program or model that sorts items into groups, called <strong>classes</strong>. It decides which group an item belongs to by looking at its <strong>features</strong> (its details). A spam filter that sorts email into “spam” and “not spam” is one example.</p>
+          <p><strong>Machine learning</strong> is a way of building a model from examples. The model finds patterns in past examples, then uses them to sort new items.</p>
+          <p>A classifier usually follows four steps:</p>
+          <ol>
+          <li><strong>Collect examples.</strong> Gather data where the right answer is known. This is <strong>labelled data</strong>.</li>
+          <li><strong>Train.</strong> The model looks for patterns that link the features to the labels.</li>
+          <li><strong>Test.</strong> Give the model new examples it has not seen, and count how many it sorts correctly.</li>
+          <li><strong>Use and check.</strong> Let the model sort new items, and keep checking its results.</li>
+          </ol>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Flowchart</span></p>
+              <h4 class="figure-title">Building a classifier: train, test, then decide</h4>
+              <p class="figure-lead">A flowchart in standard symbols: ovals for START and END, boxes for steps and a diamond for the decision. Every exit from the decision is labelled Yes or No.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-classifier-flow"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The model is tested on examples it has not seen before it is used.</li><li>A No answer sends the process back. More labelled examples are collected, and the model is trained again.</li><li>Only a Yes answer leads to use and check.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Write, in your own words, what accurate enough would mean for a school email filter. Check that the Yes and No exits still make sense with your answer.</p>
+            </div>
+          </figure>
+          <div class="callout info"><strong>Scenario</strong> Imagine 100 made-up emails, each marked “spam” or “not spam” by a person. The model may learn that many capital letters and words such as “free prize” often signal spam. If most of the 100 came from one sender, the model may be less accurate for others, as Part 1 warned.</div>
+          <div class="callout tip"><strong>Try this</strong> Sort ten objects from your bag by two features, such as colour and size. Then test your rule on three new objects.</div>
+          <div class="callout warning"><strong>Watch out</strong> A classifier learns from its examples. If the examples are wrong or unfair, the classifier will be too. It knows only what the examples show.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, describe the four steps in order, and explain why testing on new data matters. A common slip is to test the model on the same examples it learned from. That shows how well it memorised, not how well it will work on new items.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A classifier can flag a real message as spam, or let spam through. Explain which mistake matters more for a school’s email filter, and why.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="real-world-problems">
+          <h2 class="syllabus-phase">Real-World Problems and Users</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Define</strong> a real-world problem or question that can be solved by analysing data, including breaking it down into manageable parts and describing the users of the solution</em></p>
+
+          <p>A <strong>problem</strong> is a gap between what is and what should be. A good data project starts with a question that data can answer. “Why is everyone unhappy?” is too big to answer with data. “Which lunch options do Year 9 students choose most often?” is specific enough to analyse.</p>
+          <p>Follow three steps:</p>
+          <ol>
+          <li><strong>Write the question</strong> in one or two sentences.</li>
+          <li><strong>Decompose it.</strong> To <strong>decompose</strong> a problem means to break a complex problem into parts that are easier to understand, design and implement. Each part should be a smaller question you can answer.</li>
+          <li><strong>Describe the users.</strong> A <strong>user</strong> is someone who uses the solution. A <strong>stakeholder</strong> is anyone affected by it, even if they never use it.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> A canteen queue is long at lunch.
+          <ol>
+          <li><strong>Question:</strong> When and why is the canteen queue longest?</li>
+          <li><strong>Decompose:</strong> (a) How many students arrive in each five-minute block? (b) How long does each order take? (c) Which items are most popular?</li>
+          <li><strong>Users:</strong> the canteen manager needs a chart of busy times to plan staff. Students need to know which times are quieter.</li>
+          <li><strong>Stakeholders:</strong> parents may care how long lunch lines take, even though they never use the data.</li>
+          </ol>
+          </div>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Decompose</strong><span>To break a complex problem or solution into parts that are easier to understand, design and implement.</span></div>
+          <div class="key-term-item"><strong>User</strong><span>A person who uses the solution.</span></div>
+          <div class="key-term-item"><strong>Stakeholder</strong><span>Anyone affected by the solution, whether or not they use it.</span></div>
+          </div>
+          <div class="callout tip"><strong>Try this</strong> Pick a question about your school day, such as why the library is busy at some times. Break it into three smaller questions. Name two users and what each one needs.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Define, write a clear question, show how you broke it down, and describe the users. A common slip is to write a solution, such as “we need an app”, instead of a problem or question.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="alternative-designs">
+          <h2 class="syllabus-phase">Alternative Designs and Choices</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Generate</strong> alternative designs and evaluate them against the requirements to select a preferred design</em></p>
+
+          <p>A <strong>design</strong> is one possible way to solve a problem. The first idea is rarely the best one. Good designers generate <strong>alternative designs</strong> (two or more different options), check each one against the requirements, and choose one with a reason.</p>
+          <p>Follow four steps:</p>
+          <ol>
+          <li><strong>Generate</strong> at least two different designs.</li>
+          <li><strong>Check each one</strong> against the same functional and non-functional requirements.</li>
+          <li><strong>Record the results</strong> in a table, using Yes, Partly or No.</li>
+          <li><strong>Choose</strong> the preferred design, and give a reason.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> The youth club needs to count survey votes from a made-up list of 200 members. It has three designs.
+          <ul>
+          <li><strong>Design A:</strong> a paper tally sheet and a calculator.</li>
+          <li><strong>Design B:</strong> a spreadsheet with a counting formula and a chart.</li>
+          <li><strong>Design C:</strong> a small database with one table for members and one for votes.</li>
+          </ul>
+          </div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Requirement</th><th>A: Paper and calculator</th><th>B: Spreadsheet</th><th>C: Database</th></tr></thead>
+          <tbody>
+          <tr><td>Counts votes for each activity</td><td>Partly (slow to check)</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Fits the budget and time available</td><td>Yes</td><td>Yes, if the club already has a spreadsheet program</td><td>Partly (more setup time)</td></tr>
+          <tr><td>Easy for beginners</td><td>Yes</td><td>Yes</td><td>No</td></tr>
+          <tr><td>Handles all 200 members</td><td>Partly</td><td>Yes</td><td>Yes</td></tr>
+          </tbody>
+          </table></div>
+          <p>Design B is the preferred choice. It meets every requirement and is easy for beginners. Design C is more powerful, but it fails the beginner requirement. Design A is slow to check for 200 members.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Generate and evaluate, a strong answer has at least two alternatives. It checks each one against the same requirements, and gives a reason for the choice. A common slip is to pick the most complicated design by default.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Not all requirements matter equally. Suppose the committee decides that easy for beginners matters more than anything else. Does your choice change? Explain why a preferred design depends on which requirement matters most, and say how you would show the committee your reasoning.</div>
+        </section>
+
+        <div class="quiz" data-quiz="data-2"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  PRODUCING AND IMPLEMENTING                            -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 3</span>
+          <span class="part-name">Producing and implementing</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about building. You will turn a made-up table of sales into spreadsheet summaries, shared charts and database reports. You will also learn to check your data and record each step, so someone else could repeat your work.</p>
+          <p class="breakout-question">If a classmate used your spreadsheet tomorrow, what would they need to know to trust the numbers?</p>
+        </aside>
+
+        <section id="digital-data-solution">
+          <h2 class="syllabus-phase">Digital Solutions from Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Develop</strong> a digital solution using a range of software to interpret and represent data to create information for a real-world scenario</em></p>
+
+          <p>A <strong>digital solution</strong> uses software to turn raw data into something people can understand. <strong>Data</strong> is raw facts, such as numbers or words. <strong>Information</strong> is data that has been organised so a reader can make sense of it.</p>
+          <p>You will build a small solution in free spreadsheet software. The data comes from a made-up youth club bake sale. The stall sold food and drinks on a Friday and a Saturday. Each row is one item, and each column holds one kind of data.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Item</th><th>Price ($)</th><th>Friday sales</th><th>Saturday sales</th></tr></thead>
+          <tbody>
+          <tr><td>Cookies</td><td>2.00</td><td>45</td><td>60</td></tr>
+          <tr><td>Muffins</td><td>3.50</td><td>30</td><td>25</td></tr>
+          <tr><td>Lemonade</td><td>2.50</td><td>50</td><td>70</td></tr>
+          <tr><td>Brownies</td><td>4.00</td><td>25</td><td>35</td></tr>
+          <tr><td>Fruit cups</td><td>3.00</td><td>15</td><td>10</td></tr>
+          </tbody></table></div>
+          <div class="callout info"><strong>Worked example</strong> The club wants to know which items to make more of next time.
+          <ol>
+          <li><strong>Define the question:</strong> which item sold the most over both days?</li>
+          <li><strong>Check the data:</strong> every price and sales figure is a number, and no cell is blank.</li>
+          <li><strong>Calculate:</strong> add a Total column. In the first item’s row, type <code>=C2+D2</code> and fill the formula down. The totals are 105, 55, 120, 60 and 25.</li>
+          <li><strong>Represent:</strong> make a column chart of the totals, with one bar per item.</li>
+          <li><strong>Create information:</strong> write one sentence that answers the question, such as “Lemonade sold the most, with 120 across both days.”</li>
+          </ol>
+          </div>
+          <p>Before you share the solution, check the totals a second way. The Friday column adds to 165 and the Saturday column adds to 200. Together they make 365. The Total column also adds to 365, so the two methods agree.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">From a data table to an information sentence</h4>
+              <p class="figure-lead">Four steps in order, from the bake-sale table to one sentence of information. Amber marks the data, white marks the processing and pink marks the output.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-totals-flow"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Steps 2 and 3 change the data: first into totals, then into a chart.</li><li>Step 4 is where the data becomes information that someone can act on.</li><li>The sentence names the item and gives its number: Lemonade, 120.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Use the Total column to write one sentence of information about Cookies, which sold 105 across both days.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Build the Total column yourself and compare your five totals with the list above. If one differs, find the cell that caused it.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Add a Money column that multiplies each price by the item’s total. Cookies sold 105 at $2.00, which raised $210.00. Brownies sold 60 at $4.00, which raised $240.00. Cookies sold more items, but brownies raised more money. Explain why, using the prices.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-collection-ownership">
+          <h2 class="syllabus-phase">Data Collection, Ownership and Protection</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> what data is collected, who owns it, and how it will be protected</em></p>
+
+          <p>Before you collect any data, write a <strong>data plan</strong>. It answers the questions people often forget: what is collected, why, who owns it, how it is protected and when it is deleted.</p>
+          <p><strong>Data ownership</strong> means who has the right to decide how the data is used. It is not always obvious, so write down who you think owns the data before you share it.</p>
+          <p>Here is a made-up plan for a class survey about favourite canteen lunches. It collects no names.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Plan question</th><th>Answer</th></tr></thead>
+          <tbody>
+          <tr><td>What is collected?</td><td>One favourite lunch from a list of five. No names or contact details.</td></tr>
+          <tr><td>Why?</td><td>To help the canteen choose which lunches to stock next term.</td></tr>
+          <tr><td>Who owns it?</td><td>The project team, under the teacher’s rules for class work.</td></tr>
+          <tr><td>How is it protected?</td><td>Stored in a school-approved folder that only the team can open.</td></tr>
+          <tr><td>When is it deleted?</td><td>When the project has been marked.</td></tr>
+          </tbody></table></div>
+          <p>If the data is about Aboriginal and Torres Strait Islander people or communities, ask the community first. This connects to <strong>Indigenous Data Sovereignty</strong>, the right to decide how data is collected, stored and used. <strong>Indigenous Cultural and Intellectual Property (ICIP)</strong> also matters, such as recordings of Aboriginal languages. Communities have their own rules, so ask for their guidance.</p>
+          <div class="callout warning"><strong>Watch out</strong> Collect only what you need. A name or home address collected “just in case” adds risk for no good reason.</div>
+          <p>If anyone asks you for personal details online, tell a trusted adult.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer lists what is collected, why, who owns it, how it is protected and when it is deleted. A common slip is to write “keep it safe” with no detail. Name a real protection, such as a password-protected folder, and say who can open it.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> The <em>Privacy Act 1988</em> (Cth) sets out the Australian Privacy Principles (APPs). Not every organisation has to follow them. Check the Office of the Australian Information Commissioner (OAIC) website to see whether an organisation you deal with is covered. Then explain why a legal rule and a good ethical choice might not always match.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="interactive-online-sharing">
+          <h2 class="syllabus-phase">Interactive Online Data Sharing</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COM-01, CT5-DES-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> interactive solutions for sharing information online with a visualisation library</em></p>
+
+          <p>Sometimes you want other people to see your data online. An <strong>interactive</strong> chart lets the viewer do something, such as hover over a bar to see its value. A <strong>visualisation library</strong> is a set of ready-made chart tools that a program can use.</p>
+          <p>A library usually has a <strong>licence</strong>. This is the set of rules that says how you may use it. Choose a free library with a clear licence and a tutorial. Then follow these steps.</p>
+          <div class="callout info"><strong>Worked example</strong> Share the bake-sale totals as a simple interactive bar chart.
+          <ol>
+          <li>Read the library’s tutorial and licence.</li>
+          <li>Prepare the data. Use only item names and total sales. Do not include any names of people.</li>
+          <li>Follow the tutorial to make a bar chart. Label the axes “Item” and “Total sales”, and give the chart a title.</li>
+          <li>Add an interaction, such as a label that shows the exact total when a viewer hovers over a bar. Many chart libraries offer this.</li>
+          <li>Test the chart. The bars should match the table: Lemonade 120, Cookies 105, Brownies 60, Muffins 55 and Fruit cups 25.</li>
+          <li>Decide who can see the chart. Share it only with the people your teacher approves.</li>
+          </ol>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">How a bake-sale chart reaches a viewer</h4>
+              <p class="figure-lead">Four stages, from the data table to the person who views the chart. The note under the viewer shows what an interactive chart lets them do.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-viewer-flow"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The visualisation library supplies the chart tools. You still choose the title and labels.</li><li>A viewer can hover over a bar to see its exact total.</li><li>Share the chart only with the people your teacher approves.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Plan a chart page for a data table of your own. Write its title, the two axis labels and who may see it.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Tip</strong> Write a chart title that states the finding, such as “Lemonade sold the most”. Viewers then know what to look for.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Some people cannot tell certain colours apart, so do not use colour alone to show meaning. Check your chart by reading only its text. Could a viewer who cannot see the colours still understand it? Add a short written description so that a screen reader can read the chart aloud.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="project-notebooks">
+          <h2 class="syllabus-phase">Project Notebooks</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Document</strong> the design and implementation of the solution in a project notebook</em></p>
+
+          <p>A <strong>project notebook</strong> is a written record of your project. It explains what you built, why you built it that way and what happened when you tested it. Someone who has never seen your project should be able to follow it from start to finish.</p>
+          <p>Start a new, dated entry each time you make a change. Keep the entries in order. Each entry should include these parts:</p>
+          <ul>
+          <li><strong>Goal:</strong> what the work is for.</li>
+          <li><strong>Steps:</strong> what you did, in order.</li>
+          <li><strong>Tools and data:</strong> the software and the data you used.</li>
+          <li><strong>Problems:</strong> what went wrong, and how you fixed it.</li>
+          <li><strong>Result:</strong> what the solution now does.</li>
+          <li><strong>Next:</strong> what you will check or change next.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> A sample entry for the bake-sale project.
+          <p><strong>Goal:</strong> show which items sold the most over Friday and Saturday.</p>
+          <p><strong>Steps:</strong> typed the sales into a spreadsheet, added a Total column with <code>=C2+D2</code> and filled it down, then made a column chart of the totals.</p>
+          <p><strong>Problem:</strong> the Friday brownie figure was typed as 52, not 25. I found it by checking the sheet against the paper tally, and I fixed it. The sheet then matched the tally.</p>
+          <p><strong>Result:</strong> Lemonade sold the most, with 120 across both days.</p>
+          <p><strong>Next:</strong> collect a third day to see whether the same items keep selling best.</p>
+          </div>
+          <div class="callout tip"><strong>Try this</strong> Keep a copy of each version of your file. Name the copies, such as “bake-sale v1” and “bake-sale v2”, and write the version number in your notebook.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="collecting-and-validating">
+          <h2 class="syllabus-phase">Collecting and Validating Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DAT-01, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> appropriate methods to collect, store, validate and verify qualitative and quantitative data, considering data integrity considering privacy and personally identifying information (PII)</em></p>
+
+          <p>Data comes in two main kinds. <strong>Qualitative data</strong> describes qualities, such as opinions or favourite flavours. <strong>Quantitative data</strong> is measured or counted, such as sales or the number of sports played.</p>
+          <p>Before data is saved, check it. <strong>Validation</strong> checks that data is sensible and follows the rules, such as “a whole number from 0 to 10”. It cannot tell you whether the data is true. <strong>Verification</strong> checks that data is correct by comparing it with its original source, such as a paper form. Keeping data accurate and complete is called <strong>data integrity</strong>.</p>
+          <p>This made-up club survey, about sport and lunch, uses four rules:</p>
+          <ol>
+          <li><strong>Presence check:</strong> the lunch choice must not be left blank.</li>
+          <li><strong>Range check:</strong> the number of sports played must be a whole number from 0 to 10.</li>
+          <li><strong>List check:</strong> the lunch choice must be one of the five listed options.</li>
+          <li><strong>Type check:</strong> the number box must not accept letters.</li>
+          </ol>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Flowchart</span></p>
+              <h4 class="figure-title">A range check on the number of sports played</h4>
+              <p class="figure-lead">A flowchart of a range check. The decision asks whether the value is a whole number from 0 to 10. Each exit from the decision is labelled Yes or No.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-range-check-flow"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Only a Yes answer reaches Save answer, so a wrong value is never saved.</li><li>A No answer shows an error and returns to the input, so the form asks again.</li><li>The range check is a validation rule. It cannot tell whether the number is true.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Trace the flowchart for the value 11, then for the value 7. Write the path each value takes from START to END.</p>
+            </div>
+          </figure>
+          <div class="callout info"><strong>Scenario</strong> A student types 11 for the number of sports played. The range check rejects it, so the form asks again.</div>
+          <p>Verification happens too. Each day, check five surveys at random against the paper copies.</p>
+          <p>Collect only what you need, and remove personal details before you share data. This is called <strong>anonymising</strong>. <strong>Personally identifying information (PII)</strong> is any information that can identify a person.</p>
+          <div class="key-terms">
+            <div class="key-term-item"><strong>Validation</strong><span>Checking that data follows the rules before it is saved.</span></div>
+            <div class="key-term-item"><strong>Verification</strong><span>Checking that data is correct against its original source.</span></div>
+            <div class="key-term-item"><strong>Personally identifying information (PII)</strong><span>Information that can identify a particular person.</span></div>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Suppose a sales cell should hold 30, but a student types 3. A rule that accepts 0 to 100 would accept it. Explain why validation cannot catch this, but verification against the paper copy can.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="spreadsheet-summaries">
+          <h2 class="syllabus-phase">Summary Formulas and Functions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Summarise</strong> data using formulas, functions and features of a spreadsheet, including complex formulas, aggregate functions and lookup functions</em></p>
+
+          <p>A <strong>formula</strong> is a calculation you type into a cell. It starts with an equals sign. A <strong>function</strong> is a named formula that the spreadsheet already knows, such as SUM. Formulas and functions turn a long list into a few useful numbers.</p>
+          <p>Some functions combine many values into one answer. These are <strong>aggregate functions</strong>, such as SUM and AVERAGE. Others find a value in a table. These are <strong>lookup functions</strong>, such as VLOOKUP. Here is the bake-sale data with a Total column (E) added.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Item</th><th>Price ($)</th><th>Friday</th><th>Saturday</th><th>Total</th></tr></thead>
+          <tbody>
+          <tr><td>Cookies</td><td>2.00</td><td>45</td><td>60</td><td>105</td></tr>
+          <tr><td>Muffins</td><td>3.50</td><td>30</td><td>25</td><td>55</td></tr>
+          <tr><td>Lemonade</td><td>2.50</td><td>50</td><td>70</td><td>120</td></tr>
+          <tr><td>Brownies</td><td>4.00</td><td>25</td><td>35</td><td>60</td></tr>
+          <tr><td>Fruit cups</td><td>3.00</td><td>15</td><td>10</td><td>25</td></tr>
+          </tbody></table></div>
+          <p>Type each formula below into a blank cell, then check one result by hand.</p>
+          <ul>
+          <li><code>=SUM(E2:E6)</code> adds the five totals. Result: 365.</li>
+          <li><code>=AVERAGE(E2:E6)</code> finds the mean of the totals. Result: 73.</li>
+          <li><code>=MAX(E2:E6)</code> and <code>=MIN(E2:E6)</code> find the largest and smallest totals. Results: 120 and 25.</li>
+          <li><code>=COUNTIF(E2:E6,"&gt;=60")</code> counts the totals of 60 or more. Result: 3.</li>
+          <li><code>=SUMPRODUCT(B2:B6,E2:E6)</code> multiplies each price by its total, then adds the results. Result: $1017.50.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> How <code>=VLOOKUP("Brownies",A2:E6,5,FALSE)</code> works.
+          <ol>
+          <li>Search the first column of the range (column A) for “Brownies”.</li>
+          <li>Find the matching row. Brownies is the fourth row of the range, which is row 5 on the sheet.</li>
+          <li>Count across to column 5 of the range, which is column E, the Total column.</li>
+          <li>Return the value found there: 60. The word FALSE means find an exact match.</li>
+          </ol>
+          </div>
+          <p>Check your ranges. A range that stops one row too early misses a row, so the answer is wrong.</p>
+          <div class="key-terms">
+            <div class="key-term-item"><strong>Formula</strong><span>A calculation typed into a cell, starting with an equals sign.</span></div>
+            <div class="key-term-item"><strong>Function</strong><span>A named formula built into the spreadsheet, such as SUM.</span></div>
+            <div class="key-term-item"><strong>Aggregate function</strong><span>A function that combines many values into one answer, such as a total or average.</span></div>
+            <div class="key-term-item"><strong>Lookup function</strong><span>A function that finds a value in a table using another value.</span></div>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> When you fill <code>=C2+D2</code> down, the row numbers change to <code>=C3+D3</code> and so on. This is a <strong>relative reference</strong>. Put a dollar sign before the column letter and the row number, such as <code>$E$2</code>, to lock a reference so it always points to the same cell. Explain when you would lock a reference.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="spreadsheet-filters-sorting">
+          <h2 class="syllabus-phase">Spreadsheet Filters and Sorting</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Filter, group and sort</strong> data using a spreadsheet, including using filters and sorting, using conditional formatting and grouping and aggregating data</em></p>
+
+          <p>A <strong>filter</strong> hides rows that do not match a rule. It does not delete them. A <strong>sort</strong> puts rows in order, such as from largest to smallest. <strong>Conditional formatting</strong> changes how a cell looks, such as its colour, when a rule is true. <strong>Grouping and aggregating</strong> means putting rows into groups, then calculating a total or average for each group.</p>
+          <div class="callout info"><strong>Worked example</strong> Filter, sort, format and group the bake-sale table.
+          <ol>
+          <li><strong>Filter:</strong> show only items with a price over $3.00. Muffins ($3.50) and Brownies ($4.00) stay visible. The other rows are hidden.</li>
+          <li><strong>Sort:</strong> turn the filter off. Sort all the rows by Total, largest first. The order becomes Lemonade (120), Cookies (105), Brownies (60), Muffins (55) and Fruit cups (25).</li>
+          <li><strong>Conditional formatting:</strong> add a rule that fills a Total cell green when the value is 60 or more. Lemonade, Cookies and Brownies turn green.</li>
+          <li><strong>Group and aggregate:</strong> add a Group column (column F) in the sorted order, as shown below. Then type <code>=SUMIF(F2:F6,"Baked",E2:E6)</code>. The result is 220 for baked items. Drinks and fruit total 145.</li>
+          </ol>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Item</th><th>Group</th><th>Total</th></tr></thead>
+          <tbody>
+          <tr><td>Lemonade</td><td>Drinks and fruit</td><td>120</td></tr>
+          <tr><td>Cookies</td><td>Baked</td><td>105</td></tr>
+          <tr><td>Brownies</td><td>Baked</td><td>60</td></tr>
+          <tr><td>Muffins</td><td>Baked</td><td>55</td></tr>
+          <tr><td>Fruit cups</td><td>Drinks and fruit</td><td>25</td></tr>
+          </tbody></table></div>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> Sort the whole table, not one column. If you sort only the Total column, each total ends up beside the wrong item.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="dashboards-predictions">
+          <h2 class="syllabus-phase">Dashboards, Predictions and Decisions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COM-01, CT5-DAT-02, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Present</strong> data and make predictions and decisions using a spreadsheet, including creating a data dashboard or report in a spreadsheet, decision formulas and optimisation</em></p>
+
+          <p>A <strong>dashboard</strong> is one page that shows the most important numbers and a chart, so a reader can decide quickly. A <strong>report</strong> is a set of results with a short explanation. Your readers might be a committee, a teacher or the people who run the stall.</p>
+          <div class="callout info"><strong>Worked example</strong> Build a dashboard at the top of a new sheet.
+          <ol>
+          <li>Add a title: “Bake sale: Friday and Saturday”.</li>
+          <li>Add three key numbers. Total sales: <code>=SUM(E2:E6)</code> gives 365. Average per item: <code>=AVERAGE(E2:E6)</code> gives 73. Best seller: sort the table by Total and read the top item, Lemonade.</li>
+          <li>Copy in the column chart of totals, so readers see the pattern at a glance.</li>
+          <li>Add a <strong>decision formula</strong> in a new column: <code>=IF(E2&gt;=60,"Make more","Check first")</code>. An IF formula checks a rule. If the rule is true, it shows the first answer. If not, it shows the second.</li>
+          </ol>
+          </div>
+          <p>The formula gives “Make more” for Cookies, Lemonade and Brownies, and “Check first” for Muffins and Fruit cups. A person still decides what to do with that result.</p>
+          <p>A <strong>prediction</strong> is a reasoned guess about the future, based on data. Lemonade rose from 50 to 70 between the two days, so it may sell well again. Two days is not much data, so say how sure you are.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Wireframe</span></p>
+              <h4 class="figure-title">A dashboard: three key numbers above one chart</h4>
+              <p class="figure-lead">A wireframe, which is a plain layout rather than a finished design. Three number tiles sit above a column chart of the totals for each item.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-dashboard"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The tiles give the answer at a glance: the total, the average and the best seller.</li><li>The chart shows the pattern. The best seller is highlighted in amber.</li><li>Check the average: 365 divided by 5 items is 73.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Write the formula you would type into a tile to show the smallest total, Fruit cups at 25.</p>
+            </div>
+          </figure>
+          <p><strong>Optimisation</strong> means choosing the best option from several, within a limit. Suppose the club can make only 100 items. Brownies sell for $4.00 each and lemonade for $2.50 each, so if every item sells, brownies bring in more money. This assumes buyers want them all, and the table leaves out costs.</p>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> <code>=INDEX(A2:A6,MATCH(MAX(E2:E6),E2:E6,0))</code> finds the best seller. MATCH finds the row that holds the largest total, and INDEX returns the item in that row. Explain each part in your own words. Then explain why two data points can make a line on a graph, but still not show a reliable trend.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="database-reports">
+          <h2 class="syllabus-phase">Database Reports and Decisions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Analyse</strong> data to make decisions and generate reports using a database</em></p>
+
+          <p>A <strong>database</strong> stores data in tables. Each row of a table is a <strong>record</strong>, and each column is a <strong>field</strong>. A <strong>query</strong> is a question you ask the database. A query can select some rows, sort them and show the results as a <strong>report</strong>.</p>
+          <p>The bake-sale data is stored in a table called <code>stall_sales</code>. It has four fields: item, price, friday and saturday.</p>
+          <div class="callout info"><strong>Worked example</strong> The question: which items sold 35 or more on Saturday?
+          <ol>
+          <li>Use <strong>SELECT</strong> to name the fields you want: item and saturday.</li>
+          <li>Use <strong>FROM</strong> to name the table: stall_sales.</li>
+          <li>Use <strong>WHERE</strong> to keep only the rows that match the rule.</li>
+          <li>Use <strong>ORDER BY</strong> to sort the results by Saturday sales. Smallest first is the default.</li>
+          </ol>
+          <div class="code-block"><pre><code class="language-sql">SELECT item, saturday
+FROM stall_sales
+WHERE saturday &gt;= 35
+ORDER BY saturday;</code></pre></div>
+          <p>The result is Brownies (35), Cookies (60) and Lemonade (70).</p>
+          </div>
+          <p>A report puts the result into a short table with a heading, such as “Items that sold 35 or more on Saturday”. Then it makes a decision. The results support keeping cookies, lemonade and brownies. Fruit cups and muffins are the two lowest Saturday sellers, so the club could check them next time before it decides.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Analyse, a strong answer runs the query, shows the results and then makes a decision that the results support, with a reason. A common slip is a decision the data does not support. For example, stopping fruit cups after looking at Saturday alone is a mistake when the question was about both days.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> <code>LIMIT</code> returns only the first rows in the result. Run <code>SELECT item, saturday FROM stall_sales ORDER BY saturday LIMIT 2;</code> and predict the result before you check it. Then combine two rules: <code>SELECT item FROM stall_sales WHERE friday &gt;= 25 AND saturday &gt;= 30;</code>. Some database systems use <code>TOP</code> instead of <code>LIMIT</code>, so check your system’s help if a query fails.</div>
+          <h3 id="try-the-stall-table">Try it on the stall table</h3>
+          <div data-lab="sql" class="lab">
+            <p>Without JavaScript this practice tool cannot run queries. It has five tasks on a made-up table called stall_sales, with the fields item, price, friday and saturday. The tasks ask for queries using SELECT, FROM, WHERE, ORDER BY and LIMIT. They start with showing every row and end with two conditions joined by AND.</p>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="database-records">
+          <h2 class="syllabus-phase">Adding and Updating Database Records</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Load, insert and update</strong> data in a database</em></p>
+
+          <p><strong>Loading</strong> means bringing data into a database table. You can load many rows at once, or add one row at a time. Two commands do most of the work. <strong>INSERT INTO</strong> adds a new row. <strong>UPDATE</strong> changes values in rows that already exist.</p>
+          <p>The club is adding a new item, Scones, which has no sales yet:</p>
+          <div class="code-block"><pre><code class="language-sql">INSERT INTO stall_sales (item, price, friday, saturday)
+VALUES ('Scones', 2.50, 0, 0);</code></pre></div>
+          <div class="callout info"><strong>Note</strong> VALUES and SET are needed. You must write the word VALUES in an INSERT INTO statement, before the new data. You must write the word SET in an UPDATE statement, before the change. Learn them together with the commands.</div>
+          <p>Next, the club lowers the price of cookies to $2.20:</p>
+          <div class="code-block"><pre><code class="language-sql">UPDATE stall_sales
+SET price = 2.20
+WHERE item = 'Cookies';</code></pre></div>
+          <div class="callout info"><strong>Worked example</strong> Make both changes in a practice copy of the table.
+          <ol>
+          <li>Run the INSERT INTO command above.</li>
+          <li>Check it: <code>SELECT item, price FROM stall_sales WHERE item = 'Scones';</code> should show Scones and 2.50.</li>
+          <li>Run the UPDATE command above.</li>
+          <li>Check it: <code>SELECT item, price FROM stall_sales WHERE item = 'Cookies';</code> should show Cookies and 2.20.</li>
+          </ol>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> An UPDATE with no WHERE changes every row. Without the WHERE line above, every item would be set to $2.20. Before you run an UPDATE, run the same WHERE with SELECT, and check that it finds the rows you expect.</div>
+          <p>Check the type of each value as you load it. A price should be a number, such as 2.50. Text such as ‘$2.50’ may not work as a price.</p>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> In a spreadsheet, AVERAGE ignores blank cells but counts a 0. Predict how the average of Friday sales would change if Scones were left blank instead of 0, then test it. Then decide which check would reject a price typed as “two dollars”: presence, range, list or type.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-visualisation">
+          <h2 class="syllabus-phase">Data Visualisation: Trends and Outliers</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Generate</strong> a data visualisation to identify trends and outliers using a range of tools</em></p>
+
+          <p>A <strong>visualisation</strong> is a picture of data, such as a chart. Charts help people see patterns that are hard to spot in a table. A <strong>trend</strong> is a pattern that goes up or down over time or across items. An <strong>outlier</strong> is a value that is far away from the rest.</p>
+          <p>Choose the chart to suit the question. A column chart compares items. A line chart shows change over time, such as a series of weeks.</p>
+          <div class="callout info"><strong>Worked example</strong> How did each item’s sales change from Friday to Saturday?
+          <ol>
+          <li>Choose a column chart with two bars for each item, one for Friday and one for Saturday.</li>
+          <li>Read the trends. Lemonade rises from 50 to 70. Cookies rise from 45 to 60. Brownies rise from 25 to 35. Muffins and Fruit cups both fall, from 30 to 25 and from 15 to 10.</li>
+          <li>Look for outliers. Fruit cups has the lowest total, at 25. The other totals are 55, 60, 105 and 120. Fruit cups is the lowest, but it is not clearly far from the rest.</li>
+          <li>Decide what you can say. With five items and two days, you cannot be sure. Say that, rather than guess.</li>
+          </ol>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Chart</span></p>
+              <h4 class="figure-title">Friday and Saturday sales for each item</h4>
+              <p class="figure-lead">A clustered column chart. Each item has a Friday column (teal) and a Saturday column (amber), labelled with their values. The vertical axis starts at zero.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="data-clustered-chart"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Lemonade has the tallest pair: 50 on Friday and 70 on Saturday.</li><li>Fruit cups fall from 15 to 10. The chart shows the change, but not the reason for it.</li><li>With only two days of data, say how sure you are before you predict.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong> Which item rose the most from Friday to Saturday? Check your answer against the numbers before you say it.</p>
+            </div>
+          </figure>
+          <div class="callout warning"><strong>Watch out</strong> Check where the vertical axis starts. If it starts at 40 instead of 0, a small difference looks huge.</div>
+          <div class="callout tip"><strong>Tip</strong> Give every chart a title, and label both axes with their units.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="specialist-terminology">
+          <h2 class="syllabus-phase">Specialist Terminology in Context</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select and use</strong> specialist terminology in context</em></p>
+
+          <p>Specialist terminology is the words that people in a field use with exact meanings. Using them correctly shows that you understand the topic. Choose the term that fits the situation, and use it in a full sentence.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Term</th><th>Plain meaning</th><th>Used in context</th></tr></thead>
+          <tbody>
+          <tr><td>Dataset</td><td>A collection of data put together for one purpose.</td><td>“The bake-sale dataset has five records and four fields.”</td></tr>
+          <tr><td>Field</td><td>One column in a table, holding one kind of data.</td><td>“The price field only accepts numbers.”</td></tr>
+          <tr><td>Record</td><td>One row in a table, about one thing.</td><td>“Each record is one item sold at the stall.”</td></tr>
+          <tr><td>Aggregate</td><td>To combine many values into one answer, such as a total.</td><td>“SUM is an aggregate function.”</td></tr>
+          <tr><td>Query</td><td>A question asked of a database.</td><td>“The query returned three items.”</td></tr>
+          <tr><td>Validation</td><td>Checking that data follows the rules before it is saved.</td><td>“The number box uses validation to reject letters.”</td></tr>
+          </tbody></table></div>
+          <div class="callout tip"><strong>Tip</strong> Define a specialist word the first time you use it. After that, use it the same way every time.</div>
+          <div class="callout info"><strong>Scenario</strong> A student writes, “The data was validated, so it is definitely true.” Validation checks that data follows the rules. It does not check that the data is true, so the sentence is wrong. A better version is: “The data passed validation, but it still needs verifying against the paper forms.”</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="project-development-record">
+          <h2 class="syllabus-phase">Iterative Development Records</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> a record of project development demonstrating iterative design and evaluation</em></p>
+
+          <p>An <strong>iteration</strong> is one repeat of a process. Each cycle should move the work closer to the goal. In design, you plan, build, test and improve, then go round again. A <strong>development record</strong> shows each cycle, so a reader can see what changed, why, and whether it worked.</p>
+          <div class="callout info"><strong>Worked example</strong> Three cycles of the bake-sale spreadsheet.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Cycle</th><th>What I changed</th><th>Why</th><th>How I tested it</th><th>What I found</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>Typed the sales and added a Total column.</td><td>I needed totals to find the best sellers.</td><td>Added Cookies by hand: 45 + 60 = 105.</td><td>Totals were correct. The chart had no labels. Next: add labels.</td></tr>
+          <tr><td>2</td><td>Added a title and axis labels to the chart.</td><td>A reader could not tell what the bars showed.</td><td>Asked a classmate what the chart said.</td><td>The classmate read it correctly. Next: add sort and filter.</td></tr>
+          <tr><td>3</td><td>Added sort, filter and a Group column.</td><td>Results are easier to compare.</td><td>Checked that the Total column still adds to 365.</td><td>Still 365. The sheet is ready to share.</td></tr>
+          </tbody></table></div>
+          </div>
+          <p>Each cycle answers three questions: what changed, did it work, and what comes next?</p>
+          <div class="callout warning"><strong>Watch out</strong> A record that shows only the final version hides the iteration. Keep the earlier versions, and explain why each change was made.</div>
+        </section>
+
+        <div class="quiz" data-quiz="data-3"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  TESTING AND EVALUATING                                -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 4</span>
+          <span class="part-name">Testing and evaluating</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about judging the work. You will check your own project and a classmate’s project against the requirements. You will also test whether data and results can be trusted, and look at careers that use these skills.</p>
+          <p class="breakout-question">What is one result from a data project that you would check twice before you trusted it? How would you check it?</p>
+        </aside>
+
+        <section id="evaluate-own-and-peers">
+          <h2 class="syllabus-phase">Project Reviews and Requirements</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> their own project and that of their peers using predetermined functional and non-functional requirements</em></p>
+
+          <p>To <strong>evaluate</strong> means to judge something against clear criteria and give a reason. The criteria for a project are its <strong>requirements</strong>, which you wrote down before you built it. <strong>Functional requirements</strong> say what the solution must do. <strong>Non-functional requirements</strong> say how well it must do it, such as being easy to use or quick to load.</p>
+          <p>You can check your own project and a peer’s project in the same way. Make a checklist with one row for each requirement. Mark each one Met, Partly met or Not met, and write the evidence beside it.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Requirement</th><th>Type</th><th>Result</th><th>Evidence</th></tr></thead>
+          <tbody>
+          <tr><td>The chart shows the total sales for each item.</td><td>Functional</td><td>Met</td><td>Five bars, and the values match the table.</td></tr>
+          <tr><td>The filter shows only items with a price over $3.00.</td><td>Functional</td><td>Met</td><td>Only Muffins and Brownies are shown.</td></tr>
+          <tr><td>A new user can find the best seller in under 30 seconds.</td><td>Non-functional</td><td>Partly met</td><td>Two of three testers found it in time.</td></tr>
+          <tr><td>The sheet can be read on a phone without sideways scrolling.</td><td>Non-functional</td><td>Not met</td><td>The chart is cut off at phone width.</td></tr>
+          </tbody></table></div>
+          <p>When you judge a peer’s work, be specific and kind. Say what works, what is missing and what evidence you saw. Judge the work, not the person.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Evaluate, a strong answer names each requirement, gives the evidence for its result, and ends with a judgement and a reason. A common slip is to write “it looks good”. That is an opinion, not an evaluation.</div>
+          <div class="callout warning"><strong>Watch out</strong> Evaluate against the requirements you wrote at the start. Do not change a requirement after you see the result, so that the result looks better.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Find a non-functional requirement that is hard to test, such as “the app should be easy to use”. Rewrite it so that a tester can give a clear pass or fail. Then describe what the tester would need to do.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="evaluate-responsibilities">
+          <h2 class="syllabus-phase">Security and Responsibility Checks</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> whether solutions meet social, ethical and legal responsibilities and cybersecurity principles</em></p>
+
+          <p>Every data solution affects people. Its <strong>social</strong> effects are how it changes people’s lives and relationships. Its <strong>ethical</strong> questions are about what is fair and respectful. Its <strong>legal</strong> responsibilities are rules that must be followed, such as privacy laws.</p>
+          <p><strong>Cybersecurity principles</strong> are basic ideas for keeping data safe. Three common ones are: give access only to people who need it; use strong passwords and keep them private; and keep software up to date. The Australian Cyber Security Centre (ACSC) publishes guidance on these ideas.</p>
+          <p>Use this checklist to evaluate a solution:</p>
+          <ul>
+          <li>Does it collect only the data it needs?</li>
+          <li>Did the people whose data is collected agree to it?</li>
+          <li>Is personal information stored securely, and deleted when it is no longer needed?</li>
+          <li>Could it harm, or unfairly leave out, any group of people?</li>
+          <li>Does it follow the rules that apply, such as the <em>Privacy Act 1988</em> (Cth)?</li>
+          </ul>
+          <div class="callout info"><strong>Scenario</strong> A club app keeps every member’s home address in a spreadsheet. Anyone with the link can open it. The sharing goes against the principle of giving access only to people who need it, and it puts personal information at risk. Judgement: the spreadsheet needs restricted access, and home addresses should be removed or kept somewhere more secure.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Find a case where a rule is followed, but the result is still unfair. Explain what would need to change, and why following the rule alone is not enough.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="three-vs-of-data">
+          <h2 class="syllabus-phase">The 3Vs: Volume, Variety and Velocity</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> sourced data processed using the 3Vs: volume, variety and velocity</em></p>
+
+          <p>The <strong>3Vs</strong> describe large or fast data. They are <strong>volume</strong> (how much data there is), <strong>variety</strong> (how many different types and formats it comes in) and <strong>velocity</strong> (how fast new data arrives or changes).</p>
+          <ul>
+          <li><strong>Volume:</strong> 20 rows of sales have low volume. A file with millions of sensor readings has high volume.</li>
+          <li><strong>Variety:</strong> one table of numbers has low variety. Text, photos, video and sensor readings together have high variety.</li>
+          <li><strong>Velocity:</strong> a sales report made once a month has low velocity. A live feed that updates every few seconds has high velocity.</li>
+          </ul>
+          <p>When you evaluate sourced data, you judge whether it suits your purpose. The 3Vs give you a structure for that judgement.</p>
+          <div class="callout info"><strong>Worked example</strong> A club gets data from a made-up sports app. It holds 2,000 rows of step counts each week, all numbers and dates. The app sends a new file every Sunday.
+          <ol>
+          <li><strong>Name the source:</strong> the app’s weekly export, which the club downloads.</li>
+          <li><strong>Rate each V:</strong> volume is medium, since 2,000 rows is more than a short list but still fits in a spreadsheet. Variety is low, since there are only numbers and dates. Velocity is low, since one file arrives each week.</li>
+          <li><strong>Link to the tool:</strong> a spreadsheet suits this amount of data. A much larger dataset would need a different tool.</li>
+          <li><strong>Judge:</strong> the data suits a weekly summary for the committee. It does not suit live tracking.</li>
+          </ol>
+          </div>
+          <div class="key-terms">
+            <div class="key-term-item"><strong>Volume</strong><span>How much data there is.</span></div>
+            <div class="key-term-item"><strong>Variety</strong><span>How many different types and formats of data there are.</span></div>
+            <div class="key-term-item"><strong>Velocity</strong><span>How fast new data arrives or changes.</span></div>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A dataset can be high in one V and low in another. Choose a data source from your own life, such as a music app’s listening history. Rate it on all three Vs. Which V would cause the most trouble for a spreadsheet, and why?</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="assess-calculations">
+          <h2 class="syllabus-phase">Calculations from Datasets</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Assess</strong> a developed solution based on calculations from datasets</em></p>
+
+          <p>To <strong>assess</strong> a solution means to judge how well it works, using evidence. For a data solution, one of the most important pieces of evidence is whether its <strong>calculations</strong> give the right answers.</p>
+          <p>A simple way to check a calculation is to use a small dataset where you already know the answer. This is a <strong>test case</strong>. It has an input and an expected output, and you work out the expected output before you run the test.</p>
+          <div class="callout info"><strong>Worked example</strong> Assess the club’s money formula, <code>=SUMPRODUCT(B2:B6,E2:E6)</code>.
+          <ol>
+          <li><strong>Make a small test dataset.</strong> Two items: $2.00 each, with 3 sold, and $4.00 each, with 2 sold. The expected money is (2.00 × 3) + (4.00 × 2) = $14.00.</li>
+          <li><strong>Run the test.</strong> Put the test data in a copy of the sheet and read the formula’s result. It should show 14.00.</li>
+          <li><strong>Run the real data.</strong> The stall table should give $1017.50. Check it by hand: 210.00 + 192.50 + 300.00 + 240.00 + 75.00 = 1017.50.</li>
+          <li><strong>Judge.</strong> If both results match, the calculation works for these cases. If one does not match, check the formula and its cell ranges.</li>
+          </ol>
+          </div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Test</th><th>Input</th><th>Expected output</th><th>Result</th></tr></thead>
+          <tbody>
+          <tr><td>T1</td><td>Two-item test data (3 at $2.00, 2 at $4.00)</td><td>$14.00</td><td>Pass</td></tr>
+          <tr><td>T2</td><td>The stall table</td><td>$1017.50</td><td>Pass</td></tr>
+          </tbody></table></div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Assess, a strong answer uses test cases with known answers. It compares each result with its expected output, and says what the results mean for the solution. A common slip is to test only the real data, where you cannot be sure of the answer in advance.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Test an edge case: predict what the formula does if one sales cell is left blank. Then test it, and explain what the result tells you about the formula.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="verify-data-results">
+          <h2 class="syllabus-phase">Verification of Data and Results</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Perform</strong> verification of datasets, calculations and outputs</em></p>
+
+          <p><strong>Verification</strong> checks that data, calculations and results are correct. You do not assume they are right. You check them against the source, or by a second method. You met verification when you collected data. Here you apply it to the whole solution.</p>
+          <p>Four checks are useful:</p>
+          <ul>
+          <li><strong>Compare with the source.</strong> Check each value against the paper form or the original file.</li>
+          <li><strong>Use a second method.</strong> Work the answer out with a calculator, or with a different formula, and compare.</li>
+          <li><strong>Reconcile totals.</strong> To reconcile means to check that the parts add up to the whole.</li>
+          <li><strong>Check the outputs.</strong> Does the chart match the table? Does the report match the query?</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Reconcile the bake-sale table.
+          <ol>
+          <li>Add the Friday column: 45 + 30 + 50 + 25 + 15 = 165.</li>
+          <li>Add the Saturday column: 60 + 25 + 70 + 35 + 10 = 200.</li>
+          <li>Add the Total column: 105 + 55 + 120 + 60 + 25 = 365.</li>
+          <li>Compare: 165 + 200 = 365. The totals reconcile.</li>
+          </ol>
+          <p>The totals agree with each other. That does not prove they match the paper tally, so compare the values against the source as well. If the numbers did not agree, look for the row where they differ. Common causes are a typed number, a formula that stops one row early, or a row left out of a range.</p>
+          </div>
+          <div class="key-terms">
+            <div class="key-term-item"><strong>Verification</strong><span>Checking that data, calculations and results are correct.</span></div>
+            <div class="key-term-item"><strong>Reconcile</strong><span>To check that the parts of a result add up to the whole.</span></div>
+            <div class="key-term-item"><strong>Source</strong><span>The original place that data came from, such as a paper form.</span></div>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> Checking a result with the same formula twice proves very little. Use a different method, so that a mistake in the formula would show up.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="evaluate-tools-processes">
+          <h2 class="syllabus-phase">Tools and Processes for Validation</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> tools and processes used in the analysis of data for validation</em></p>
+
+          <p>A <strong>tool</strong> is the software or device you use, such as a spreadsheet, a database or a chart library. A <strong>process</strong> is a set of steps you follow, such as checking each row before you save it. To evaluate them, judge whether they help you reach correct and trustworthy results.</p>
+          <p><strong>Validation</strong> processes check that data is sensible and follows the rules, such as a range check. Many spreadsheets have a data validation tool that can stop wrong entries. Test it: type a value that should be rejected, and check that it is.</p>
+          <p>Judge each tool or process against criteria, such as these:</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Criterion</th><th>Question to ask</th></tr></thead>
+          <tbody>
+          <tr><td>Accuracy</td><td>Does it give correct results for a test case?</td></tr>
+          <tr><td>Ease of use</td><td>Can a classmate learn it in one lesson?</td></tr>
+          <tr><td>Privacy and security</td><td>Can you control who sees the data?</td></tr>
+          <tr><td>Cost</td><td>Is it free, or does it need a paid licence?</td></tr>
+          <tr><td>Suitability</td><td>Is it the right size for the amount of data?</td></tr>
+          <tr><td>Record keeping</td><td>Does it show the steps, so someone else can check them?</td></tr>
+          </tbody></table></div>
+          <div class="callout info"><strong>Scenario</strong> A club must choose between a spreadsheet and a database for its bake-sale records. A spreadsheet is free, easy to share and fine for a few rows. A database is designed to organise records and fields, and to link tables together. Judgement: for this small club, a spreadsheet is suitable now. The club should record its check steps in a project notebook, and it should review the choice if the records grow.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="careers-in-data-analysis">
+          <h2 class="syllabus-phase">Careers in Data Analysis</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> interests and careers in analysing data</em></p>
+
+          <p>Data analysis is used in many kinds of work. Schools, sports clubs, councils, hospitals and businesses all collect data, and they need people to make sense of it. Some jobs focus on collecting and storing data. Others focus on finding patterns and explaining what they mean.</p>
+          <p>Here are some example roles. Read job descriptions to find the exact duties of each one, because roles differ between employers.</p>
+          <ul>
+          <li><strong>Data analyst:</strong> finds patterns in data and reports them to the people who make decisions.</li>
+          <li><strong>Database administrator:</strong> sets up, looks after and protects databases.</li>
+          <li><strong>Data visualisation specialist:</strong> designs charts and dashboards that explain data clearly.</li>
+          <li><strong>Business analyst:</strong> works out what an organisation needs, and how data can help it.</li>
+          <li><strong>Cyber security specialist:</strong> protects systems and data from misuse.</li>
+          </ul>
+          <p>To explore your interests, ask yourself three questions. Do you enjoy finding patterns? Do you like explaining things to other people? Do you enjoy keeping systems safe? Match your answers to the roles above.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one role. Write three questions you would ask someone who does that job, such as “What does a normal day look like?” and “What training did you need?” Then ask your school careers adviser to help you find someone to talk to.</div>
+          <div class="callout warning"><strong>Watch out</strong> When you look at job or course websites, do not share personal details on sites you do not know. Ask a trusted adult to check a site first.</div>
+        </section>
+
+        <div class="quiz" data-quiz="data-4"></div>
+      </div>
+
+        <nav class="topic-pager" aria-label="Previous and next topic">
+          <a class="pager-card pager-prev nav-item-eis" href="user-experience.html" rel="prev"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="pager-text"><span class="pager-dir">Previous topic</span><span class="pager-title">Designing for User Experience</span><span class="pager-desc">Interfaces, users and UX</span></span></a>
+          <a class="pager-card pager-next nav-item-sd" href="mechatronics.html" rel="next"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="pager-text"><span class="pager-dir">Next topic</span><span class="pager-title">Building Mechatronic and Automated Systems</span><span class="pager-desc">Sensors, actuators and control</span></span></a>
+        </nav>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Analysing Data</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/quizzes/analysing-data.js?v=87f35173"></script>
+  <script src="../js/quiz.js?v=3e6185a0" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/anim.js?v=01170645" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <script src="../js/labs.js?v=aaf76492"></script>
+  <script src="../js/minisql.js?v=edc55e6f"></script>
+  <script src="../js/pages/analysing-data.js?v=814d2fd2"></script>
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- Diagram Lightbox Modal -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-modal" id="diagram-lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-container">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Diagram View</h2>
+        <button type="button" class="lightbox-close" aria-label="Close diagram view">✕</button>
+      </div>
+      <div class="lightbox-canvas">
+        <div class="lightbox-content" id="lightbox-content"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="zoom-level">100%</span>
+        <button type="button" class="lightbox-btn" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-btn" id="reset-view" aria-label="Reset view">⟲</button>
+      </div>
+      <div class="lightbox-info">
+        <p>Scroll to zoom • Drag to pan • <kbd>Esc</kbd> to close</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/progress.js?v=ef1cec3e" defer></script>
+  <script src="../js/topic-header.js?v=af48f2c4" defer></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+</body>
+</html>

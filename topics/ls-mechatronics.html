@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-focus="lsmech">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Skills: Building Mechatronic and Automated Systems | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-mechatronics.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Life Skills: Building Mechatronic and Automated Systems | Computing Technology 7–10" />
+  <meta property="og:description" content="Learn what sensors, motors and computers do inside machines around you. Plan and test a simple machine, step by step. Life Skills notes for NSW students." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-mechatronics.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Life Skills: Building Mechatronic and Automated Systems | Computing Technology 7–10" />
+  <meta name="twitter:description" content="Learn what sensors, motors and computers do inside machines around you. Plan and test a simple machine, step by step. Life Skills notes for NSW students." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Life Skills",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#life-skills"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Life Skills: Building Mechatronic and Automated Systems",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-mechatronics.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="Learn what sensors, motors and computers do inside machines around you. Plan and test a simple machine, step by step. Life Skills notes for NSW students." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#life-skills">Life Skills</a> <span>›</span>
+        <span>Life Skills: Building Mechatronic and Automated Systems</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><h1>Life Skills: Building Mechatronic and Automated Systems</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        A <strong>mechatronic system</strong> has moving parts, electrical parts and a computer. You will learn about <strong>sensors</strong>, <strong>motors</strong> and simple <strong>control</strong>, step by step.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill core">Life Skills</span>
+        <span class="meta-pill">Stages 4 and 5 · Life Skills</span>
+        <span class="meta-pill">Outcomes: CTLS (10 outcomes)</span>
+      </div>
+      <div class="topic-actions"><a class="topic-start" data-start href="#mech-range">Start learning <span aria-hidden="true">→</span></a><a class="topic-map-link" href="https://github.com/4BZDOG/Computing-Technology-7-10/blob/main/resources/Syllabus-Mapping.md" target="_blank" rel="noopener">Syllabus mapping ↗</a></div>
+      <div class="topic-viz" role="img" aria-label="A line-following buggy with a light sensor and motors on a track, beside a signal graph that switches on and off."><svg viewBox="0 0 560 340" role="presentation" focusable="false"><rect class="tv-panel" x=".5" y=".5" width="559" height="339" rx="10"/><circle class="tv-dim" cx="22" cy="20" r="4"/><circle class="tv-dim" cx="36" cy="20" r="4"/><circle class="tv-dim" cx="50" cy="20" r="4"/><text class="tv-text" x="68" y="24">mechatronics / line-following</text><circle class="tv-fill" cx="538" cy="20" r="3.5"/><line class="tv-grid" x1="0" y1="40" x2="560" y2="40"/><rect class="tv-inset" x="24" y="56" width="330" height="272" rx="6"/><text class="tv-text" x="40" y="77">LINE-FOLLOWING BUGGY</text><path d="M40 250 C110 250 120 180 180 180 C240 180 250 250 320 250" fill="none" stroke="#22324A" stroke-width="30" stroke-linecap="round"/><path class="tv-line" d="M40 250 C110 250 120 180 180 180 C240 180 250 250 320 250" style="stroke-width:3"/><rect class="tv-card" x="148" y="152" width="66" height="18" rx="5"/><rect class="tv-soft" x="162" y="136" width="30" height="16" rx="4"/><circle class="tv-node" cx="164" cy="178" r="10"/><circle class="tv-node" cx="198" cy="178" r="10"/><circle class="tv-amber" cx="164" cy="178" r="3.5"/><circle class="tv-amber" cx="198" cy="178" r="3.5"/><circle class="tv-halo" cx="222" cy="178" r="9"/><circle class="tv-amber" cx="222" cy="178" r="3"/><line class="tv-edge" x1="222" y1="168" x2="234" y2="130"/><text class="tv-text" x="206" y="122">SENSOR</text><line class="tv-edge" x1="134" y1="146" x2="156" y2="170"/><text class="tv-text" x="92" y="150">MOTOR</text><text class="tv-text" x="40" y="316">FOLLOW THE LINE</text><rect class="tv-inset" x="370" y="56" width="166" height="272" rx="6"/><text class="tv-text" x="386" y="77">SIGNAL</text><line class="tv-axis" x1="390" y1="96" x2="390" y2="270"/><line class="tv-axis" x1="390" y1="270" x2="520" y2="270"/><line class="tv-today" x1="390" y1="186" x2="520" y2="186"/><path class="tv-line thin" d="M390 146 H416 V222 H446 V146 H470 V222 H520"/><text class="tv-text" x="396" y="136">ON LINE</text><text class="tv-text" x="396" y="240">OFF</text><text class="tv-text" x="390" y="292">TIME →</text><text class="tv-text" x="390" y="308">DASHED = THRESHOLD</text></svg></div>
+      <div class="topic-stats"><div class="topic-stat"><span class="topic-stat-num">24</span><span class="topic-stat-label">Dot points</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Parts</span></div><div class="topic-stat"><span class="topic-stat-num">2</span><span class="topic-stat-label">Stages</span></div><div class="topic-stat"><span class="topic-stat-num">10</span><span class="topic-stat-label">Outcomes</span></div></div>
+      <nav class="topic-parts" aria-label="Parts of this focus area"><a class="topic-part" href="#mech-range" data-sections="mech-range,sensors-actuators,solved-problems,real-problem,human-or-automatic,impact-society,data-collected,gps-privacy"><span class="topic-part-num">Part 1</span><span class="topic-part-name">Identifying and defining</span><span class="topic-part-count">8 dot points →</span></a><a class="topic-part" href="#plan-project" data-sections="plan-project,key-components,simple-machines,inputs-outputs,ethics-everyday,program-task,future-innovation,jobs-skills"><span class="topic-part-num">Part 2</span><span class="topic-part-name">Researching and planning</span><span class="topic-part-count">8 dot points →</span></a><a class="topic-part" href="#build-simple-system" data-sections="build-simple-system,cad-design,modify-code,test-design,develop-solutions"><span class="topic-part-num">Part 3</span><span class="topic-part-name">Producing and implementing</span><span class="topic-part-count">5 dot points →</span></a><a class="topic-part" href="#evaluate-solution" data-sections="evaluate-solution,testing-issues,design-ethics"><span class="topic-part-num">Part 4</span><span class="topic-part-name">Testing and evaluating</span><span class="topic-part-count">3 dot points →</span></a></nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Part 1 — Identifying and defining</li>
+        <li><a href="#mech-range"><span class="toc-num">1</span>Different Mechatronic Systems</a></li>
+        <li><a href="#sensors-actuators"><span class="toc-num">2</span>Sensors and Moving Parts</a></li>
+        <li><a href="#solved-problems"><span class="toc-num">3</span>Mechatronic Systems that Solve Problems</a></li>
+        <li><a href="#real-problem"><span class="toc-num">4</span>Solving a Real-Life Problem</a></li>
+        <li><a href="#human-or-automatic"><span class="toc-num">5</span>Human Control or Automatic Control</a></li>
+        <li><a href="#impact-society"><span class="toc-num">6</span>Impact on Environment and Society</a></li>
+        <li><a href="#data-collected"><span class="toc-num">7</span>Data from Mechatronic Systems</a></li>
+        <li><a href="#gps-privacy"><span class="toc-num">8</span>Privacy and GPS Trackers</a></li>
+        <li class="sidebar-label">Part 2 — Researching and planning</li>
+        <li><a href="#plan-project"><span class="toc-num">9</span>Planning and Managing a Project</a></li>
+        <li><a href="#key-components"><span class="toc-num">10</span>Key Parts of a Mechatronic System</a></li>
+        <li><a href="#simple-machines"><span class="toc-num">11</span>Simple Machines Inside Systems</a></li>
+        <li><a href="#inputs-outputs"><span class="toc-num">12</span>Inputs and Outputs in Systems</a></li>
+        <li><a href="#ethics-everyday"><span class="toc-num">13</span>Ethics of Everyday Automated Systems</a></li>
+        <li><a href="#program-task"><span class="toc-num">14</span>Programming a Mechatronic System</a></li>
+        <li><a href="#future-innovation"><span class="toc-num">15</span>Future Mechatronic Innovations</a></li>
+        <li><a href="#jobs-skills"><span class="toc-num">16</span>Jobs and Skills in Mechatronics</a></li>
+        <li class="sidebar-label">Part 3 — Producing and implementing</li>
+        <li><a href="#build-simple-system"><span class="toc-num">17</span>Building a Simple Mechatronic System</a></li>
+        <li><a href="#cad-design"><span class="toc-num">18</span>Designing a Machine Using CAD</a></li>
+        <li><a href="#modify-code"><span class="toc-num">19</span>Changing Existing Mechatronic Code</a></li>
+        <li><a href="#test-design"><span class="toc-num">20</span>Testing and Checking a Design</a></li>
+        <li><a href="#develop-solutions"><span class="toc-num">21</span>Developing Solutions to Problems</a></li>
+        <li class="sidebar-label">Part 4 — Testing and evaluating</li>
+        <li><a href="#evaluate-solution"><span class="toc-num">22</span>Does the Solution Fix the Problem?</a></li>
+        <li><a href="#testing-issues"><span class="toc-num">23</span>Problems Found When Testing</a></li>
+        <li><a href="#design-ethics"><span class="toc-num">24</span>Design Ethics: Society and Environment</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="core topic-breakout" aria-label="Topic introduction">
+          <span class="breakout-label">Why this matters now</span>
+          <p>Machines that move by themselves are all around you. Automatic doors, robot vacuums and taps can sense something, then do a job.</p>
+          <p>After this page, you can name the parts in a machine. You can also plan a simple machine and test it. An adult will watch every hands-on step.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you learn</span> What problem does a machine at home fix for you?</p>
+        </aside>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  IDENTIFYING AND DEFINING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 1</span>
+          <span class="part-name">Identifying and defining</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>mechatronic systems</strong>. A mechatronic system has moving parts, electrical parts and a computer.</p>
+          <p>You use these machines every day. Doors, vacuum cleaners and taps can all use them.</p>
+          <p class="breakout-question">Which machines near you have sensors?</p>
+        </aside>
+
+        <section id="mech-range">
+          <h2 class="syllabus-phase">Different Mechatronic Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> a range of mechatronic systems</em></p>
+
+          <p>A <strong>mechatronic system</strong> has moving parts, electrical parts and a computer. The computer tells the system what to do.</p>
+          <p>Here are some examples:</p>
+          <ul>
+          <li>An <strong>automatic door</strong> in a shop. It opens when a person walks close.</li>
+          <li>A <strong>robot vacuum</strong>. It moves around a room and cleans the floor.</li>
+          <li>A <strong>toy line-following robot</strong>. It follows a dark line on the floor.</li>
+          <li>A <strong>plant watering system</strong>. It waters plants when the soil is dry.</li>
+          </ul>
+          <p>Each one senses something. Each one moves something. A computer controls each one.</p>
+          <div class="callout tip"><strong>Try this</strong> Use photos from a magazine or a device. A teacher can help.<ol><li>Look at three machines in photos or real life.</li><li>For each one, ask: Does it sense something? Does it move? Does a computer control it?</li><li>Tick each machine that does all three.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="sensors-actuators">
+          <h2 class="syllabus-phase">Sensors and Moving Parts</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> various sensors, actuators and effectors/manipulators used within mechatronic systems</em></p>
+
+          <p>A <strong>sensor</strong> detects something around it. It is like your eyes or ears for a machine.</p>
+          <p>Examples of sensors:</p>
+          <ul>
+          <li>A <strong>light sensor</strong>, which detects how bright it is.</li>
+          <li>A <strong>touch switch</strong>, which detects when something presses it.</li>
+          <li>A <strong>distance sensor</strong>, which detects how far away something is.</li>
+          </ul>
+          <p>An <strong>actuator</strong> makes something move. A motor is one example. It is like your muscles.</p>
+          <p>An <strong>effector</strong> is the part that does the job. A gripper at the end of a robot arm is an effector. It is like your hand.</p>
+          <p>A <strong>manipulator</strong> is a robot arm that moves and holds objects.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a picture or a toy.<ol><li>Find a machine that senses. For example, a motion light outside a house.</li><li>Find the part that moves. For example, a fan motor.</li><li>Name the part that does the job. For example, the claw on a toy crane.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="solved-problems">
+          <h2 class="syllabus-phase">Mechatronic Systems that Solve Problems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> mechatronic systems that have solved existing problems</em></p>
+
+          <p>Many mechatronic systems were made to solve a problem. Each one saves time, helps people or makes a task easier.</p>
+          <ul>
+          <li>An <strong>automatic door</strong> helps people carrying bags, prams or wheelchairs. They do not have to push the door.</li>
+          <li>An <strong>automatic tap</strong> starts the water when hands move under it. People do not have to touch the tap.</li>
+          <li>A <strong>pet feeder with a timer</strong> feeds a pet at set times. This helps when people are out.</li>
+          </ul>
+          <p>To recognise a solved problem, ask two questions. What was the problem? How does the machine fix it?</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one machine you use. Draw, point or say instead of writing.<ol><li>Write the problem it fixes in one sentence.</li><li>Write how the machine fixes it. For example: "A sensor opens the door."</li><li>Say your answers to a trusted adult.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="real-problem">
+          <h2 class="syllabus-phase">Solving a Real-Life Problem</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> a real-life scenario with an identified problem and outline possible solutions using available mechatronic and/or automated systems</em></p>
+
+          <p>A <strong>real-life problem</strong> is a problem that happens to real people. Start by describing it in one sentence.</p>
+          <p>Example: The school garden plants dry out on hot days. Nobody remembers to water them on weekends.</p>
+          <p>Here are two possible solutions:</p>
+          <ul>
+          <li>A <strong>timer</strong> that starts a small water pump each morning. This is an automated system.</li>
+          <li>A <strong>soil sensor</strong> that starts the pump only when the soil is dry. This is a mechatronic system.</li>
+          </ul>
+          <p>Any pump or motor should be small and battery-powered. An adult must watch every test.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a notebook or a whiteboard. Draw, point or say instead of writing.<ol><li>Write one problem in one sentence.</li><li>Write two possible solutions.</li><li>For each solution, name one sensor or moving part it needs.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="human-or-automatic">
+          <h2 class="syllabus-phase">Human Control or Automatic Control</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Compare</strong> mechatronic systems in terms of human or automated control</em></p>
+
+          <p>Some machines need a person to control them. This is <strong>human control</strong>. Other machines follow their own rules. This is <strong>automatic control</strong>.</p>
+          <p>The table shows how they differ.</p>
+          <div class="table-wrap"><table><thead><tr><th>Question</th><th>Human control</th><th>Automatic control</th></tr></thead><tbody><tr><td>Who makes the choices?</td><td>A person</td><td>The computer, using set rules</td></tr><tr><td>Does a person need to watch all the time?</td><td>Yes</td><td>No</td></tr><tr><td>Example</td><td>A remote-control toy car</td><td>An automatic door</td></tr></tbody></table></div>
+          <p>Many machines use both. A person may press start on a robot vacuum. After that, it cleans on its own.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick two machines, such as a bike and an automatic door. Draw, point or say instead of writing.<ol><li>For each machine, ask: Does a person have to keep controlling it?</li><li>Write "human" or "automatic" next to each one.</li><li>Check your answers with a trusted adult.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="impact-society">
+          <h2 class="syllabus-phase">Impact on Environment and Society</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01, CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> the impact of mechatronic systems and their application on the environment and society</em></p>
+
+          <p>Mechatronic systems change how people live and work. Some changes are good. Some changes cause problems.</p>
+          <p>Good effects include:</p>
+          <ul>
+          <li>Machines can save time. A robot vacuum cleans while you do other things.</li>
+          <li>Machines can help people. Automatic doors help people with prams and wheelchairs.</li>
+          </ul>
+          <p>Problems can include:</p>
+          <ul>
+          <li>Machines need power, such as batteries or electricity.</li>
+          <li>Old batteries and electronics are waste. They should be recycled safely.</li>
+          <li>Some jobs may change as machines do more of the work.</li>
+          </ul>
+          <p>Ask yourself: who gets help, and who may be affected?</p>
+          <div class="callout tip"><strong>Try this</strong> Think about one machine you know.<ol><li>Write one good effect it has.</li><li>Write one problem it may cause.</li><li>Talk about both with a family member or your teacher.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-collected">
+          <h2 class="syllabus-phase">Data from Mechatronic Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> how data can be used and collected from various mechatronic systems</em></p>
+
+          <p><strong>Data</strong> is information that a machine collects. Sensors collect data. A number, such as a temperature, is data. So is a yes or no, such as "door open?"</p>
+          <p>Example: a plant watering system has a soil sensor. It records how wet the soil is. The system uses this data to decide when to water.</p>
+          <p>Data can also be saved and looked at later. A light sensor could check how bright a room is each hour.</p>
+          <p>Data about people needs care. Always ask who can see it, and why.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a tally sheet. You act as the sensor.<ol><li>Draw a table with two columns: Time and Count.</li><li>Count the steps from your desk to the door. Make one tally mark for each step.</li><li>Write the total in the table.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="gps-privacy">
+          <h2 class="syllabus-phase">Privacy and GPS Trackers</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> the ethical considerations for a person’s right to privacy when using global positioning system (GPS) trackers</em></p>
+
+          <p>A <strong>GPS tracker</strong> uses satellite signals to find where it is.</p>
+          <p><strong>Privacy</strong> means you have a say over who sees your information.</p>
+          <p>Questions to explore:</p>
+          <ul>
+          <li>Did the person agree to be tracked?</li>
+          <li>Who can see the location?</li>
+          <li>Can the person turn tracking off?</li>
+          </ul>
+          <p>A tracker on a pet dog can be a good idea. Tracking a person who did not agree is a problem.</p>
+          <p>If someone tracks you without permission, tell a trusted adult.</p>
+          <div class="callout tip"><strong>Try this</strong> Work with a trusted adult. Ask someone to read it aloud.<ol><li>Read the three questions above.</li><li>Answer each one for a tracker on a pet.</li><li>Say one rule you would set for sharing your own location.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Point to the sensor and the motor on a picture of an automatic door. Say one machine that solves a problem. Draw a simple machine and label its parts.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsm-1"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  RESEARCHING AND PLANNING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 2</span>
+          <span class="part-name">Researching and planning</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>planning</strong>. A good plan helps you finish a machine that works.</p>
+          <p>You will learn the main parts of a machine. You will also learn how to plan each step.</p>
+          <p class="breakout-question">What is one plan you have followed, step by step?</p>
+        </aside>
+
+        <section id="plan-project">
+          <h2 class="syllabus-phase">Planning and Managing a Project</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> a scaffold to plan and manage projects individually and/or collaboratively</em></p>
+
+          <p>A <strong>scaffold</strong> is a plan with steps. It helps you know what to do next. Think of a recipe or a checklist.</p>
+          <p>A project plan has four parts:</p>
+          <ol>
+          <li>The name of the project.</li>
+          <li>The steps, in order.</li>
+          <li>Who does each step, and when.</li>
+          <li>A tick box for each step, to show it is done.</li>
+          </ol>
+          <p>When you work in a group, put a name beside each step. Working together like this is called <strong>collaboration</strong>.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a sheet of paper with four columns: Step, Who, When and Done. Draw, point or say instead of writing.<ol><li>Write three steps for a small project, such as a flag lifter.</li><li>Write a name and a date next to each step.</li><li>Tick each step when it is finished.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="key-components">
+          <h2 class="syllabus-phase">Key Parts of a Mechatronic System</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> key components in mechatronic systems</em></p>
+
+          <p>These are key parts of many mechatronic systems. Each part has its own job.</p>
+          <ul>
+          <li>A <strong>sensor</strong> takes in information. It is like your eyes and ears.</li>
+          <li>A <strong>controller</strong> decides what to do. It is like your brain.</li>
+          <li>An <strong>actuator</strong> makes things move. It is like your muscles.</li>
+          <li>A <strong>power source</strong>, such as a battery, gives energy. It is like food for your body.</li>
+          </ul>
+          <p>A controller can be a microcontroller. This is a small computer that runs the program.</p>
+          <p>The frame holds all the parts in place. A toy robot's plastic body is a frame.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a toy robot or a picture of one.<ol><li>Point to the part that senses.</li><li>Point to the part that makes it move.</li><li>Say where its power comes from.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="simple-machines">
+          <h2 class="syllabus-phase">Simple Machines Inside Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> that a combination of simple machines is found within all mechatronic systems</em></p>
+
+          <p>A <strong>simple machine</strong> is a basic tool that makes work easier. There are six simple machines.</p>
+          <p>The first three are the lever, the wheel and axle, and the pulley. The others are the inclined plane, the wedge and the screw.</p>
+          <p>A mix of simple machines is found in every mechatronic system.</p>
+          <ul>
+          <li>A door handle is a <strong>lever</strong>.</li>
+          <li>A bike wheel on its axle is a <strong>wheel and axle</strong>.</li>
+          <li>Some toy cranes use a <strong>pulley</strong> to lift a load.</li>
+          </ul>
+          <div class="callout tip"><strong>Try this</strong> Look around the room, or use a toy.<ol><li>Find a lever, such as a door handle or a pair of scissors.</li><li>Find a wheel and axle, such as a bike wheel.</li><li>Say how each one makes work easier.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="inputs-outputs">
+          <h2 class="syllabus-phase">Inputs and Outputs in Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> the ways in which a mechatronic system uses inputs and outputs to sense its environment</em></p>
+
+          <p>A mechatronic system uses <strong>inputs</strong> and <strong>outputs</strong> to sense its surroundings. Its surroundings are its environment.</p>
+          <ul>
+          <li><strong>Input</strong> is information going in. A sensor sends an input.</li>
+          <li><strong>Process</strong> is the thinking step. The controller decides what to do with the input.</li>
+          <li><strong>Output</strong> is the action or result. A motor turning is an output.</li>
+          </ul>
+          <p>Example: an automatic door.</p>
+          <div class="table-wrap"><table><thead><tr><th>Input</th><th>Process</th><th>Output</th></tr></thead><tbody><tr><td>A sensor detects a person</td><td>The controller decides to open the door</td><td>The motor opens the door</td></tr></tbody></table></div>
+          <div class="callout tip"><strong>Try this</strong> Use a night light or a picture of one.<ol><li>Draw three boxes: Input, Process and Output.</li><li>Write what the light sensor detects in the Input box.</li><li>Write what the light does in the Output box.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="ethics-everyday">
+          <h2 class="syllabus-phase">Ethics of Everyday Automated Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> ethical considerations of the everyday use of mechatronic and/or automated systems</em></p>
+
+          <p>An <strong>ethical question</strong> asks what is fair, safe and kind. Machines that act on their own raise these questions too.</p>
+          <p>Ask these questions about everyday machines:</p>
+          <ul>
+          <li>Is it safe for everyone who uses it?</li>
+          <li>Does it collect information about people? If so, who can see it?</li>
+          <li>If it breaks, who is responsible for fixing it?</li>
+          </ul>
+          <p>Example: a school gate that opens by itself helps people carry bags. If it keeps records of who passes through, those records need protecting.</p>
+          <p>If a machine worries you, tell a trusted adult.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one automatic machine at home or school. Draw, point or say instead of writing.<ol><li>Answer the three questions above.</li><li>Write one fair thing about the machine, and one thing to improve.</li><li>Share your answers with a trusted adult.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="program-task">
+          <h2 class="syllabus-phase">Programming a Mechatronic System</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Engage</strong> in programming a mechatronic system to complete a task</em></p>
+
+          <p>A <strong>program</strong> is a list of steps that a machine follows. Each step is one instruction.</p>
+          <p>This example is <strong>pseudocode</strong>. Pseudocode is a plan for a program, written in plain words.</p>
+          <div class="code-block"><pre><code class="language-text"># Example only: water the plants when the soil is dry
+WHEN the soil sensor says DRY
+  TURN the pump on
+  WAIT 10 seconds
+  TURN the pump off</code></pre></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Flowchart</span></p>
+              <h4 class="figure-title">Water the plants when the soil is dry</h4>
+              <p class="figure-lead">A flowchart of the watering example above. Each box is one step, and the diamond is a question with a Yes exit and a No exit.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="mech-soil-pump"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>After START, the first step is a question. The answer is Yes or No.</li><li>Only the Yes answer turns the pump on.</li><li>The pump runs for 10 seconds, then it turns off.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Draw this flowchart on paper. Use a box for each step and a diamond for the question. Check that both answers have a label.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Use a block coding tool, with a teacher beside you. Draw, point or say instead of writing.<ol><li>Write the steps on paper, in order.</li><li>Test the steps with a teacher. Does the machine do what you planned?</li><li>Change one step, and test again.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="future-innovation">
+          <h2 class="syllabus-phase">Future Mechatronic Innovations</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Discuss</strong> future innovations of mechatronic and/or automated systems</em></p>
+
+          <p>An <strong>innovation</strong> is a new idea, or a new way of doing something. Mechatronic and automated systems keep changing.</p>
+          <p>People are researching ideas such as robots that help with work. Others study machines that check crops on a farm. Some ideas will never be built. Others may become common.</p>
+          <p>To discuss an idea, think about two sides. What good could it do? What could go wrong?</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one future idea from class or a trusted source.<ol><li>Write one good thing it could do.</li><li>Write one worry about it.</li><li>Talk about both with your teacher.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="jobs-skills">
+          <h2 class="syllabus-phase">Jobs and Skills in Mechatronics</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Participate</strong> in researching various jobs and skills associated with mechatronic systems</em></p>
+
+          <p>Many people work with mechatronic systems. Their jobs can include building, programming and fixing machines.</p>
+          <p>Each job needs <strong>skills</strong>. A skill is something you can do well. Many of these jobs use skills such as:</p>
+          <ul>
+          <li>Solving problems step by step.</li>
+          <li>Working safely with tools and power.</li>
+          <li>Reading plans and drawings.</li>
+          <li>Working well in a team.</li>
+          </ul>
+          <p>To find out more, ask a careers adviser at school.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one job. Ask a teacher or trusted adult to help. Draw, point or say instead of writing.<ol><li>Find one fact about the job.</li><li>Write down two skills the job needs.</li><li>Share your facts with the class.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Point to a sensor on a toy robot and say what it does. Draw an input, process and output chart for one machine. Say one step in your plan and who does it.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsm-2"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  PRODUCING AND IMPLEMENTING                            -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 3</span>
+          <span class="part-name">Producing and implementing</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>making</strong>. You will build, change and test a machine.</p>
+          <p>Use battery-powered toys or simulations only. An adult must watch every step.</p>
+          <p class="breakout-question">What is one machine you would like to make first?</p>
+        </aside>
+
+        <section id="build-simple-system">
+          <h2 class="syllabus-phase">Building a Simple Mechatronic System</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> simple machines to create a mechatronic system that performs a basic function</em></p>
+
+          <p>A simple machine can do one basic job. In this example, a <strong>wheel and axle</strong> lifts a flag.</p>
+          <p>A toy motor is the <strong>actuator</strong>. It turns the axle. A push button is the <strong>input</strong> that starts it.</p>
+          <div class="callout warning"><strong>Watch out</strong> Use only a battery-powered toy motor kit. An adult must check the wiring first.</div>
+          <div class="callout tip"><strong>Try this</strong> Build a flag lifter with an adult watching.<ol><li>Tie a string to a small paper flag.</li><li>Wrap the other end of the string around the motor axle.</li><li>Connect the motor, battery and button as the kit shows.</li><li>Press the button. Count how many times the flag lifts in five tries.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="cad-design">
+          <h2 class="syllabus-phase">Designing a Machine Using CAD</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design</strong> a machine using Computer Aided Design (CAD) software to solve an everyday problem</em></p>
+
+          <p><strong>CAD</strong> stands for Computer Aided Design. It is software that lets you draw a machine before you build it. You can change the drawing as often as you need.</p>
+          <p>Example: a phone holder for a desk. The drawing shows the shape and the size. You can check the size before you build anything.</p>
+          <p>Use a design program your school allows. An adult should show you how to use it safely.</p>
+          <div class="callout tip"><strong>Try this</strong> Use squared paper if you cannot use a computer.<ol><li>Draw the phone holder on squared paper. Count the squares to set each side length.</li><li>Write the length of each side next to it.</li><li>Show your drawing to a trusted adult. Ask: does it solve the problem?</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="modify-code">
+          <h2 class="syllabus-phase">Changing Existing Mechatronic Code</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Modify</strong> existing programs (code) for mechatronic systems</em></p>
+
+          <p>To <strong>modify</strong> a program means to change it. You change a program to make a machine do something different.</p>
+          <p>Example: a motor runs for 3 seconds. You want it to run for 5 seconds. You only need to change one number.</p>
+          <div class="code-block"><pre><code class="language-text"># Example only: the motor runs for 3 seconds
+TURN the motor on
+WAIT 3 seconds
+TURN the motor off</code></pre></div>
+          <p>To make the change, replace the 3 with a 5. Then test the machine again.</p>
+          <p>Always save the old program first. Then you can go back if the change does not work.</p>
+          <div class="callout tip"><strong>Try this</strong> Work with a teacher or trusted adult.<ol><li>Save a copy of the program before you change it.</li><li>Change one number. Change nothing else.</li><li>Test it. Did the motor run for 5 seconds?</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-design">
+          <h2 class="syllabus-phase">Testing and Checking a Design</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Test and assess</strong> the effectiveness of designs using a scaffold</em></p>
+
+          <p>A <strong>test</strong> checks whether a design works. To <strong>assess</strong> a design means to judge how well it works.</p>
+          <p>Use a checklist to plan your tests. A checklist is a kind of scaffold. Write each test, then mark the result.</p>
+          <p>Example: You test a flag lifter ten times. It lifts the flag nine times. It works nine times out of ten.</p>
+          <p>Keep a record of each result. It helps you see what to fix.</p>
+          <div class="callout tip"><strong>Try this</strong> Make a simple checklist on paper. Draw, point or say instead of writing.<ol><li>Write three tests. For example: "Lifts the flag?" and "Stops at the top?"</li><li>Run each test three times. Mark Yes or No each time.</li><li>Circle any test that failed. Decide what to change.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="develop-solutions">
+          <h2 class="syllabus-phase">Developing Solutions to Problems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Develop</strong> solutions to identified issues</em></p>
+
+          <p>An <strong>issue</strong> is a problem you find when you test. To <strong>develop</strong> a solution means to make a fix for that issue.</p>
+          <p>Example: the flag stops halfway up. The string slips on the axle. A possible fix is tape around the axle. The string then grips.</p>
+          <p>Test the fix several times before you decide it works.</p>
+          <div class="callout tip"><strong>Try this</strong> Use your flag lifter, with an adult watching. Draw, point or say instead of writing.<ol><li>Write the issue in one sentence. For example: "The string slips."</li><li>Write two possible fixes.</li><li>Try the first fix. Test it five times. Write down the results.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Point to the input button and the motor on your built system. Say the steps your program follows, in order. Show your test checklist with the ticks and crosses.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsm-3"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  TESTING AND EVALUATING                                -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 4</span>
+          <span class="part-name">Testing and evaluating</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>testing</strong> and <strong>judging</strong> your work. Testing shows what works. Judging shows what to improve.</p>
+          <p>Good judgements use evidence, such as your test results.</p>
+          <p class="breakout-question">What is one thing you would improve in your last design?</p>
+        </aside>
+
+        <section id="evaluate-solution">
+          <h2 class="syllabus-phase">Does the Solution Fix the Problem?</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em>Independently or collaboratively <strong>evaluate</strong> how a designed solution can address a defined problem</em></p>
+
+          <p>To <strong>evaluate</strong> a solution means to judge how well it solves the problem. You can do this alone or with a partner.</p>
+          <p>Ask these four questions:</p>
+          <ul>
+          <li>Did it solve the problem?</li>
+          <li>Did it work most of the time?</li>
+          <li>Was it safe to use?</li>
+          <li>Who was happy with it?</li>
+          </ul>
+          <p>Example: a fish feeder feeds the fish at 8 am each day. It solved the problem of forgetting. But it sometimes runs out of food. The judgement is: good, with one thing to fix.</p>
+          <div class="callout tip"><strong>Try this</strong> Use your test checklist, or ask a partner. Draw, point or say instead of writing.<ol><li>Write the problem in one sentence.</li><li>Answer the four questions. Use Yes, No or Some.</li><li>Write one good thing and one thing to improve.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="testing-issues">
+          <h2 class="syllabus-phase">Problems Found When Testing</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> issues encountered when testing solutions</em></p>
+
+          <p>An <strong>issue</strong> is a problem found while testing. Finding issues is useful. It shows you what to fix.</p>
+          <p>Common issues include:</p>
+          <ul>
+          <li>A sensor or button does not respond.</li>
+          <li>A motor runs too slowly, or not at all.</li>
+          <li>A battery runs out too soon.</li>
+          <li>A part comes loose.</li>
+          <li>A <strong>bug</strong> is a mistake in the program.</li>
+          </ul>
+          <p>Example: a robot turns left when you want it to turn right. The cause may be a wheel fitted the wrong way round. It may also be a wrong step in the program.</p>
+          <div class="callout tip"><strong>Try this</strong> Test your design five times. Draw, point or say instead of writing.<ol><li>Each time something goes wrong, write a short note.</li><li>Look at your notes. Which issue happens most?</li><li>Start with that issue when you plan your next fix.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="design-ethics">
+          <h2 class="syllabus-phase">Design Ethics: Society and Environment</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> ethical considerations that a design could have on society and/or the environment</em></p>
+
+          <p>A design can affect people and the environment. Ethics asks whether the design is fair, safe and kind to both.</p>
+          <ul>
+          <li>Could it hurt anyone, even by accident?</li>
+          <li>Can everyone use it? For example, a person in a wheelchair?</li>
+          <li>Does it use lots of power, or make waste that is hard to recycle?</li>
+          </ul>
+          <p>Example: a bin that opens on its own helps people who have full hands. Its battery should be recycled safely at the end of its life.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick your own design or a machine you know.<ol><li>Answer one question from the list above.</li><li>Draw one change that would make it fairer or kinder.</li><li>Explain your change to a classmate.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Say one ethical issue your design could have. Draw your design and label one effect on people or the environment.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsm-4"></div>
+      </div>
+
+        <nav class="topic-pager" aria-label="Previous and next topic">
+          <a class="pager-card pager-prev nav-item-core" href="ls-data.html" rel="prev"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="pager-text"><span class="pager-dir">Previous topic</span><span class="pager-title">Life Skills: Data</span><span class="pager-desc">Using data every day</span></span></a>
+          <a class="pager-card pager-next nav-item-core" href="ls-games.html" rel="next"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="pager-text"><span class="pager-dir">Next topic</span><span class="pager-title">Life Skills: Games and Simulations</span><span class="pager-desc">Making and testing games</span></span></a>
+        </nav>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Life Skills: Mechatronic Systems</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/quizzes/ls-mechatronics.js?v=f19aab47"></script>
+  <script src="../js/quiz.js?v=3e6185a0" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/anim.js?v=01170645" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- Diagram Lightbox Modal -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-modal" id="diagram-lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-container">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Diagram View</h2>
+        <button type="button" class="lightbox-close" aria-label="Close diagram view">✕</button>
+      </div>
+      <div class="lightbox-canvas">
+        <div class="lightbox-content" id="lightbox-content"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="zoom-level">100%</span>
+        <button type="button" class="lightbox-btn" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-btn" id="reset-view" aria-label="Reset view">⟲</button>
+      </div>
+      <div class="lightbox-info">
+        <p>Scroll to zoom • Drag to pan • <kbd>Esc</kbd> to close</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/progress.js?v=ef1cec3e" defer></script>
+  <script src="../js/topic-header.js?v=af48f2c4" defer></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+</body>
+</html>

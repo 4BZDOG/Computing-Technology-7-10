@@ -1,0 +1,1771 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-focus="net">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Modelling Networks and Social Connections | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/modelling-networks.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Modelling Networks and Social Connections | Computing Technology 7–10" />
+  <meta property="og:description" content="Learn how networks link people and devices. Plan one, draw it as a graph, protect privacy, test its speed and reliability, and map social connections." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/modelling-networks.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Modelling Networks and Social Connections | Computing Technology 7–10" />
+  <meta name="twitter:description" content="Learn how networks link people and devices. Plan one, draw it as a graph, protect privacy, test its speed and reliability, and map social connections." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Enterprise information systems",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#eis"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Modelling Networks and Social Connections",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/modelling-networks.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="Learn how networks link people and devices. Plan one, draw it as a graph, protect privacy, test its speed and reliability, and map social connections." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
+  <link rel="stylesheet" href="../css/labs.css?v=9bf5d06c" />
+  <link rel="stylesheet" href="../css/pages/modelling-networks.css?v=001bc4e2" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#eis">Enterprise information systems</a> <span>›</span>
+        <span>Modelling Networks and Social Connections</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-eis" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><h1>Modelling Networks and Social Connections</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        Home Wi-Fi and a school group chat both depend on a <strong>network</strong>. You will plan one, draw it as a <strong>graph</strong>, protect <strong>privacy</strong> and test how well it works.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill eis">Enterprise information systems</span>
+        <span class="meta-pill">Stage 4 and Stage 5 · Years 7–10</span>
+        <span class="meta-pill">Outcomes: CT5 (10 outcomes)</span>
+      </div>
+      <div class="topic-actions"><a class="topic-start" data-start href="#network-purpose">Start learning <span aria-hidden="true">→</span></a><a class="topic-map-link" href="https://github.com/4BZDOG/Computing-Technology-7-10/blob/main/resources/Syllabus-Mapping.md" target="_blank" rel="noopener">Syllabus mapping ↗</a></div>
+      <div class="topic-viz" role="img" aria-label="A network topology: a cloud, a central router, three switches with devices and Internet of Things sensors."><svg viewBox="0 0 560 340" role="presentation" focusable="false"><rect class="tv-panel" x=".5" y=".5" width="559" height="339" rx="10"/><circle class="tv-dim" cx="22" cy="20" r="4"/><circle class="tv-dim" cx="36" cy="20" r="4"/><circle class="tv-dim" cx="50" cy="20" r="4"/><text class="tv-text" x="68" y="24">modelling-networks / topology</text><circle class="tv-fill" cx="538" cy="20" r="3.5"/><line class="tv-grid" x1="0" y1="40" x2="560" y2="40"/><rect class="tv-inset" x="24" y="56" width="512" height="272" rx="6"/><line class="tv-edge hot" x1="280" y1="110" x2="280" y2="192"/><line class="tv-edge" x1="280" y1="192" x2="120" y2="250"/><line class="tv-edge" x1="120" y1="250" x2="60" y2="296"/><circle class="tv-node" cx="60" cy="296" r="6"/><line class="tv-edge" x1="120" y1="250" x2="120" y2="304"/><circle class="tv-node" cx="120" cy="304" r="6"/><line class="tv-edge" x1="120" y1="250" x2="176" y2="290"/><circle class="tv-node" cx="176" cy="290" r="6"/><circle class="tv-node b" cx="120" cy="250" r="9"/><line class="tv-edge" x1="280" y1="192" x2="280" y2="276"/><line class="tv-edge" x1="280" y1="276" x2="236" y2="312"/><circle class="tv-node" cx="236" cy="312" r="6"/><line class="tv-edge" x1="280" y1="276" x2="324" y2="312"/><circle class="tv-node" cx="324" cy="312" r="6"/><circle class="tv-node b" cx="280" cy="276" r="9"/><line class="tv-edge" x1="280" y1="192" x2="440" y2="250"/><line class="tv-edge" x1="440" y1="250" x2="384" y2="290"/><circle class="tv-node" cx="384" cy="290" r="6"/><line class="tv-edge" x1="440" y1="250" x2="440" y2="304"/><circle class="tv-node" cx="440" cy="304" r="6"/><line class="tv-edge" x1="440" y1="250" x2="500" y2="296"/><circle class="tv-node" cx="500" cy="296" r="6"/><circle class="tv-node b" cx="440" cy="250" r="9"/><line class="tv-edge dash" x1="70" y1="120" x2="280" y2="192"/><rect class="tv-amber" x="65" y="115" width="10" height="10" rx="2"/><line class="tv-edge dash" x1="160" y1="140" x2="280" y2="192"/><rect class="tv-amber" x="155" y="135" width="10" height="10" rx="2"/><line class="tv-edge dash" x1="400" y1="130" x2="280" y2="192"/><rect class="tv-amber" x="395" y="125" width="10" height="10" rx="2"/><line class="tv-edge dash" x1="490" y1="110" x2="280" y2="192"/><rect class="tv-amber" x="485" y="105" width="10" height="10" rx="2"/><circle class="tv-fill" cx="272" cy="96" r="14"/><circle class="tv-fill" cx="290" cy="90" r="17"/><circle class="tv-fill" cx="306" cy="98" r="12"/><rect class="tv-fill" x="262" y="98" width="52" height="12" rx="6"/><circle class="tv-node hubn" cx="280" cy="192" r="13"/><circle class="tv-ink" cx="280" cy="192" r="5"/><text class="tv-text" x="40" y="76">NETWORK · 15 NODES</text><text class="tv-text" x="326" y="110">CLOUD</text><text class="tv-text" x="298" y="178">ROUTER</text><text class="tv-text" x="40" y="146">IOT</text><text class="tv-text" x="500" y="76" text-anchor="end">LAN · WAN</text></svg></div>
+      <div class="topic-stats"><div class="topic-stat"><span class="topic-stat-num">40</span><span class="topic-stat-label">Dot points</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Parts</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Years</span></div><div class="topic-stat"><span class="topic-stat-num">10</span><span class="topic-stat-label">Outcomes</span></div></div>
+      <nav class="topic-parts" aria-label="Parts of this focus area"><a class="topic-part" href="#network-purpose" data-sections="network-purpose,inputs-outputs,define-problem,functional-reqs,nonfunctional-reqs,social-ethical-legal,network-hardware,network-vulnerabilities,graph-theory-networks,node-degree-paths,social-graphs,sociogram-model"><span class="topic-part-num">Part 1</span><span class="topic-part-name">Identifying and defining</span><span class="topic-part-count">12 dot points →</span></a><a class="topic-part" href="#security-privacy-shift" data-sections="security-privacy-shift,diverse-perspectives,data-access-control,end-user-profiles"><span class="topic-part-num">Part 2</span><span class="topic-part-name">Researching and planning</span><span class="topic-part-count">4 dot points →</span></a><a class="topic-part" href="#plan-manage-project" data-sections="plan-manage-project,alternative-designs,build-network,iot-model,implement-solution,interactive-sharing,data-collection-spec,data-types-storage,data-compression,entities-events,relational-data,project-record,specialist-terms,collect-datasets,validate-data,analyse-reports,query-select-where,load-insert-update,visualise-trends"><span class="topic-part-num">Part 3</span><span class="topic-part-name">Producing and implementing</span><span class="topic-part-count">19 dot points →</span></a><a class="topic-part" href="#evaluate-solution" data-sections="evaluate-solution,test-navigation-map,test-monitor-network,network-security-eval,careers-connecting"><span class="topic-part-num">Part 4</span><span class="topic-part-name">Testing and evaluating</span><span class="topic-part-count">5 dot points →</span></a></nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-eis" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Part 1 — Identifying and defining</li>
+        <li><a href="#network-purpose"><span class="toc-num">1</span>Why We Connect People and Systems</a></li>
+        <li><a href="#inputs-outputs"><span class="toc-num">2</span>Inputs, Storage, Processes and Outputs</a></li>
+        <li><a href="#define-problem"><span class="toc-num">3</span>Real-World Problems to Solve by Connecting</a></li>
+        <li><a href="#functional-reqs"><span class="toc-num">4</span>Functional Requirements and Test Cases</a></li>
+        <li><a href="#nonfunctional-reqs"><span class="toc-num">5</span>Non-Functional Requirements of a Network</a></li>
+        <li><a href="#social-ethical-legal"><span class="toc-num">6</span>Social, Ethical and Legal Responsibilities</a></li>
+        <li><a href="#network-hardware"><span class="toc-num">7</span>Network Hardware: Wired, Wireless and Mobile</a></li>
+        <li><a href="#network-vulnerabilities"><span class="toc-num">8</span>Network Security Risks and How to Reduce Them</a></li>
+        <li><a href="#graph-theory-networks"><span class="toc-num">9</span>Graph Theory in Network Models</a></li>
+        <li><a href="#node-degree-paths"><span class="toc-num">10</span>Node Degree and Paths Between Nodes</a></li>
+        <li><a href="#social-graphs"><span class="toc-num">11</span>Social Networks as Graphs</a></li>
+        <li><a href="#sociogram-model"><span class="toc-num">12</span>Sociograms: Mapping Who Connects to Whom</a></li>
+        <li class="sidebar-label">Part 2 — Researching and planning</li>
+        <li><a href="#security-privacy-shift"><span class="toc-num">13</span>Changing Expectations of Security and Privacy</a></li>
+        <li><a href="#diverse-perspectives"><span class="toc-num">14</span>Diverse Perspectives on Networks and Connections</a></li>
+        <li><a href="#data-access-control"><span class="toc-num">15</span>Access Control and Data Movement</a></li>
+        <li><a href="#end-user-profiles"><span class="toc-num">16</span>End User Profiles and Attributes</a></li>
+        <li class="sidebar-label">Part 3 — Producing and implementing</li>
+        <li><a href="#plan-manage-project"><span class="toc-num">17</span>Iterative Project Management for Connections</a></li>
+        <li><a href="#alternative-designs"><span class="toc-num">18</span>Alternative Designs and Final Choice</a></li>
+        <li><a href="#build-network"><span class="toc-num">19</span>Networks Between Multiple Devices</a></li>
+        <li><a href="#iot-model"><span class="toc-num">20</span>Internet of Things (IoT) Networks</a></li>
+        <li><a href="#implement-solution"><span class="toc-num">21</span>Turning the Design into a Solution</a></li>
+        <li><a href="#interactive-sharing"><span class="toc-num">22</span>Interactive Pages for Sharing Information Online</a></li>
+        <li><a href="#data-collection-spec"><span class="toc-num">23</span>Data Collection, Ownership and Protection</a></li>
+        <li><a href="#data-types-storage"><span class="toc-num">24</span>Data Types, Storage and Transmission</a></li>
+        <li><a href="#data-compression"><span class="toc-num">25</span>How Data Compression Affects Transmission</a></li>
+        <li><a href="#entities-events"><span class="toc-num">26</span>Entities, Events and Relationships</a></li>
+        <li><a href="#relational-data"><span class="toc-num">27</span>Relational Data and Linked Tables</a></li>
+        <li><a href="#project-record"><span class="toc-num">28</span>Project Records and Iterative Design</a></li>
+        <li><a href="#specialist-terms"><span class="toc-num">29</span>Specialist Terms in Context</a></li>
+        <li><a href="#collect-datasets"><span class="toc-num">30</span>Responsible Data Collection and Access</a></li>
+        <li><a href="#validate-data"><span class="toc-num">31</span>Data Validation and Invalid Data</a></li>
+        <li><a href="#analyse-reports"><span class="toc-num">32</span>Data Analysis, Decisions and Reports</a></li>
+        <li><a href="#query-select-where"><span class="toc-num">33</span>Database Queries and Their Clauses</a></li>
+        <li><a href="#load-insert-update"><span class="toc-num">34</span>Keeping a Database Up to Date</a></li>
+        <li><a href="#visualise-trends"><span class="toc-num">35</span>Data Visuals: Trends, Patterns and Outliers</a></li>
+        <li class="sidebar-label">Part 4 — Testing and evaluating</li>
+        <li><a href="#evaluate-solution"><span class="toc-num">36</span>Solution Quality Against Requirements</a></li>
+        <li><a href="#test-navigation-map"><span class="toc-num">37</span>Navigation Maps and Their Efficiency</a></li>
+        <li><a href="#test-monitor-network"><span class="toc-num">38</span>Network Performance and Reliability</a></li>
+        <li><a href="#network-security-eval"><span class="toc-num">39</span>Network Resistance to Attacks</a></li>
+        <li><a href="#careers-connecting"><span class="toc-num">40</span>Careers in Connecting People and Systems</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="eis topic-breakout" aria-label="Topic introduction">
+          <span class="breakout-label">Why this matters now</span>
+          <p>Networks are all around you. Your home Wi-Fi, your class group chat and your phone all depend on one. A well-planned network is so smooth that you hardly notice it.</p>
+          <p>In this topic you will plan a network before anyone builds it. You will draw networks as graphs, look at how data is stored, sent and protected, and test how well a network performs. You will also use a database to answer questions, and think about the people a network affects.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you learn</span> Which network do you use most each day, and what would you miss if it stopped working?</p>
+        </aside>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  IDENTIFYING AND DEFINING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 1</span>
+          <span class="part-name">Identifying and defining</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about planning before anyone builds anything. You will learn why people connect devices and systems, what goes in and out of a system, and how to turn a problem into clear requirements. You will also draw networks as graphs and think about the people a network affects.</p>
+          <p class="breakout-question">Think of one app or group chat you use every day. What problem does it solve, and who could be hurt if it was used badly?</p>
+        </aside>
+
+        <section id="network-purpose">
+          <h2 class="syllabus-phase">Why We Connect People and Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> the purpose of connecting people and systems</em></p>
+
+          <p>A <strong>network</strong> is a group of devices, or people, that are linked so they can share information. A school’s group chat is a network. Everyone in it can send a message, and everyone else can read it.</p>
+          <p>Connecting people and systems is useful for four main reasons:</p>
+          <ul>
+            <li><strong>To communicate.</strong> People can message, call or video chat, even when they are far apart. A grandparent in another city can see photos from a school concert.</li>
+            <li><strong>To share information.</strong> A team can keep one shared spreadsheet of training times. Everyone sees the same numbers.</li>
+            <li><strong>To share resources.</strong> Several laptops can print to one printer. This saves a school from buying a printer for every room.</li>
+            <li><strong>To use services and control things.</strong> You can check a bank balance, book a bus ticket or lock a smart door from your phone.</li>
+          </ul>
+          <p>Connecting also brings risks. Every connection is a path that someone could misuse. The rest of this topic looks at both the benefits and the risks, so you can make good choices.</p>
+          <div class="callout info"><strong>Scenario</strong> Maya runs a pet-sitting side hustle with two friends. They use one shared online calendar to see who is looking after which pet. The calendar connects three people to one system. Without it, Maya would spend the day sending texts to check who is free.</div>
+          <div class="callout tip"><strong>Try this</strong> Write down three things you did online today. For each one, write what you connected to (a person, a device or a service) and why.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="inputs-outputs">
+          <h2 class="syllabus-phase">Inputs, Storage, Processes and Outputs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> inputs, storage, processes and outputs in connecting people and systems</em></p>
+
+          <p>Every connected system has four main parts. They are <strong>input</strong>, <strong>storage</strong>, <strong>process</strong> and <strong>output</strong>. The network is the link that carries data between these parts.</p>
+          <ul>
+            <li><strong>Input</strong> is the data that goes into the system. Example: you type a message and tap Send.</li>
+            <li><strong>Storage</strong> is where data is kept so it can be used again. Example: a <strong>server</strong> keeps a copy of the message history. A server is a computer that stores data and shares it with other devices.</li>
+            <li><strong>Process</strong> is what the system does with the data. Example: it finds the right person, checks the message and passes it on.</li>
+            <li><strong>Output</strong> is what comes out of the system. Example: your friend reads the message, and their phone makes a sound.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Follow one homework file through a school portal.
+            <ol>
+              <li><strong>Input:</strong> the student uploads a document from a laptop.</li>
+              <li><strong>Network:</strong> the file travels from the laptop to the school server.</li>
+              <li><strong>Storage:</strong> the server saves the file in a folder for that class.</li>
+              <li><strong>Process:</strong> the portal checks that the file type is allowed and records the time it arrived.</li>
+              <li><strong>Output:</strong> the teacher’s screen shows the file as “Submitted”, with the time.</li>
+            </ol>
+            <p>The same data can be an output in one step and an input in another. When the teacher types a mark into the system, that mark is an input.</p>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Block diagram</span></p>
+              <h4 class="figure-title">One homework file, four parts</h4>
+              <p class="figure-lead">The homework file from the worked example, shown as input, storage, process and output. Arrows show the way the data travels; a dotted line is a network link.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-io-block-diagram"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The data moves from left to right: input, then storage, then process, then output.</li><li>The dotted network link joins the laptop to the school server, so the file travels between two devices before it is stored.</li><li>The same data can be an output in one step and an input in another, as the text above explains.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Draw the four blocks for a message you send to a friend. Write one thing that goes in each block.</p>
+            </div>
+          </figure>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Draw the four parts for an app you use. Then answer three questions. Where is the data stored: on your device, on a company’s server, or both? Who can see it while it moves across the network? What happens to it once the process is finished? Write one sentence on what your answers tell you about privacy.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="define-problem">
+          <h2 class="syllabus-phase">Real-World Problems to Solve by Connecting</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Define</strong> a real-world problem or need that can be solved by connecting people and systems, including breaking it down into manageable parts and describing the users of the solution</em></p>
+
+          <p>A <strong>problem statement</strong> says what is wrong, who it affects and what a good solution would do. You must define the problem before you design anything. A problem is not the same as a solution. “We need an app” is a solution. “Families miss training changes” is a problem.</p>
+          <p>To define a problem, follow three steps:</p>
+          <ol>
+            <li>Write the problem in one or two sentences.</li>
+            <li><strong>Break it down</strong> into smaller parts that you can solve one at a time. This is called <strong>decomposition</strong>.</li>
+            <li>Describe the <strong>users</strong>, the people who will use the solution, and what each one needs. A <strong>stakeholder</strong> is anyone affected by the solution, even if they never use it.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> A small netball club has a problem. The coordinator phones every family when a training time changes. This takes hours, and some families still miss the message.
+            <ol>
+              <li><strong>Write the problem:</strong> families miss training changes because the coordinator has to phone each one.</li>
+              <li><strong>Break it into parts:</strong> (a) how a change is recorded, (b) how families are told, (c) how the club can tell that a message has been seen.</li>
+              <li><strong>Describe the users:</strong> the coordinator adds changes and sends messages, so needs a quick, simple tool. Parents and carers read the messages on their phones, so they need short, clear messages. Young players may also want to check the time on their own phone.</li>
+              <li><strong>Write the need:</strong> the coordinator needs to send one message to every family at once. Families need to see it on their phone.</li>
+            </ol>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> Do not choose a solution until you have described the users. If you skip this step, you may build something that a parent cannot use on their phone.</div>
+          <div class="callout tip"><strong>Try this</strong> Pick a problem from your own life, such as a canteen queue, a sports roster or a family group chat. Write it in one sentence. Break it into three parts. Then name two users and what each one needs.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="functional-reqs">
+          <h2 class="syllabus-phase">Functional Requirements and Test Cases</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> the functional requirements of a networked solution, including stating the purpose of a solution, describing use cases and developing test cases of input and expected outputs</em></p>
+
+          <p>A <strong>functional requirement</strong> says what a solution must do. Each one is a clear statement that starts with “The system must”. Because you can test each one, it should be specific.</p>
+          <p>To specify functional requirements, you do four things:</p>
+          <ol>
+            <li><strong>State the purpose.</strong> Write one sentence that says why the solution exists.</li>
+            <li><strong>Describe a use case.</strong> This is a short story of one user doing one task, step by step.</li>
+            <li><strong>List the requirements.</strong> Number each one.</li>
+            <li><strong>Write test cases.</strong> Each test case has an input (what is typed or pressed) and an expected output (what should happen).</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> This continues the netball club problem.
+            <p><strong>Purpose:</strong> to let the coordinator send one message to every family on the club list, so each family sees changes on their phone.</p>
+            <p><strong>Use case: send a training change.</strong> The coordinator logs in, chooses New message, types “Training moves to 5 pm on Friday.” and presses Send. Every family on the list receives the message.</p>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+              <li>FR1: The system must let the coordinator log in with a username and password.</li>
+              <li>FR2: The system must let the coordinator send one message to every family on the list.</li>
+              <li>FR3: The system must show a warning, and send nothing, if the message box is empty.</li>
+            </ul>
+          </div>
+          <p>Here are four test cases for these requirements.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Test</th><th>Input</th><th>Expected output</th></tr></thead>
+            <tbody>
+              <tr><td>T1</td><td>Log in with the right username and password.</td><td>The message screen opens.</td></tr>
+              <tr><td>T2</td><td>Log in with a wrong password.</td><td>“Password not recognised” appears. The message screen does not open.</td></tr>
+              <tr><td>T3</td><td>Press Send with the message box empty.</td><td>“Please type a message first.” appears. Nothing is sent.</td></tr>
+              <tr><td>T4</td><td>Send “Training moves to 5 pm on Friday.” to a test list of two phones.</td><td>Both test phones show the same message, word for word.</td></tr>
+            </tbody>
+          </table></div>
+          <p>Write each expected output before you run the test. If you wait and then decide what should have happened, you may accept a wrong result just because it is the one you got.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer gives a purpose, a short use case and at least three numbered requirements that start with “must”. It also includes two or more test cases, each with an input and an expected output. A common slip is to write how the screen looks, such as “the screen should be bright”. That is a look-and-feel point, so it belongs in the non-functional requirements.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Test the edges of a rule. Suppose, as a made-up limit, a message can be up to 500 characters. Test with 1 character (should send), 500 characters (should send) and 501 characters (should show a warning and send nothing). These are <strong>boundary tests</strong>. Errors often happen at the edges of a rule, so these tests are worth the extra effort.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="nonfunctional-reqs">
+          <h2 class="syllabus-phase">Non-Functional Requirements of a Network</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> the non-functional requirements of a networked solution</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Cost of network hardware or data transfer.</li><li>Social benefit or facilitating social interactions.</li><li>Simple configuration and use for beginners.</li></ul>
+
+          <p>A <strong>non-functional requirement</strong> says how well a solution must work, or what it must be like. It describes qualities, such as cost, how helpful it is to people and how easy it is to use. Where you can, write each one so that you can check it.</p>
+          <p>NESA gives three examples. Here is how each one could look for the netball messaging system.</p>
+          <h3>Cost of network hardware or data transfer</h3>
+          <p>The club has a set budget for the season. Some phone plans limit how much data you can use, so large files may cost families money. A possible requirement: <em>the system must work on phones that families already own</em>. A possible test: check the total cost of the solution against the committee’s budget.</p>
+          <h3>Social benefit or facilitating social interactions</h3>
+          <p>A good solution helps people feel connected. A parent might want to reply with a question, such as “Can we bring a lift?” A possible requirement: <em>families must be able to reply to the coordinator, and the coordinator must see every reply</em>. A possible test: send a reply from a test phone and check that the coordinator sees it.</p>
+          <h3>Simple configuration and use for beginners</h3>
+          <p>Some users are new to technology. Some coordinators use the system only once a season. A possible requirement: <em>a parent who has never used the system must be able to read a message in three taps or fewer</em>. A possible test: give the system to someone who has not used it before, and time how long they take.</p>
+          <div class="callout tip"><strong>Try this</strong> Choose an app you use. Write one functional and one non-functional requirement for it. Check that your non-functional requirement could be tested.</div>
+          <div class="callout warning"><strong>Watch out</strong> “The app should be easy to use” is hard to test. “A new user can open the app and read a message without help” can be tested.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="social-ethical-legal">
+          <h2 class="syllabus-phase">Social, Ethical and Legal Responsibilities</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> the social impacts and ethical and legal responsibilities in connecting people and systems</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Social: online access to services, remote working, cyber bullying, or the filter bubble.</li><li>Ethical: black-hat and white-hat hacking, Digital Literacy codes of conduct, or protecting personally identifying information (PII).</li><li>Legal: reporting data breaches to users and regulators, anonymising data and disposal of PII.</li></ul>
+
+          <p>When people and systems connect, the effects reach beyond the technology. A solution can change how people spend their time, who they meet and how safe they feel. To <strong>evaluate</strong> these effects, sort them into social, ethical and legal groups.</p>
+          <h3>Social impacts</h3>
+          <ul>
+            <li><strong>Online access to services.</strong> Some services are easier online. A person without internet access can be left out.</li>
+            <li><strong>Remote working.</strong> People can work from home. They may find it hard to switch off.</li>
+            <li><strong>Cyber bullying.</strong> A mean message sent to a group can be seen by many people, and it is hard to remove.</li>
+            <li><strong>The filter bubble.</strong> Online services often show you more of what you already like, so you may see fewer different views.</li>
+          </ul>
+          <h3>Ethical responsibilities</h3>
+          <ul>
+            <li><strong>Black-hat and white-hat hacking.</strong> A white-hat hacker tests systems with permission, so weak spots can be fixed. A black-hat hacker breaks in without permission.</li>
+            <li><strong>Digital Literacy codes of conduct.</strong> A code of conduct is a set of rules about how to behave. Schools and clubs often have one for online use.</li>
+            <li><strong>Protecting personally identifying information (PII).</strong> PII is information that can identify a person, such as a full name with a home address. Keep it private.</li>
+          </ul>
+          <h3>Legal responsibilities</h3>
+          <ul>
+            <li><strong>Reporting data breaches.</strong> A data breach happens when personal information is accessed, copied or lost without permission. In Australia, the Privacy Act 1988 (Cth) has a Notifiable Data Breaches scheme. Covered organisations must tell the Office of the Australian Information Commissioner (OAIC) and the people affected about breaches likely to cause serious harm.</li>
+            <li><strong>Anonymising data.</strong> This means removing or changing details so that a person cannot be identified.</li>
+            <li><strong>Disposal of PII.</strong> Under the Australian Privacy Principles, an organisation that no longer needs personal information must generally destroy it or de-identify it.</li>
+          </ul>
+          <h3>How to evaluate</h3>
+          <p>Use criteria. Who is affected? Could someone be harmed? Is it fair? Does it follow the law? Can any harm be reduced? Give evidence for both sides, then finish with a clear judgement.</p>
+          <div class="callout info"><strong>Scenario</strong> The netball club wants a group chat for families. It is quick and reaches everyone. But members can see each other’s phone numbers, and a mean comment could spread. Judgement: a group chat is sensible, but only with clear rules, limits on who can see contact details, and removal of a person’s details when they leave.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Evaluate, a strong answer uses clear criteria, gives points for and against, and ends with a judgement that has a reason. A common slip is to list impacts with no judgement, or to call a technology “bad” without evidence.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Not every organisation is covered by the Privacy Act. Some small businesses, for example, are not. Before you judge a club or business, check the OAIC’s guidance on who must follow the law. Then explain how a legal duty and an ethical duty might point in different directions.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="network-hardware">
+          <h2 class="syllabus-phase">Network Hardware: Wired, Wireless and Mobile</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> common network hardware for wired, wireless and mobile networks</em></p>
+
+          <p>Network hardware is the physical equipment that lets devices connect. Networks can be wired, wireless or mobile. Each type uses different hardware, but all of them send data between devices.</p>
+          <ul>
+            <li><strong>Wired</strong> networks use cables. A device connects with a network cable, often called an Ethernet cable.</li>
+            <li><strong>Wireless</strong> networks use radio waves. There are no cables between the device and the router.</li>
+            <li><strong>Mobile</strong> networks use the phone company’s network. A phone connects to nearby mobile towers. A <strong>SIM card</strong> is the small card in a phone that identifies it to the mobile network.</li>
+          </ul>
+          <p>These are the common pieces of hardware you will meet:</p>
+          <ul>
+            <li>A <strong>network interface card (NIC)</strong> is the part that lets a device connect to a network. Most laptops and phones have one built in.</li>
+            <li>A <strong>switch</strong> joins several wired devices so they can share a local network.</li>
+            <li>A <strong>router</strong> sends data between networks, such as your home network and the internet.</li>
+            <li>A <strong>modem</strong> connects your home to your internet provider’s line. Many home devices combine a modem and a router in one box.</li>
+            <li>A <strong>wireless access point</strong> lets wireless devices join a wired network.</li>
+          </ul>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Network type</th><th>Common hardware</th><th>Everyday example</th></tr></thead>
+            <tbody>
+              <tr><td>Wired</td><td>Network cable, switch, network card</td><td>A desktop computer in a school computer lab.</td></tr>
+              <tr><td>Wireless</td><td>Wi-Fi router, wireless access point, Wi-Fi adapter</td><td>A laptop in the library, connected to Wi-Fi.</td></tr>
+              <tr><td>Mobile</td><td>Phone with a SIM card, mobile towers</td><td>A phone used on a bus, where there is no Wi-Fi.</td></tr>
+            </tbody>
+          </table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Network map</span></p>
+              <h4 class="figure-title">A home network with wired, wireless and mobile links</h4>
+              <p class="figure-lead">A network map of one home. Every device is labelled. Solid lines are cables, dotted lines are radio links, and the zig-zag line is the mobile network.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-home-network-hardware"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The modem connects the home to the internet line, and it links to the router.</li><li>The router sends data between the home network and the internet. The desktop computer and the switch are joined to it by cables.</li><li>The laptop and the tablet connect by radio waves, so they need no cable. The switch is drawn with only its link to the router.</li><li>The phone uses the mobile network. It connects to a mobile tower, not to the home router.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Trace a message from the tablet to the internet line. Write the devices it passes through, in order.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Describe, name the hardware, say what it does, then give one example. A common slip is to mix up a router and a switch. A router sends data between networks. A switch joins devices inside one network.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="network-vulnerabilities">
+          <h2 class="syllabus-phase">Network Security Risks and How to Reduce Them</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> common network security vulnerabilities and the mitigation strategies</em></p>
+
+          <p>A <strong>vulnerability</strong> is a weakness that could be used to harm a network, its devices or the people who use them. A <strong>mitigation</strong> is a step that lowers the chance of a problem, or the harm it could cause. Think of a bike. A missing lock is a vulnerability. A good lock is a mitigation.</p>
+          <div class="table-wrap"><table>
+            <thead><tr><th>Vulnerability</th><th>What it means</th><th>Mitigation</th></tr></thead>
+            <tbody>
+              <tr><td>Weak or reused passwords</td><td>Easy to guess, or the same password is used on many accounts.</td><td>Use a long, unique password for each account. A password manager can store them safely.</td></tr>
+              <tr><td>Default passwords</td><td>The factory password on a router or device, often printed on a label.</td><td>Change it to a new strong password when you set the device up.</td></tr>
+              <tr><td>Out-of-date software</td><td>Old software can contain known weaknesses.</td><td>Install updates when they are offered.</td></tr>
+              <tr><td>Phishing</td><td>A fake message that tries to trick you into giving details or clicking a bad link.</td><td>Check the sender. Do not click unexpected links. Go to the official site yourself.</td></tr>
+              <tr><td>Unsecured Wi-Fi</td><td>A network with no password, or weak security settings.</td><td>Use a strong Wi-Fi password and the strongest security setting the router offers.</td></tr>
+              <tr><td>Lost or stolen devices</td><td>Someone else can open the device and its data.</td><td>Use a screen lock and a device-finding feature.</td></tr>
+              <tr><td>Malware</td><td>Harmful software that can damage a device or steal information.</td><td>Use a trusted security program, keep software updated and avoid unknown downloads.</td></tr>
+            </tbody>
+          </table></div>
+          <div class="callout tip"><strong>Did you know</strong> Many routers come with a default password printed on a label. Changing it is one of the easiest ways to protect a home network.</div>
+          <p>Good protection uses <strong>layers</strong>. This is called <strong>layered defence</strong>. If one layer fails, another still helps. For example, a strong password, regular updates and <strong>two-factor authentication</strong> (a password plus a second check, such as a code sent to your phone) work together.</p>
+          <div class="callout warning"><strong>Watch out</strong> Never try to get into someone else’s network or device, even just to see if it works. Accessing a system without permission can be against the law in Australia. Only test a network you own, or one you have permission to test.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Rank the vulnerabilities for a netball club’s messaging system. For each one, judge how likely it is and how much harm it would cause. Use both judgements to decide which mitigation the club should do first, and say why.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="graph-theory-networks">
+          <h2 class="syllabus-phase">Graph Theory in Network Models</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Apply</strong> features of Graph Theory to model computer networks</em></p>
+
+          <p><strong>Graph theory</strong> is a part of mathematics. It studies <strong>graphs</strong>, which are pictures made of dots and lines. A network can be drawn as a graph, so graph theory helps you model it and ask questions about it.</p>
+          <p>In a network model, each device is a <strong>node</strong>, drawn as a dot. Each connection between two devices is a <strong>link</strong> (also called an <strong>edge</strong>), drawn as a line. A line shows that the two devices can send data to each other directly.</p>
+          <div class="callout info"><strong>Worked example</strong> Model a small home network with five devices: a router (R), a phone (P), a laptop (L), a printer (Pr) and a tablet (T).
+            <ol>
+              <li><strong>Name the nodes.</strong> There are five: R, P, L, Pr and T.</li>
+              <li><strong>Find the direct links.</strong> Write each one as a pair: R–P, R–L, R–Pr, L–T and P–T. There are five links.</li>
+              <li><strong>Draw the graph.</strong> Draw a dot for each node and a line for each pair. Label every dot and line.</li>
+              <li><strong>Check your work.</strong> You should have five nodes and five links. Every link should join exactly two nodes.</li>
+            </ol>
+            <p>This graph is a simplified model. It shows which devices can talk to each other. It does not show cables, rooms or distances. A model leaves out details you do not need for the question you are asking.</p>
+          </div>
+          <p>Once a network is a graph, you can ask useful questions. Which device has the most links? Can every device reach every other device? Which device would cut off the most others if it stopped working? Sections later in this part answer these questions with numbers.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Graph</span></p>
+              <h4 class="figure-title">The home network as a graph</h4>
+              <p class="figure-lead">The five devices from the worked example. Each circle is a node, and each straight line is a link that joins two nodes. Each link is labelled with its pair.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-five-node-graph"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>There are five nodes and five links, as the worked example says. Every link joins exactly two nodes.</li><li>The router has three links, more than any other node, so it sits in the centre of the model.</li><li>The graph shows which devices can talk directly. It leaves out cables, rooms and distances.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Add a smart speaker (S) that links only to the laptop. Draw it, then count the nodes and the links again.</p>
+            </div>
+          </figure>
+          <div class="key-terms">
+            <div class="key-term-item"><strong>Node</strong><span>A dot in a graph. In a network, a node is a device or a person.</span></div>
+            <div class="key-term-item"><strong>Link (edge)</strong><span>A line between two nodes. It shows that the two can connect or send data directly.</span></div>
+            <div class="key-term-item"><strong>Graph</strong><span>A picture made of nodes and links.</span></div>
+            <div class="key-term-item"><strong>Model</strong><span>A simple picture of something real that leaves out the details you do not need.</span></div>
+            <div class="key-term-item"><strong>Network</strong><span>A group of devices or people that are linked so they can share information.</span></div>
+          </div>
+          <div class="callout tip"><strong>Try this</strong> Draw the graph of the devices in your home on paper. Use one circle for each device and a line only where two devices can talk to each other. Use device names, not people’s names.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="node-degree-paths">
+          <h2 class="syllabus-phase">Node Degree and Paths Between Nodes</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Calculate</strong> node degree and paths between nodes and explain their meaning</em></p>
+
+          <p>Once a network is a graph, you can measure it. Two useful measures are <strong>degree</strong> and <strong>path</strong>.</p>
+          <p>The <strong>degree</strong> of a node is the number of links that touch it. A link has two ends, so it counts towards the degree of two nodes.</p>
+          <p>A <strong>path</strong> is a route from one node to another, following the links. The <strong>length</strong> of a path is the number of links it uses. A <strong>shortest path</strong> is a path with the fewest links.</p>
+          <div class="callout info"><strong>Worked example</strong> Use the home network graph from the last section.
+            <ol>
+              <li><strong>Find the degree of each node.</strong> Router R has three links (R–P, R–L and R–Pr), so its degree is 3. Phone P has two (R–P and P–T), so 2. Laptop L has two (R–L and L–T), so 2. Printer Pr has one (R–Pr), so 1. Tablet T has two (L–T and P–T), so 2.</li>
+              <li><strong>Check the total.</strong> Add the degrees: 3 + 2 + 2 + 1 + 2 = 10. There are five links, and each link has two ends. So 5 × 2 = 10. The check works.</li>
+              <li><strong>List the paths from the printer to the tablet.</strong> Route 1: Printer – Router – Laptop – Tablet, which uses 3 links. Route 2: Printer – Router – Phone – Tablet, which also uses 3 links.</li>
+              <li><strong>Find the shortest path.</strong> Both routes use 3 links, so the shortest path length is 3, and there are two shortest paths.</li>
+            </ol>
+          </div>
+          <p>A high degree means a node is well connected. The router has the highest degree, so it is the most important node in this model. A degree of 1 means the node is at the end of a line. The printer’s only link goes through the router. If the router stops working, the printer is cut off.</p>
+          <p>Two paths from the printer to the tablet mean the data has a backup route. If the link from the router to the laptop breaks, data can still travel through the phone.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Graph</span></p>
+              <h4 class="figure-title">Two paths from the printer to the tablet</h4>
+              <p class="figure-lead">The home network graph with its two routes from the printer to the tablet in two colours. The degree of each node is written beside it: the number of links that touch that node.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-two-paths-degree"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each link touches two nodes. The degrees add to 10 (3 + 2 + 2 + 1 + 2), which is twice the five links.</li><li>The printer has degree 1 because its only link goes through the router. If the router stops working, the printer is cut off.</li><li>Two routes give the tablet a backup. If the link from the router to the laptop breaks, the data can still travel through the phone.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Cover the laptop and its two links. Is there still a path from the printer to the tablet? Name it, and count its links.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Calculate, show the count for each node, check your total, and then explain what the numbers mean. A common slip is to count the node itself, or to forget that each link touches two nodes.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A node is a <strong>single point of failure</strong> if removing it splits the network into separate parts. Test the home network. If you remove the router, the printer is alone, so the router is a single point of failure. If you remove the phone, the other four nodes stay joined through the router and the laptop. Explain why the two answers differ, using the idea of paths.</div>
+          <div data-lab="sociogram" class="lab">
+            <p>Without JavaScript this tool cannot draw or change the network, but the example is simple. The made-up starting group has six people, A to F, and six friendships: A and B, A and C, B and D, C and D, D and E, and E and F. Counting links, D has three, F has one and the others have two. The shortest path from A to F uses four links, for example A, B, D, E, F.</p>
+          </div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="social-graphs">
+          <h2 class="syllabus-phase">Social Networks as Graphs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Represent</strong> real-world social networks visually as a graph</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Social networks of friends, such as suggesting friends of friends as new connections.</li><li>Kinship relationships of Aboriginal and/or Torres Strait Islander Peoples, with guidance from the local Aboriginal community.</li></ul>
+
+          <p>A <strong>social network</strong> is a set of people and the connections between them. You can show it as a graph. Each person is a node, and each friendship is a link. This makes it easy to see who is connected to whom.</p>
+          <p>To represent a social network as a graph, follow four steps:</p>
+          <ol>
+            <li>Decide what a node is. Usually, it is one person.</li>
+            <li>Decide what a link means. For example, “they are friends”.</li>
+            <li>Draw one node for each person.</li>
+            <li>Draw a link for each pair of people who are friends.</li>
+          </ol>
+          <div class="callout tip"><strong>Try this</strong> Use letters, not real names, when you practise. This keeps other people’s details private. Draw the graph on paper or in a free diagramming tool.</div>
+          <h3>Friends of friends</h3>
+          <p>Here is a small friend group of six people, A to F. A is friends with B and C. B and C are both friends with D. D is friends with E, and E is friends with F.</p>
+          <p>A and D are not direct friends. But they share two friends, B and C. Friends that two people share are called <strong>mutual friends</strong>. A simple rule could say: if two people have two or more mutual friends, suggest that they connect. So A and D could be suggested as new friends.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Graph</span></p>
+              <h4 class="figure-title">Friends of friends in a small group</h4>
+              <p class="figure-lead">Six people as a graph. Each person is a node (circle), and each friendship is a straight link. A and D are shaded teal. B and C are their mutual friends, shaded amber.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-friend-graph-mutual"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>A and D have no link between them, so they are not direct friends.</li><li>A and D share two friends, B and C. Those shared friends are the mutual friends.</li><li>E and F are a chain from D: D is linked to E, and E is linked to F.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Add a new friend G who is friends with A and D only. Draw the new link. How many mutual friends do A and D have now?</p>
+            </div>
+          </figure>
+          <h3>Kinship relationships</h3>
+          <p>Kinship is the set of family relationships that show how people are connected. For many Aboriginal and Torres Strait Islander Peoples, kinship is central to identity and belonging. Kinship systems also differ between communities, so a kinship graph must be drawn with great care.</p>
+          <p>Kinship knowledge belongs to the community it comes from. This sits within Indigenous Cultural and Intellectual Property (ICIP). <strong>Indigenous Data Sovereignty</strong> is the idea that communities have the right to decide how their own data is collected, owned and used.</p>
+          <p>The syllabus asks you to work with guidance from the local Aboriginal community. Talk with the community before you draw, collect or share any kinship information. For practice, use a made-up group, not real family details.</p>
+          <div class="callout warning"><strong>Watch out</strong> A kinship graph can look like a neat family tree. Do not assume one picture fits every community, or that you can work out its relationships from the outside. Ask first.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="sociogram-model">
+          <h2 class="syllabus-phase">Sociograms: Mapping Who Connects to Whom</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> the development of a sociogram model</em></p>
+
+          <p>A <strong>sociogram</strong> is a diagram of a group. Each person is a node. Lines or arrows show who is connected to whom. An arrow can show who chose whom, for example when a class is asked who they would like to work with.</p>
+          <p>The idea was developed in the 20th century by Jacob Moreno, a psychiatrist who studied how people in groups choose each other. Sociograms have changed since then. They were first drawn by hand, on paper. Today, software can draw one from a list of connections, and update it when the data changes.</p>
+          <h3>Evaluate the development</h3>
+          <p>To evaluate a sociogram, use criteria. Ask: Is it clear? Is it accurate? Does it respect people’s privacy? Does it help or harm people? Is the data up to date?</p>
+          <ul>
+            <li><strong>Strengths.</strong> A sociogram is quick to read. It shows who is in the middle of a group, and who is on the edge with no links at all.</li>
+            <li><strong>Limits.</strong> It shows that two people are connected, but not why. It can be wrong if the data is out of date or the question was unclear.</li>
+            <li><strong>Risks.</strong> A sociogram of people can hurt them. If it labels someone as unpopular, that person may feel left out.</li>
+          </ul>
+          <p>Judgement: a sociogram is a useful model for understanding a group. It works best when people agree to take part, the results are kept private, and it is used to help the group rather than to rank or label people.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Graph</span></p>
+              <h4 class="figure-title">Who chose whom in a class of six</h4>
+              <p class="figure-lead">A sociogram. Each person is a node (circle), and an arrow runs from the person who chose to the person they chose. Letters stand in for people.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-sociogram-choices"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Read an arrow as “chose”: A → B means A chose B.</li><li>A and B chose each other, so two curved arrows run between them.</li><li>F has no arrows in or out, so it is labelled isolated. This describes these choices only. Do not use it to label a real person.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Add an arrow from F to the classmate F would most like to work with. Does F stop being isolated?</p>
+            </div>
+          </figure>
+          <div class="callout warning"><strong>Watch out</strong> Do not share a sociogram of real students outside your class, and never post one online. Ask your teacher first if you are asked to make one.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A computer can store the same connections as a list of pairs, or as a grid with a 1 wherever two people are connected. Explain one advantage of each for a computer. Then explain why a sociogram is still the better picture for a person to read.</div>
+        </section>
+
+        <div class="quiz" data-quiz="net-1"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  RESEARCHING AND PLANNING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 2</span>
+          <span class="part-name">Researching and planning</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about research. Before you design anything, you find out what people worry about, who will use the solution and how data stays safe as it moves. You will look at tools such as firewalls and VPNs, and at the different people a network must suit.</p>
+          <p class="breakout-question">If your family group chat had to work for your grandparent, your friend with a hearing need and your cousin overseas, what would you change?</p>
+        </aside>
+
+        <section id="security-privacy-shift">
+          <h2 class="syllabus-phase">Changing Expectations of Security and Privacy</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> how people’s changing expectations and concerns for security and privacy have shaped computer technology</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Identity verification in online environments, such as considering cyber safety before connecting with someone.</li><li>Using appropriate firewall settings, such as implementing cyber security to browser software.</li><li>Setting up a Virtual Private Network (VPN).</li><li>Researching the evolution and innovation of interactive sharing solutions.</li><li>Remote working and learning via collaboration applications.</li></ul>
+
+          <p>Early on, people shared files by carrying a floppy disk or USB drive to another computer. Sharing then grew into email, chat, video calls and shared documents, and new worries came with it. Who can see my messages? Can I trust the person I am talking to?</p>
+          <p>Each worry pushed technology in a new direction. Concern about who is really online led to <strong>identity verification</strong>, which checks that a person is who they say they are. Concern about unwanted visitors led to firewalls. Concern about private work away from the office led to VPNs.</p>
+          <h3>Identity verification</h3>
+          <p>A code sent to your phone is one common way to verify identity. Before you connect with someone online, check who they are. Never share a password or verification code, even with someone who says they are from your school.</p>
+          <h3>Firewall settings</h3>
+          <p>A <strong>firewall</strong> checks the traffic going in and out of a device or network, and blocks anything its rules do not allow. Keep it turned on. Browsers have settings too, such as blocking pop-up windows.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Network map</span></p>
+              <h4 class="figure-title">A firewall as a gate at the edge of the home network</h4>
+              <p class="figure-lead">A home network behind a firewall, drawn as a gate. Allowed traffic has a tick and passes through the gap. Blocked traffic has a cross and stops at the solid wall.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-firewall-gate"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The firewall checks the traffic that goes in and out of the home network. It sits between the internet and the devices.</li><li>The page you asked for passes through the gap and reaches the laptop.</li><li>A request you did not ask for is blocked at the solid part of the wall. The text says to keep the firewall turned on, so the gate is always in place.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Write two firewall rules in plain words: one that lets a page you asked for through, and one that blocks requests you did not ask for.</p>
+            </div>
+          </figure>
+          <h3>Virtual private networks (VPNs)</h3>
+          <p>A <strong>virtual private network (VPN)</strong> makes a private, scrambled link between your device and a VPN server. Others on the same network cannot easily read it. A VPN does not make you invisible. The VPN provider can still see some information about your traffic.</p>
+          <p>Many people now work and learn through <strong>collaboration apps</strong>, which let people share files, chat and meet online.</p>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Compare a firewall with a VPN. A firewall decides which traffic may pass, using rules. A VPN scrambles data on the link while it travels. Explain why one tool does not replace the other.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, a strong answer names a change in expectations, gives the worry behind it, links it to a technology and gives one example. A common slip is to describe a tool without saying what worry it answers.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="diverse-perspectives">
+          <h2 class="syllabus-phase">Diverse Perspectives on Networks and Connections</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> network and social connections considering the perspectives of diverse groups, including Aboriginal and Torres Strait Islander Peoples, culturally and linguistically diverse people, people of different ages and gender, and people with disability</em></p>
+
+          <p>A network that works for one group can fail another. A design that suits a Year 12 student may frustrate a grandparent. To explore different views, ask people from each group what they need. Who gains, and who is left out?</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Group</th><th>Things to think about</th><th>A question to ask</th></tr></thead>
+          <tbody>
+          <tr><td>Aboriginal and Torres Strait Islander Peoples</td><td>Community guidance on what is shared and who sees it. Cultural knowledge belongs to the community (ICIP).</td><td>What does the community want shared, and with whom?</td></tr>
+          <tr><td>Culturally and linguistically diverse people</td><td>Some people read and write best in a language other than English.</td><td>Can people use the app in their best language?</td></tr>
+          <tr><td>People of different ages</td><td>Small text is hard for some older users. Younger users may need simpler screens.</td><td>Can a grandparent and a Year 7 student both use it?</td></tr>
+          <tr><td>People of different genders</td><td>Safety concerns online can differ, so ask rather than guess.</td><td>Which people does the design leave out?</td></tr>
+          <tr><td>People with disability</td><td>Screen readers, captions and large text all depend on good design.</td><td>Can someone use this without seeing or hearing the screen?</td></tr>
+          </tbody>
+          </table></div>
+          <p>As with kinship data in Part 1, the community decides how its information is used, not the designer.</p>
+          <div class="callout info"><strong>Worked example</strong> A school library app shows book loans and due dates. Three people test an early version.
+            <ol>
+              <li><strong>A Year 7 student</strong> finds it fast, but cannot tell which book is due first. The dates are small and grey.</li>
+              <li><strong>An older volunteer</strong> cannot read the text on a small phone.</li>
+              <li><strong>A student with a hearing need</strong> never notices the sound alert.</li>
+              <li><strong>The team’s change:</strong> larger, darker text, a text-size setting and a visual alert as well as a sound.</li>
+            </ol>
+          </div>
+          <div class="callout tip"><strong>Try this</strong> Pick an app you use. Add a row to the table for a group you know well, with one need and one question.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, a strong answer names three or more groups, states a real need for each and shows more than one view. A common slip is to treat a group as if all its members think alike.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-access-control">
+          <h2 class="syllabus-phase">Access Control and Data Movement</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate</strong> how hardware and software are used to manage, control and secure the movement of, and access to, data in networked digital systems</em></p>
+
+          <p><strong>Access control</strong> decides who can see, change or send data. <strong>Data movement</strong> is how data travels between devices. Tools for both can be hardware (physical equipment) or software (programs).</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Tool</th><th>Hardware or software</th><th>What it controls or protects</th><th>Example</th></tr></thead>
+          <tbody>
+          <tr><td>Firewall</td><td>Both</td><td>Which traffic may enter or leave.</td><td>Blocks unexpected incoming connections.</td></tr>
+          <tr><td>User accounts and permissions</td><td>Software</td><td>Who can open, edit or delete a file.</td><td>Students view a class file; only the teacher edits it.</td></tr>
+          <tr><td>Encryption</td><td>Software</td><td>Scrambles data so only the right person or device can read it.</td><td>Some messaging apps encrypt messages.</td></tr>
+          <tr><td>VPN</td><td>Software</td><td>Protects data while it travels.</td><td>A worker reaches work files from home.</td></tr>
+          </tbody>
+          </table></div>
+          <div class="callout info"><strong>Worked example</strong> Follow a student’s marks through an imagined school portal.
+            <ol>
+              <li><strong>Who gets in:</strong> each user signs in with their own account and password. This is <strong>authentication</strong>.</li>
+              <li><strong>Who can do what:</strong> a student views their own marks. Only that class’s teacher can change them.</li>
+              <li><strong>How they travel:</strong> an encrypted connection stops someone on the same Wi-Fi reading them easily.</li>
+              <li><strong>Where they are kept:</strong> a server behind a firewall, plus a backup copy.</li>
+            </ol>
+            <p>If one step is missing, the wrong person may see or change the marks.</p>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Network map</span></p>
+              <h4 class="figure-title">A student’s marks on the way to the school server</h4>
+              <p class="figure-lead">A network map of the path the marks take in the imagined school portal. Every device is labelled, and a padlock marks an encrypted link.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-data-access-control-path"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>The padlock marks the encrypted link between the laptop and the firewall.</li>
+                <li>The firewall sits at the network edge and passes only allowed traffic.</li>
+                <li>At the server, a student can view their own marks but cannot change them.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong> Cover one tool with your hand, then write what would go wrong with the marks.</p>
+            </div>
+          </figure>
+          <div class="key-terms">
+            <div class="key-term-item"><strong>Access control</strong><span>The rules that decide who can see, change or send data.</span></div>
+            <div class="key-term-item"><strong>Authentication</strong><span>Checking who someone is before they are let in, such as with a password or a code.</span></div>
+            <div class="key-term-item"><strong>Encryption</strong><span>Scrambling data so that only the intended device or person can read it.</span></div>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> <em>Data in transit</em> is data moving between devices. <em>Data at rest</em> is data stored on a device or server. Name a tool from the portal for each state, and say what happens if it fails.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Investigate, name the tool, say what it controls, give an example and explain what would go wrong without it. A common slip is to list tools without saying what each one does.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="end-user-profiles">
+          <h2 class="syllabus-phase">End User Profiles and Attributes</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate</strong> how the profile and attributes of end users are used by developers when creating products</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Cultural connection, such as Aboriginal and/or Torres Strait Islander participants in a range of contexts.</li><li>Accessibility needs, such as vision and hearing.</li></ul>
+
+          <p>A <strong>user profile</strong> describes the people who will use a product. Its <strong>attributes</strong> are the features of those people that matter for the design, such as age, goals, language, device, ability, culture and internet access. Developers use profiles to make choices. Should the text be large? Should it work on a slow connection?</p>
+          <p>Many teams write a short story about one typical user. This is called a <strong>persona</strong>. It helps a team picture a real person while they design.</p>
+          <h3>Cultural connection</h3>
+          <p>Cultural connection is how a person’s culture, language and community shape the way they use technology. For Aboriginal and Torres Strait Islander participants, this might affect which images, words and sharing choices feel respectful. Work with the community, not just for it. Use images or stories only with permission.</p>
+          <h3>Accessibility needs</h3>
+          <p>An <strong>accessibility need</strong> is something a person needs in order to use a product well. Two common examples:</p>
+          <ul>
+            <li><strong>Vision:</strong> large or adjustable text, strong contrast, and a screen reader that reads the screen aloud.</li>
+            <li><strong>Hearing:</strong> captions on videos, and visual alerts as well as sounds.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Build a persona for a netball club app.
+            <ol>
+              <li><strong>Name and age:</strong> Sofia, 14, plays netball on Friday nights.</li>
+              <li><strong>Goal:</strong> she wants to see her training time before she leaves home.</li>
+              <li><strong>Device and setting:</strong> a small phone, often used on a crowded bus.</li>
+              <li><strong>Needs:</strong> Sofia is hard of hearing, so she relies on captions and visual alerts.</li>
+              <li><strong>Design choice:</strong> show the training time at the top of the home screen, in large text, with a visual alert when it changes.</li>
+            </ol>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> A persona is a model, not a real person. Avoid stereotypes such as “older people cannot use phones”. Check each assumption with real people from the group.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Investigate, explain what a profile says, name at least two attributes and show how a developer used one in a design. A common slip is to describe the user without saying what the developer did with the information.</div>
+        </section>
+
+        <div class="quiz" data-quiz="net-2"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  PRODUCING AND IMPLEMENTING                            -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 3</span>
+          <span class="part-name">Producing and implementing</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about building and checking. You will plan a project in small rounds, compare designs, and model networks and the Internet of Things (IoT), where everyday objects send and receive data. You will also store data in tables, check that it is right, and use simple database commands to answer questions.</p>
+          <p class="breakout-question">If you built one connected system for your school or club, what would you test first, and why?</p>
+        </aside>
+
+        <section id="plan-manage-project">
+          <h2 class="syllabus-phase">Iterative Project Management for Connections</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Plan and manage</strong> a project that connects people and systems using an iterative approach, including access control, privacy and cybersecurity</em></p>
+
+          <p>To <strong>plan</strong> a project is to decide what you will make and in what order. To <strong>manage</strong> it is to check progress and change the plan when something goes wrong. Many teams use an <strong>iterative approach</strong>. This means building the project in small rounds, called <strong>iterations</strong>.</p>
+          <p>Each iteration follows the same steps:</p>
+          <ol>
+          <li><strong>Plan</strong> one small goal for the round.</li>
+          <li><strong>Build</strong> that part.</li>
+          <li><strong>Test</strong> it against what you wanted.</li>
+          <li><strong>Review</strong> what worked and what did not.</li>
+          </ol>
+          <p>Each round starts with what you learned, so problems show up early.</p>
+          <p>Plan these three things from the start, not at the end:</p>
+          <ul>
+          <li><strong>Access control</strong> decides who can see or change what. In the netball club, families can read messages, but only the coordinator can send them.</li>
+          <li><strong>Privacy</strong> means keeping only the personal details you need, and keeping them safe.</li>
+          <li><strong>Cybersecurity</strong> protects the system from misuse. Strong passwords are a simple example.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> A plan for the netball club messaging system in three iterations.
+          <ol>
+          <li><strong>Iteration 1.</strong> Goal: send one message to a test list of two phones. Test: both phones show the same words.</li>
+          <li><strong>Iteration 2.</strong> Goal: only the coordinator can log in and send. Test: a wrong password is refused, and a parent’s login cannot open the send screen.</li>
+          <li><strong>Iteration 3.</strong> Goal: families cannot see each other’s phone numbers. Test: a test parent’s screen shows no other family’s number.</li>
+          </ol>
+          </div>
+          <p>Keep the plan written down, with each iteration’s goal and test beside it.</p>
+          <div class="callout tip"><strong>Try this</strong> Plan a small class project, such as a quiz. Split it into three iterations, with one test each.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Plan and manage, a strong answer lists iterations, each with a goal and a test, and shows where access control, privacy and cybersecurity appear. A common slip is to plan every feature at once and test only at the end.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Add a <strong>risk log</strong> to the plan. A risk is something that could go wrong, such as a parent losing their phone. For each risk, write one way to lower it. Check the log at the start of each iteration.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="alternative-designs">
+          <h2 class="syllabus-phase">Alternative Designs and Final Choice</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Generate</strong> alternative designs and evaluate them against the requirements to select a preferred design</em></p>
+
+          <p>A <strong>design</strong> is a plan for how a solution will work. An <strong>alternative design</strong> is a different plan for the same problem. Your first idea is rarely the only good one, so sketch at least two designs before you choose.</p>
+          <p>Work through these steps:</p>
+          <ol>
+          <li>Write your requirements, so you know what the design must do.</li>
+          <li>Sketch at least two different designs.</li>
+          <li>Compare each design against each requirement.</li>
+          <li><strong>Select</strong> the preferred design: the one that best meets your most important requirements.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> Two designs for the netball club messages, compared against four requirements.</div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Requirement</th><th>Design A: group chat</th><th>Design B: web page with login</th></tr></thead>
+          <tbody>
+          <tr><td>The coordinator can send one message to every family.</td><td>Yes</td><td>Yes</td></tr>
+          <tr><td>Only the coordinator can send messages (access control).</td><td>No: as drawn, every member can post.</td><td>Yes</td></tr>
+          <tr><td>Families’ phone numbers stay private.</td><td>No: as drawn, members can see the numbers.</td><td>Yes</td></tr>
+          <tr><td>A new parent can read a message with little help.</td><td>Yes</td><td>Partly: a login comes first.</td></tr>
+          </tbody>
+          </table></div>
+          <p><strong>Judgement:</strong> Design B meets both must-have requirements, access control and privacy. Design A is quicker to start. Design B is the preferred design, and a simple guide to logging in can reduce its extra effort.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Generate and evaluate, a strong answer has two or more designs, a comparison against named requirements and a selection with a reason. A common slip is to choose a design first and then look only for evidence that supports it.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Score each cell: Yes is 2, Partly is 1 and No is 0. Give the most important requirements a weight of 2, and the others a weight of 1. Add up the weighted scores for each design. Check whether the total agrees with your judgement. If it does not, explain which requirement changed your mind, and why.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="build-network">
+          <h2 class="syllabus-phase">Networks Between Multiple Devices</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> a computer network between multiple devices and describe how nodes are connected</em></p>
+
+          <p>A <strong>node</strong> is any device on a network. A <strong>link</strong> is a connection between two nodes. When you build a network, you decide which nodes exist and how each one links.</p>
+          <p>Build a small network in this order:</p>
+          <ol>
+          <li>List the devices. Each device is a node.</li>
+          <li>Decide how each device connects: by cable (wired) or by radio waves (wireless).</li>
+          <li>Link each device to the router, or to a switch that links to the router. A <strong>switch</strong> joins several wired devices so they can share one local network.</li>
+          <li>Name each node, so you can tell them apart.</li>
+          <li>Test that the devices can reach each other.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> A study-room network with four devices: a router, a laptop, a printer and a tablet.
+          <ol>
+          <li><strong>Nodes.</strong> There are four devices, so there are four nodes.</li>
+          <li><strong>Links.</strong> The laptop and the printer use network cables to the router. The tablet uses Wi-Fi to reach the router.</li>
+          <li><strong>Describe.</strong> The router is the central node. Each of the other three nodes has one link to it. This is a <strong>star network</strong>, because every device connects to one central device.</li>
+          <li><strong>Test.</strong> Print a test page from the laptop. Then check that the tablet can open a web page.</li>
+          </ol>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Network map</span></p>
+              <h4 class="figure-title">A star network in a study room</h4>
+              <p class="figure-lead">A network map of a small star network. Every device is labelled, solid lines are cables, and the dashed line is Wi-Fi.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-build-network-star"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>The router is in the centre, and every other device has one link to it.</li>
+                <li>Solid lines are cables; the dashed line is Wi-Fi.</li>
+                <li>In a star network, every device connects to one central device.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong> Add a second tablet on Wi-Fi and draw it. How many links does the router have now?</p>
+            </div>
+          </figure>
+          <p>Only build networks with devices you own or have permission to use. Ask your teacher before changing a school network.</p>
+          <div class="callout warning"><strong>Watch out</strong> A line on paper does not prove two devices can talk. Test each link.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Create and describe, name each node, say whether each link is wired or wireless, and say which node is central. A common slip is to draw lines between devices that are not linked, or to leave out the router.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A made-up router has four cable ports, but eight computers need cables. Add a switch, which uses only one router port. Draw the network and explain how the four ports are used.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="iot-model">
+          <h2 class="syllabus-phase">Internet of Things (IoT) Networks</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> a network of connected devices to model the Internet of Things (IoT)</em></p>
+
+          <p>The <strong>Internet of Things (IoT)</strong> is a name for everyday objects that connect to a network and share data. Many IoT objects have a <strong>sensor</strong>, which detects something such as temperature or light. Some also have an <strong>actuator</strong>, which does something, such as opening a valve or turning on a light.</p>
+          <p>You can model an IoT system as a network of nodes:</p>
+          <ul>
+          <li><strong>Sensors</strong> send readings.</li>
+          <li>A <strong>hub</strong> receives the readings and decides what to do.</li>
+          <li><strong>Actuators</strong> carry out the hub’s commands.</li>
+          <li>A <strong>user</strong> checks the system on a phone or computer.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> A school garden should be watered only when the soil is dry. Model the system.
+          <ol>
+          <li><strong>Problem.</strong> The garden is watered every day, even after rain.</li>
+          <li><strong>Devices.</strong> One soil sensor, one hub, one water valve (an actuator) and one phone app.</li>
+          <li><strong>Data flow.</strong> The sensor sends a reading to the hub. A dry reading makes the hub send “open” to the valve. A wet reading makes it send “closed”.</li>
+          <li><strong>Test.</strong> Enter a made-up dry reading into the model. The valve should open. Enter a made-up wet reading. The valve should stay closed.</li>
+          </ol>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Network map</span></p>
+              <h4 class="figure-title">The garden watering model as a network</h4>
+              <p class="figure-lead">A network map of the garden model. Each box is one part of the system, and each line is labelled with the data that travels along it.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-iot-model-garden"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>The hub is the only part that decides. It sends “open” or “closed” to the valve.</li>
+                <li>A dry reading leads to “open”; a wet reading leads to “closed”.</li>
+                <li>The phone app shows the system status, which the user checks.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong> Enter a made-up dry reading and follow the map to the valve. What command does it send?</p>
+            </div>
+          </figure>
+          <p>Some IoT devices come with a default password. Change it, and install updates when they are offered.</p>
+          <div class="callout warning"><strong>Watch out</strong> Model the system on paper or in a teacher-approved simulation. If you build with real parts, use only low-voltage, battery-powered kits, with an adult present. Never connect anything to mains power.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Create, a strong model shows each device and its type, the links, the direction of the data and at least one test. A common slip is to leave out the actuator, so the model only collects data and never acts on it.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Sending a reading every second uses more data and battery than sending one only when the value changes. Explain this trade-off, and choose one approach for the garden with two reasons.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="implement-solution">
+          <h2 class="syllabus-phase">Turning the Design into a Solution</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Implement</strong> a solution that connects people and systems using the preferred design</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Connecting and configuring devices in a simple network.</li><li>Modelling and collecting data for a social network, such as kinship relationships of Aboriginal Peoples.</li></ul>
+
+          <p>To <strong>implement</strong> a solution is to build the preferred design, step by step. Check each step before you move on, and note what you did.</p>
+          <p>NESA gives two examples.</p>
+          <h3>Connecting and configuring devices in a simple network</h3>
+          <p>To <strong>configure</strong> a device is to set its options, such as its name and password. Follow these steps for a made-up home or club network:</p>
+          <ol>
+          <li>Set up the router using the guide that came with it. Ask an adult to check the power and cables.</li>
+          <li>Give the network a name and a new strong password. Change any default password.</li>
+          <li>Connect each device and check it joins.</li>
+          <li>Name each device, such as “Coordinator-Laptop”.</li>
+          <li>Test: each device should reach the router, and the coordinator’s laptop should reach the printer.</li>
+          </ol>
+          <h3>Modelling and collecting data for a social network</h3>
+          <p>NESA’s example is the kinship relationships of Aboriginal Peoples. This needs great care. Kinship knowledge belongs to the community it comes from. It connects to Indigenous Cultural and Intellectual Property (ICIP). It also connects to <strong>Indigenous Data Sovereignty</strong>. This is the idea that communities have the right to decide how data about them is collected, owned and used.</p>
+          <p>Before you collect anything, work with the local Aboriginal community. Your teacher can help you make contact. Ask what should be collected, why, who will hold it and who may see it.</p>
+          <p>For class practice, use a made-up group with neutral labels, such as Person A and Person B. Label each link “Link 1” or “Link 2”. The real labels must come from the community. Store the data privately, and share only what the community approves.</p>
+          <div class="callout warning"><strong>Watch out</strong> Never use real family information in class practice, and never post a family network online. A kinship graph can look like a neat family tree, but one picture does not fit every community. Ask first.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Implement, a strong answer follows the design steps in order and records each test, including any failure and the fix. A common slip is to build features that are not in the preferred design.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="interactive-sharing">
+          <h2 class="syllabus-phase">Interactive Pages for Sharing Information Online</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-OPL-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> interactive solutions for sharing information online using a visualisation library</em></p>
+
+          <p>An <strong>interactive</strong> solution reacts to what the user does. A button, a drop-down list or a filter can change what is shown. A <strong>visualisation library</strong> is a ready-made set of code for drawing charts. You reuse it, rather than building every chart from scratch.</p>
+          <p>Create an interactive page like this:</p>
+          <ol>
+          <li>Choose the information to share. Use made-up data, such as weekly attendance for three teams.</li>
+          <li>Choose a visualisation tool or library your teacher approves. Read its licence first.</li>
+          <li>Draw one chart from the made-up data. Add a title and a label for each <strong>axis</strong> (a line on the edge of a chart that shows the scale).</li>
+          <li>Add one interaction, such as a drop-down list that shows one team at a time.</li>
+          <li>Test each choice. Check that it shows the right numbers.</li>
+          <li>Credit the library and its authors on the page.</li>
+          </ol>
+          <div class="callout info"><strong>Scenario</strong> A Year 9 class builds a page about a netball season. Visitors pick a team from a list, and a bar chart updates. The class checks that “Owls” shows the Owls’ numbers, not the Hawks’ numbers. They also test the page on a phone.</div>
+          <p>Keep personal data off the page. If the data is about real people, a public page can reveal it. Use team totals or made-up names instead.</p>
+          <div class="callout warning"><strong>Watch out</strong> Copying a library, image or chart from another site is not the same as having permission to use it. Check the licence first. Much online material is protected by copyright under the Copyright Act 1968 (Cth), even when it is free to view.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Create, a strong answer has a clear data source, at least one working interaction, a test that shows the right results and a credit. A common slip is to publish real personal data or to leave out the credit.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-collection-spec">
+          <h2 class="syllabus-phase">Data Collection, Ownership and Protection</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> what data is collected, who owns it, and how it will be protected, considering privacy and cybersecurity, including when interpreting data</em></p>
+
+          <p>A <strong>data specification</strong> is a written plan. It says what data you will collect and what you will do with it. It answers four questions: What data do we need? Why do we need it? Who owns it? How will it be protected? It also says how long the data will be kept.</p>
+          <p><strong>Ownership</strong> means who has the right to decide how the data is used. Personal information describes a real person, who has privacy rights. The organisation that holds it must look after it.</p>
+          <p>Here is a specification for a class survey about favourite sports.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Data item</th><th>Why we need it</th><th>Who owns it</th><th>How it is protected</th></tr></thead>
+          <tbody>
+          <tr><td>Favourite sport, chosen from a list</td><td>To find the most popular sport</td><td>The survey team, with the teacher’s approval</td><td>Stored in a password-protected file</td></tr>
+          <tr><td>Year group (7, 8, 9 or 10)</td><td>To compare year groups</td><td>The survey team, with the teacher’s approval</td><td>Shared only as totals</td></tr>
+          <tr><td>Name</td><td>Not needed, so it is not collected</td><td>Not applicable</td><td>Not applicable</td></tr>
+          </tbody>
+          </table></div>
+          <p>Notice that the name is left out. If you do not need a piece of data to answer your question, do not collect it.</p>
+          <p>Be careful when you interpret the results. A survey of one class does not show what the whole school thinks. A small group can also mislead, because a few answers can change a percentage a lot.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer names each data item with a reason, an owner and one protection step. It also gives one limit on how the results can be read. A common slip is to collect data “just in case”.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Collect only what your question needs. This is called <strong>data minimisation</strong>. Now check the survey results. If only one Year 10 student chose a certain answer, that student may be easy to identify, even without a name. Suggest one change that protects them, such as grouping small answers together.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-types-storage">
+          <h2 class="syllabus-phase">Data Types, Storage and Transmission</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Represent, store and transmit</strong> data to facilitate computation, including selecting appropriate data types, understanding the limitations of data types and structuring data systematically</em></p>
+
+          <p>Computers store all data as <strong>bits</strong>. A bit is a single 0 or 1. Eight bits make one <strong>byte</strong>. To store data well, you choose a <strong>data type</strong> that fits it. A data type tells the computer what kind of value to expect.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Data type</th><th>What it holds</th><th>Example</th><th>Limitation</th></tr></thead>
+          <tbody>
+          <tr><td>Integer</td><td>Whole numbers, positive or negative</td><td>14 players</td><td>Cannot hold a decimal part, such as 3.5</td></tr>
+          <tr><td>Real (decimal) number</td><td>Numbers with a decimal point</td><td>21.5 degrees</td><td>May be rounded, so the value is not always exact</td></tr>
+          <tr><td>Text (string)</td><td>Letters, numbers and symbols</td><td>“Hawks”</td><td>Numbers stored as text may not add up as expected</td></tr>
+          <tr><td>Boolean</td><td>Only True or False</td><td>Attended = True</td><td>Only two values are possible</td></tr>
+          <tr><td>Date</td><td>A day, or a day and a time</td><td>10 October</td><td>Needs a consistent format so dates can be sorted</td></tr>
+          </tbody>
+          </table></div>
+          <p>The limitation is the important part. A product code such as 00742 looks like a number. If you store it as an integer, the computer drops the leading zeros and shows 742. Store codes like this as text instead.</p>
+          <div class="code-block"><pre><code class="language-python"># Numbers add; text joins
+print(12 + 3)       # 15
+print("12" + "3")   # 123, because the text is joined, not added</code></pre></div>
+          <p>Store data in a <strong>table</strong>. Each column is a field, such as name or goals. Each row is one record, such as one player. Every value in a field should be the same type.</p>
+          <p>When data is sent across a network, it travels as bits. More bits take longer to send, so choosing a small, correct data type helps.</p>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Bit</strong><span>The smallest unit of data, either a 0 or a 1.</span></div>
+          <div class="key-term-item"><strong>Byte</strong><span>A group of eight bits.</span></div>
+          <div class="key-term-item"><strong>Data type</strong><span>The kind of value a field holds, such as a whole number or text.</span></div>
+          <div class="key-term-item"><strong>Field</strong><span>A column in a table. It holds one kind of data for every record.</span></div>
+          <div class="key-term-item"><strong>Record</strong><span>One row in a table, holding the data for one item.</span></div>
+          </div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Represent and store, name a data type, say why it fits and give one limit. A common slip is to store a code or a phone number as a number, so the leading zeros disappear.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-compression">
+          <h2 class="syllabus-phase">How Data Compression Affects Transmission</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explain</strong> simple compression of data and types of compression, including the impact on data transmission</em></p>
+
+          <p><strong>Compression</strong> makes a file smaller. Smaller files take less time to send and use less of your data plan. There are two main ways to compress. Some methods find repeated patterns and write them more briefly. Others remove detail that you may not notice.</p>
+          <ul>
+          <li><strong>Lossless compression</strong> keeps all the information. The original file can be rebuilt exactly. It is used for text, school documents and computer code.</li>
+          <li><strong>Lossy compression</strong> removes some information that people are unlikely to notice. The file gets much smaller, but the original cannot be rebuilt exactly. It is used for photos, music and video.</li>
+          </ul>
+          <p>A simple lossless method is <strong>run-length encoding</strong>. It replaces each run of the same letter with a count and the letter. So WWWWWWBBBW becomes 6W3B1W.</p>
+          <div class="code-block"><pre><code class="language-python"># Run-length encoding: write each run as a count, then the letter
+def compress(text):
+    result = ""
+    i = 0
+    while i &lt; len(text):
+        count = 1
+        # count how many times the same letter repeats in a row
+        while i + count &lt; len(text) and text[i + count] == text[i]:
+            count = count + 1
+        result = result + str(count) + text[i]
+        i = i + count
+    return result
+
+print(compress("WWWWWWBBBW"))   # prints 6W3B1W</code></pre></div>
+          <p>Compression changes how data is transmitted. A smaller file has fewer bits to send, so it usually arrives sooner. But compressing and decompressing takes work, so it is a trade-off.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explain, say what compression does, name the type, and link it to transmission with a cause and an effect. A common slip is to say that all compression deletes information. Lossless compression does not.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Choose a type for two files. A netball team’s score sheet must stay exact, so it needs lossless compression. A team photo sent to families on mobile data can use lossy compression, if a little detail loss is acceptable. Now name one other type of file, such as a song or a school essay. Say whether lossy or lossless compression suits it better, and give one reason.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="entities-events">
+          <h2 class="syllabus-phase">Entities, Events and Relationships</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-THI-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Model</strong> entities, events and relationships within a network</em></p>
+
+          <p>An <strong>entity</strong> is a thing you store information about. It might be a person, a team, a device or a place. Its <strong>attributes</strong> are the details you record about it, such as a name or a training day.</p>
+          <p>An <strong>event</strong> is something that happens at a point in time, such as a message being sent or a training session being moved. A <strong>relationship</strong> shows how two entities or events are linked, such as “a player belongs to one team”.</p>
+          <div class="callout info"><strong>Worked example</strong> Model the entities, events and relationships of the netball club.
+          <ol>
+          <li><strong>List the entities.</strong> Team, Player and Family.</li>
+          <li><strong>Choose attributes.</strong> Team has a team name and a training day. Player has a player ID, a first name and a team. Family has a family ID and a made-up contact.</li>
+          <li><strong>List the events.</strong> “Message sent”, with a date, a sender and the text. “Training changed”, with the old time, the new time and the date.</li>
+          <li><strong>Write the relationships.</strong> One team has many players, and each player belongs to one team. One family can have more than one player.</li>
+          </ol>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Entities, events and relationships in the netball club</h4>
+              <p class="figure-lead">A concept diagram: boxes are entities (things we store information about) and events, and labelled lines show how they are related.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-entities-events-model"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>Each box lists the details (attributes) stored about it.</li>
+                <li>Team and Player are linked in both directions: one team has many players, and each player belongs to one team.</li>
+                <li>The events box links back to the team and the player it involves.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong> Add a Coach entity. Choose two attributes for it, and draw one labelled line to show how it links to Team.</p>
+            </div>
+          </figure>
+          <p>Store only the details you need. A real phone number is not needed for a class model, so use made-up contacts.</p>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Describe the relationships as <strong>one to many</strong> (one team has many players) or <strong>many to many</strong> (a player can be in several teams, and each team has many players). A many-to-many relationship needs an extra table to link the two. Redraw the model for a player who plays in both a junior and a senior team.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="relational-data">
+          <h2 class="syllabus-phase">Relational Data and Linked Tables</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Model</strong> the relationships between entities and events using relational data</em></p>
+
+          <p><strong>Relational data</strong> is data stored in separate tables that are linked to each other. Each table holds one kind of entity or event. Storing data this way means you do not repeat the same information many times.</p>
+          <p>Two kinds of key make the link work:</p>
+          <ul>
+          <li>A <strong>primary key</strong> is a field with a unique value for each record, such as a TeamID.</li>
+          <li>A <strong>foreign key</strong> is a field that holds the primary key of a record in another table, such as the TeamID in the changes table.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Link the team changes to the teams.</div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>TeamID</th><th>TeamName</th></tr></thead>
+          <tbody>
+          <tr><td>T1</td><td>Hawks</td></tr>
+          <tr><td>T2</td><td>Owls</td></tr>
+          </tbody>
+          </table></div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>ChangeID</th><th>TeamID</th><th>Change</th><th>Week</th></tr></thead>
+          <tbody>
+          <tr><td>C1</td><td>T1</td><td>Training moved to 5 pm</td><td>Week 3</td></tr>
+          <tr><td>C2</td><td>T2</td><td>Game moved to the gym</td><td>Week 4</td></tr>
+          </tbody>
+          </table></div>
+          <p>To find which team’s training changed in Week 3, follow these steps. Find the row for Week 3, which is C1. Read its TeamID, which is T1. Look up T1 in the teams table. It is the Hawks.</p>
+          <p>Why not write the team name in every change row? You could. But if the name is typed wrongly once, the two copies disagree. A link with a key keeps one correct copy of the name.</p>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A foreign key should match an existing primary key. If a change row has TeamID T9, but no team T9 exists, the link is broken. Some database tools can check for this. Explain why a broken link is a data-validity problem, and suggest one check you would add.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="project-record">
+          <h2 class="syllabus-phase">Project Records and Iterative Design</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> a record of project development demonstrating iterative design and evaluation</em></p>
+
+          <p>A <strong>project record</strong> shows how your project changed over time. It is a log of what you planned, built, tested and changed, and why. A good record shows <strong>iterative design</strong>, where you improve the solution in rounds using test results. It also shows <strong>evaluation</strong>, where you judge each round against your requirements.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Iteration</th><th>Goal</th><th>What I built</th><th>Test result</th><th>Evaluation and next step</th></tr></thead>
+          <tbody>
+          <tr><td>1 (week 1)</td><td>Send one message to two test phones</td><td>A simple message screen</td><td>Both phones received it. Pass.</td><td>Works. Next: add the coordinator login.</td></tr>
+          <tr><td>2 (week 2)</td><td>Only the coordinator can send</td><td>A login screen</td><td>A wrong password was refused. A parent’s login could still reach the send screen. Fail.</td><td>Fix the access check, then test it again in the next round.</td></tr>
+          </tbody>
+          </table></div>
+          <p>To build your own record:</p>
+          <ol>
+          <li>Start the record on day one, not at the end.</li>
+          <li>Write after each iteration, while you still remember what happened.</li>
+          <li>Record failed tests as well as passed ones. Failures show what needs fixing, so they are strong evidence.</li>
+          <li>Link each change to a test result or to a requirement.</li>
+          </ol>
+          <div class="callout warning"><strong>Watch out</strong> Do not put real personal details in your record, such as real phone numbers or student names. Use made-up examples.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="specialist-terms">
+          <h2 class="syllabus-phase">Specialist Terms in Context</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select and use</strong> specialist terminology in context</em></p>
+
+          <p><strong>Specialist terms</strong> are words with a precise meaning in computing, such as <em>node</em>, <em>query</em> or <em>lossy</em>. Using them correctly shows that you understand the idea. Using them in a sentence shows what they mean in that context.</p>
+          <p>To use a term well:</p>
+          <ol>
+          <li>Know its meaning. Check the glossary page on this site if you are unsure.</li>
+          <li>Use the term in a sentence that makes its meaning clear.</li>
+          <li>Check that you have not used it for something else.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> Improve these sentences.
+          <ul>
+          <li><strong>Weak:</strong> The file got smaller because the computer squashed it.</li>
+          <li><strong>Stronger:</strong> The file uses lossless compression, so no information was lost and the original can be rebuilt exactly.</li>
+          </ul>
+          <ul>
+          <li><strong>Weak:</strong> The app keeps all the players in one big list.</li>
+          <li><strong>Stronger:</strong> The app keeps players in a table. Each row is one record, and each column is one field.</li>
+          </ul>
+          </div>
+          <p>A stronger sentence is not always longer. It is more exact. Words such as <em>field</em> and <em>record</em> have precise meanings that everyday words do not have.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Select and use terms, a strong answer uses the right term for the right idea, in a sentence that shows its meaning. A common slip is to use a general word where a specialist word is needed, such as “file” when you mean “table” or “record”.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="collect-datasets">
+          <h2 class="syllabus-phase">Responsible Data Collection and Access</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Access</strong> datasets and collect data from users or the environment considering privacy and personally identifying information (PII)</em></p>
+
+          <p>A <strong>dataset</strong> is a collection of data put together for a purpose. You can access a dataset that someone else has published, or you can collect your own. Either way, think about <strong>privacy</strong>, which is a person’s right to control their own information.</p>
+          <p><strong>Personally identifying information (PII)</strong> is any information that can identify a person. Examples include a full name, a home address, a date of birth, a photo and an email address. Be careful with combinations. A school name and a year group together can sometimes be enough to work out who someone is.</p>
+          <div class="callout info"><strong>Worked example</strong> Collect data from classmates about favourite sport.
+          <ol>
+          <li><strong>Purpose.</strong> To show which sports the class likes most.</li>
+          <li><strong>Choose the data.</strong> One sport from a list. No name, age or address.</li>
+          <li><strong>Tell people.</strong> Explain what you are collecting and why. Let anyone skip the question.</li>
+          <li><strong>Collect.</strong> Use a simple paper or online form that does not ask for a login.</li>
+          <li><strong>Protect and share.</strong> Keep the answers in one private file. Share only the totals.</li>
+          </ol>
+          </div>
+          <p>Data can also come from the environment. A temperature sensor in a school garden records readings. These readings hold no personal information, so the privacy risk is low.</p>
+          <p>If someone shares a dataset with you, check its licence or terms of use before you use or publish it.</p>
+          <p>Practise on this <strong>made-up dataset</strong>. It records visits to three pretend parks.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Park</th><th>Date</th><th>Count</th><th>Weather</th></tr></thead>
+          <tbody>
+          <tr><td>Park 1</td><td>4 March</td><td>12</td><td>Sunny</td></tr>
+          <tr><td>Park 2</td><td>4 March</td><td>3</td><td>Cloudy</td></tr>
+          <tr><td>Park 1</td><td>5 March</td><td>7</td><td>Rain</td></tr>
+          <tr><td>Park 3</td><td>5 March</td><td>20</td><td>Sunny</td></tr>
+          </tbody>
+          </table></div>
+          <div class="callout info"><strong>Try this</strong> Check the table before you use it.
+          <ol>
+          <li><strong>Who made it?</strong> The table does not say. Write one question to ask its maker.</li>
+          <li><strong>When was it collected?</strong> The dates have no year. Is the data still useful?</li>
+          <li><strong>What does each column mean?</strong> Is “Count” people, dogs or bikes?</li>
+          <li><strong>Are you allowed to use it?</strong> Look for a licence. If there is none, ask first.</li>
+          </ol>
+          </div>
+          <div class="callout tip"><strong>Try this</strong> If a form asks for more than you expect, stop. Tell a trusted adult or your teacher before you answer anything you are unsure about.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Access and collect, a strong answer names the data and its purpose. It says how people are told and can opt out, avoids or removes PII, and says how the data will be stored. A common slip is asking for a full name and school “in case it is useful”.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="validate-data">
+          <h2 class="syllabus-phase">Data Validation and Invalid Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Validate</strong> data is correct and investigate the impact of invalid data</em></p>
+
+          <p><strong>Validation</strong> is a check that data follows a rule before it is accepted. Validation does not prove that data is true. It only checks that the data looks right. A score of 10 may pass a check and still be a typing mistake for 100.</p>
+          <p>Common checks include:</p>
+          <ul>
+          <li><strong>Presence check:</strong> is something typed in?</li>
+          <li><strong>Type check:</strong> is it the right kind of value, such as a number?</li>
+          <li><strong>Range check:</strong> is it between the allowed limits?</li>
+          <li><strong>Length check:</strong> is it the right number of characters?</li>
+          <li><strong>Lookup check:</strong> is it on an approved list, such as a list of team names?</li>
+          </ul>
+          <p>This short program checks game scores. A made-up rule says a score must be from 0 to 100.</p>
+          <div class="code-block"><pre><code class="language-python"># A made-up rule: a game score must be from 0 to 100
+def check_score(score):
+    if score &lt; 0 or score &gt; 100:   # range check
+        return "Invalid: score must be from 0 to 100"
+    return "Valid"
+
+print(check_score(45))    # Valid
+print(check_score(450))   # Invalid: score must be from 0 to 100</code></pre></div>
+          <p>Invalid data can cause real harm. A score of 450 instead of 45 makes a team’s average look far too high. A wrong phone number can send a private message to the wrong person. Check data before you use it to make a decision.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Validate, a strong answer names the check, tests one valid and one invalid value, and explains one effect of invalid data. A common slip is to test only the values you expect to pass.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Validation can catch a value that is out of range. It cannot catch a value that is in range but wrong, such as 54 typed for 45. Describe one way to find this kind of error, such as checking against a paper record or a second person’s count. Explain why each method costs time.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="analyse-reports">
+          <h2 class="syllabus-phase">Data Analysis, Decisions and Reports</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Analyse</strong> data to make decisions and generate reports using a database</em></p>
+
+          <p><strong>Analysing</strong> data means looking at it to find patterns, compare groups and answer a question. A <strong>report</strong> then presents your findings to an audience, such as a coach or a club committee. A database helps, because you can select exactly the rows you need.</p>
+          <p>The examples in this part use this made-up table of netball players. The table is called <em>players</em>. Each row is one record. <em>Sessions</em> means training sessions attended.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>name</th><th>team</th><th>goals</th><th>sessions</th></tr></thead>
+          <tbody>
+          <tr><td>Ava</td><td>Hawks</td><td>18</td><td>9</td></tr>
+          <tr><td>Ben</td><td>Owls</td><td>7</td><td>6</td></tr>
+          <tr><td>Chloe</td><td>Hawks</td><td>25</td><td>10</td></tr>
+          <tr><td>Dev</td><td>Owls</td><td>12</td><td>8</td></tr>
+          <tr><td>Eli</td><td>Hawks</td><td>3</td><td>4</td></tr>
+          </tbody>
+          </table></div>
+          <p>The coordinator asks: which players scored 10 or more goals this season? Ask the database with this query:</p>
+          <div class="code-block"><pre><code class="language-sql">SELECT name, goals FROM players WHERE goals &gt;= 10 ORDER BY goals;</code></pre></div>
+          <p>The result is Dev with 12, Ava with 18 and Chloe with 25. The next section explains each word in the query.</p>
+          <p>Now read the result carefully. Three players scored 10 or more goals. But goals alone do not show how often each player was at training. Chloe attended the most sessions. Dev attended fewer sessions than Ava. A fair report would say so.</p>
+          <p>Write the report in a short, clear form: the question, the data used, the method, the finding, one limit and a suggestion. A decision about people should be fair, so use the whole season, not one game.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Analyse and generate reports, a strong answer asks a clear question, uses a query, states the finding and gives at least one limit. A common slip is to draw a big conclusion from one result.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A report can mislead even when every number is correct. Write two short findings: one that ignores sessions, and one that includes them. Then explain which finding a fair coach should use, and why. Think about what the choice of question leaves out.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="query-select-where">
+          <h2 class="syllabus-phase">Database Queries and Their Clauses</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-OPL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Filter, sort and limit</strong> database queries using SELECT, WHERE, ORDER BY and LIMIT clauses</em></p>
+
+          <p>A <strong>query</strong> is a question you ask a database. You write it in <strong>SQL</strong>, short for Structured Query Language. A query can filter rows, sort them and limit how many you see. Each keyword that shapes a query is called a <strong>clause</strong>. These are the words to know:</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Word</th><th>What it does</th></tr></thead>
+          <tbody>
+          <tr><td>SELECT</td><td>Chooses the fields (columns) to show.</td></tr>
+          <tr><td>FROM</td><td>Names the table to use.</td></tr>
+          <tr><td>WHERE</td><td>Keeps only the rows that match a condition.</td></tr>
+          <tr><td>ORDER BY</td><td>Sorts the rows, smallest to largest by default.</td></tr>
+          <tr><td>LIMIT</td><td>Shows only the first few rows.</td></tr>
+          <tr><td>AND, OR, NOT</td><td>Combine or reverse conditions inside WHERE.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Inside WHERE, the symbols = (equal to), &gt; (more than), &lt; (less than) and &gt;= (more than or equal to) compare values. Some database tools use a different word from LIMIT, so check your tool.</p>
+          <p>This query shows the name and goals of each Hawks player:</p>
+          <div class="code-block"><pre><code class="language-sql">SELECT name, goals FROM players WHERE team = 'Hawks';</code></pre></div>
+          <p>The result is Ava (18), Chloe (25) and Eli (3). Text goes in single quotation marks. Numbers do not.</p>
+          <p>This query finds the two players with the fewest goals:</p>
+          <div class="code-block"><pre><code class="language-sql">SELECT name, goals FROM players ORDER BY goals LIMIT 2;</code></pre></div>
+          <p>The result is Eli (3) and Ben (7). This query uses AND, so both conditions must be true:</p>
+          <div class="code-block"><pre><code class="language-sql">SELECT name, team FROM players WHERE team = 'Owls' AND goals &gt; 5;</code></pre></div>
+          <p>The result is Ben and Dev. Without ORDER BY, rows may come back in any order.</p>
+          <div class="callout tip"><strong>Did you know</strong> Many tools also accept DESC after a column name, to sort from largest to smallest. DESC is not in this list of words, so check with your teacher before you use it.</div>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Query</strong><span>A question asked of a database, written in a language such as SQL.</span></div>
+          <div class="key-term-item"><strong>SQL</strong><span>Structured Query Language, a language for asking and changing data in a database.</span></div>
+          <div class="key-term-item"><strong>Condition</strong><span>A rule that each row must pass to be shown, such as team = 'Hawks'.</span></div>
+          <div class="key-term-item"><strong>Sort</strong><span>To put rows in order, such as smallest to largest.</span></div>
+          </div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Filter, sort and limit, a strong answer uses SELECT and FROM with WHERE, ORDER BY or LIMIT in the right order. It also checks the output. A common slip is to put WHERE after ORDER BY, or to leave out the quotation marks around text.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="load-insert-update">
+          <h2 class="syllabus-phase">Keeping a Database Up to Date</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Load, insert and update</strong> data in a database</em></p>
+
+          <p>A database is only useful when it is up to date. You can <strong>load</strong> many records at once, <strong>insert</strong> one new record, or <strong>update</strong> records that have changed.</p>
+          <ul>
+          <li><strong>Load</strong> brings in data from a file, such as a list exported from a spreadsheet as a CSV file. A CSV file is plain text, with commas between the values.</li>
+          <li><strong>Insert</strong> adds a new row.</li>
+          <li><strong>Update</strong> changes the values in rows that already exist.</li>
+          </ul>
+          <p>To load a file safely, follow these steps:</p>
+          <ol>
+          <li>Check that the columns in the file match the fields in the table.</li>
+          <li>Check the types. A word in a goals column is a problem.</li>
+          <li>Keep a copy of the original file.</li>
+          <li>Load the file, then count the rows. The count should match the file.</li>
+          </ol>
+          <p>To add Finn, who plays for the Owls with 4 goals and 5 sessions, use this command:</p>
+          <div class="code-block"><pre><code class="language-sql">INSERT INTO players (name, team, goals, sessions) VALUES ('Finn', 'Owls', 4, 5);</code></pre></div>
+          <p>To change Ben’s goals from 7 to 9, use this command:</p>
+          <div class="code-block"><pre><code class="language-sql">UPDATE players SET goals = 9 WHERE name = 'Ben';</code></pre></div>
+          <p>VALUES and SET are small extra words that these two commands need to be complete.</p>
+          <div class="callout warning"><strong>Watch out</strong> An UPDATE without WHERE changes every row. The command <em>UPDATE players SET goals = 0;</em> would set every player’s goals to 0. Before you update, run a SELECT with the same WHERE to see which rows will change.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Load, insert and update, a strong answer uses the right command and includes WHERE with every update. It checks the result by counting rows or looking at the table. A common slip is to forget WHERE.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="visualise-trends">
+          <h2 class="syllabus-phase">Data Visuals: Trends, Patterns and Outliers</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Visualise</strong> data to identify trends, patterns, relationships and outliers using a range of tools</em></p>
+
+          <p><strong>Visualising</strong> data means showing it as a picture, so the story is easy to see. Pictures can show <strong>trends</strong> (a general direction over time), <strong>patterns</strong> (things that repeat), <strong>relationships</strong> (two things that change together) and <strong>outliers</strong> (values far away from the rest).</p>
+          <p>Choose a chart that fits the question:</p>
+          <ul>
+          <li><strong>Line chart:</strong> shows change over time, such as weekly attendance.</li>
+          <li><strong>Bar chart:</strong> compares categories, such as goals for each player.</li>
+          <li><strong>Scatter plot:</strong> shows the relationship between two numbers, such as sessions and goals.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Made-up attendance at netball training for six weeks.</div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Week</th><th>Players at training</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>9</td></tr>
+          <tr><td>2</td><td>10</td></tr>
+          <tr><td>3</td><td>8</td></tr>
+          <tr><td>4</td><td>11</td></tr>
+          <tr><td>5</td><td>3</td></tr>
+          <tr><td>6</td><td>10</td></tr>
+          </tbody>
+          </table></div>
+          <ol>
+          <li><strong>Choose a chart.</strong> A line chart, because the data changes over time.</li>
+          <li><strong>Draw it</strong> with a title and labelled axes.</li>
+          <li><strong>Look for a trend.</strong> Apart from week 5, the numbers stay between 8 and 11, with no clear rise or fall.</li>
+          <li><strong>Look for an outlier.</strong> Week 5, with 3 players, is far below the others.</li>
+          <li><strong>Check before you explain.</strong> Could week 5 be a data-entry mistake? Look at the notes. Do not guess.</li>
+          </ol>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Chart</span></p>
+              <h4 class="figure-title">Players at netball training over six weeks</h4>
+              <p class="figure-lead">A line chart of the made-up attendance table. Both axes are labelled, and the vertical axis starts at zero.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-visualise-trends-line"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>Apart from week 5, the line stays inside the shaded band from 8 to 11 players.</li>
+                <li>Week 5 drops to 3 players, far below the others, so it is marked as an outlier.</li>
+                <li>A line chart suits data that changes over time, such as weeks.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong> Before you explain week 5, write one question you would ask the coordinator.</p>
+            </div>
+          </figure>
+          <p>To look for a relationship, use a scatter plot. Each player is one point: sessions across, goals up. In the made-up table, players with more sessions tend to have more goals. This does not prove that attending more sessions causes more goals.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Chart</span></p>
+              <h4 class="figure-title">Sessions and goals for five players</h4>
+              <p class="figure-lead">A scatter plot with one labelled point for each player: sessions across the bottom and goals up the side.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-visualise-trends-scatter"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>The points rise from left to right: players with more sessions tend to have more goals.</li>
+                <li>Chloe is highest on both measures, with 10 sessions and 25 goals.</li>
+                <li>The chart shows a relationship, not a cause.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong> Write one reason why more sessions might not lead to more goals for one player.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Visualise, a strong answer picks a suitable chart and adds a title and labelled axes. It names one trend or pattern, and checks any outlier before explaining it. A common slip is to use a pie chart for data that changes over time, or to leave out the axis labels.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A relationship is not the same as a cause. Give one reason more sessions might go with more goals, and one reason the chart might mislead. Then name the extra data that would help you decide.</div>
+        </section>
+
+        <div class="quiz" data-quiz="net-3"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  TESTING AND EVALUATING                                -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 4</span>
+          <span class="part-name">Testing and evaluating</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about checking. You test a solution against what it must do, measure how well a network performs and look at how safe it is. You will also look at careers that use these skills.</p>
+          <p class="breakout-question">How would you prove to a family, a club or a teacher that your network works well for everyone who uses it?</p>
+        </aside>
+
+        <section id="evaluate-solution">
+          <h2 class="syllabus-phase">Solution Quality Against Requirements</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> solutions against the predetermined functional and non-functional requirements that meet social, ethical and legal responsibilities and cybersecurity principles</em></p>
+
+          <p>To <strong>evaluate</strong> a solution, compare what it does with what it must do. Use the requirements you wrote in Part 1. Turn each one into a test, run the test and record what happened. Then make a judgement about the result.</p>
+          <p>Write the expected result before you run the test. Then you cannot change your mind about what should have happened, just to match the result you got.</p>
+          <div class="callout info"><strong>Worked example</strong> Four tests for the netball messaging app from Part 1. Each row has a result and a pass or fail.</div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Requirement</th><th>Test</th><th>Result</th><th>Pass or fail?</th></tr></thead>
+          <tbody>
+          <tr><td>FR2: one message reaches every family</td><td>Send to a test list of three phones.</td><td>All three phones show the same message.</td><td>Pass</td></tr>
+          <tr><td>FR3: an empty message is not sent</td><td>Press Send with the message box empty.</td><td>A warning appears, and nothing is sent.</td><td>Pass</td></tr>
+          <tr><td>Non-functional: a new parent reads a message in three taps or fewer</td><td>Give the app to a parent who has not used it. Count the taps.</td><td>Four taps were needed.</td><td>Fail</td></tr>
+          <tr><td>Privacy: details of a family who leaves are removed</td><td>Remove a test family from the list, then check the stored details.</td><td>The family’s details are gone.</td><td>Pass</td></tr>
+          </tbody>
+          </table></div>
+          <p><strong>Judgement:</strong> the app meets its sending and privacy requirements. It fails the requirement for simple use, because a new parent needs too many taps. The team should change the screen so a message opens in three taps or fewer, then test again.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Evaluate, a strong answer lists clear criteria, shows the evidence from each test and ends with a judgement and one change. A common slip is to write “it works” with no test results to back it up.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-navigation-map">
+          <h2 class="syllabus-phase">Navigation Maps and Their Efficiency</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Test and evaluate</strong> the efficiency of a network navigation map</em></p>
+
+          <p>A <strong>navigation map</strong> shows the screens in a solution and the links that take a user from one to another. It is a graph, like the ones in Part 1. Each screen is a node, and each link is a line.</p>
+          <p><strong>Efficiency</strong> means reaching a goal in as few steps as makes sense for the user. A step is one tap, click or link. Fewer steps usually help, but only if the user can still find the way.</p>
+          <p>To test a map:</p>
+          <ol>
+            <li>Choose a task people do often, such as finding a training time.</li>
+            <li>Find the path from the start screen to the goal on the map.</li>
+            <li>Count the links on the path. This is the number of steps.</li>
+            <li>Ask a real user to do the task. Count their taps and note where they hesitate.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> The club app has seven screens: Home, Schedule, Training, Messages, Settings, Profile and Contact.</div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Task</th><th>Path on the map</th><th>Steps</th><th>Judgement</th></tr></thead>
+          <tbody>
+          <tr><td>Find Friday’s training time</td><td>Home → Training</td><td>1</td><td>Efficient</td></tr>
+          <tr><td>Reply to a message</td><td>Home → Messages, then tap Reply</td><td>2</td><td>Efficient</td></tr>
+          <tr><td>Change my phone number</td><td>Home → Settings → Profile → Contact</td><td>3</td><td>Long, and easy to get lost on</td></tr>
+          </tbody>
+          </table></div>
+          <p>Suppose three test users each took a wrong turn at Settings. A direct link from Home to Contact would cut the third task to one step. Test again, and check that the other tasks still work.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Graph</span></p>
+              <h4 class="figure-title">The club app’s navigation map</h4>
+              <p class="figure-lead">A navigation map drawn as a graph: each screen is a node (a box), and each link is a line labelled with the taps it takes.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="net-test-navigation-map"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul>
+                <li>Reaching Contact takes three taps from Home, through Settings and Profile. Those links are shown in green.</li>
+                <li>The dashed shortcut would make the same task one tap.</li>
+                <li>Every link is labelled, so the taps can be counted from the map.</li>
+              </ul></div>
+              <p class="figure-try"><strong>Try this</strong> Follow the shortest path from Home to Profile and count its taps.</p>
+            </div>
+          </figure>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> The shortest path between two screens is the one with the fewest links. Find the shortest path from Home to Contact. Then explain why a designer might choose a longer path with clearer labels for a new user.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Test and evaluate, a strong answer names the task, shows the path, counts the steps from a real user and proposes one change. A common slip is to count steps by guessing rather than by watching a user.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-monitor-network">
+          <h2 class="syllabus-phase">Network Performance and Reliability</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Test, monitor and evaluate</strong> a network in terms of bandwidth, connectedness, compatibility, reliability and ease of use</em></p>
+
+          <p>A network can work on the day it is set up, then slow down or drop out later. To <strong>monitor</strong> a network, check it over time. Test these five measures.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Measure</th><th>A simple test to try</th></tr></thead>
+          <tbody>
+          <tr><td>Bandwidth</td><td>Run a free speed test at different times of day, and record the results.</td></tr>
+          <tr><td>Connectedness</td><td>From one device, try to reach every other device. Note any that cannot be reached.</td></tr>
+          <tr><td>Compatibility</td><td>Connect an older phone, a new tablet and a laptop. Note which ones fail.</td></tr>
+          <tr><td>Reliability</td><td>Keep a log for a week. Note each drop-out, with the date and time.</td></tr>
+          <tr><td>Ease of use</td><td>Ask someone new to connect a device with no help. Time them and note where they get stuck.</td></tr>
+          </tbody>
+          </table></div>
+          <div class="key-terms">
+            <div class="key-term-item"><strong>Bandwidth</strong><span>The amount of data that can pass through a connection in a set time.</span></div>
+            <div class="key-term-item"><strong>Connectedness</strong><span>Whether every device can reach every other device, directly or through others.</span></div>
+            <div class="key-term-item"><strong>Compatibility</strong><span>Whether a device or program works with the network and with other devices.</span></div>
+            <div class="key-term-item"><strong>Reliability</strong><span>Whether the network keeps working and delivers data correctly.</span></div>
+          </div>
+          <div class="callout info"><strong>Worked example</strong> A club’s hall Wi-Fi works well most of the week. Its log shows drop-outs only on Tuesday nights, when the hall is full. Reliability has failed. A likely cause to test is bandwidth: many devices sharing one connection can use it all up. Run speed tests at the busy time, then test again after a change, such as a second wireless access point.</div>
+          <p>Speed alone is not enough. A fast connection that drops out every evening is not reliable.</p>
+          <div class="callout warning"><strong>Watch out</strong> Ask permission before testing any network, including a school network. Never test a device you do not own.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Many computers have a <em>ping</em> command. On a network you may test, it sends a small message to another device and reports any reply and how long it took. A missing reply can also be caused by a firewall that blocks pings, so check the firewall before you blame the connection. Explain what a missing reply could tell you about connectedness.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Test, monitor and evaluate, name each measure, describe one test you ran, record the result and judge the network. A common slip is to name the measures without running a test.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="network-security-eval">
+          <h2 class="syllabus-phase">Network Resistance to Attacks</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> the security of networks in terms of vulnerability to attacks and exploitation</em></p>
+
+          <p>A <strong>vulnerability</strong> is a weakness. <strong>Exploitation</strong> means taking advantage of a weakness to cause harm. To evaluate security, find the weaknesses, then judge how serious each one is. You do not need to attack anything to do this.</p>
+          <p>Start with a checklist. A network with all five in place is in a much better position than one with none.</p>
+          <ul>
+            <li>The router’s factory password has been changed to a strong one.</li>
+            <li>Devices and software are kept up to date.</li>
+            <li>A firewall is turned on.</li>
+            <li>Important accounts use two-factor authentication.</li>
+            <li>Visitors use a separate guest network, if the router offers one.</li>
+          </ul>
+          <p>Then judge each weakness by its <strong>likelihood</strong> (how likely it is to be used) and its <strong>harm</strong> (how much damage it could do). Together these give a <strong>risk</strong>, a judgement of how serious the weakness is.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Weakness in a club network</th><th>Likelihood</th><th>Harm</th><th>Priority</th></tr></thead>
+          <tbody>
+          <tr><td>One shared admin password, known to many people</td><td>High</td><td>High</td><td>Fix first</td></tr>
+          <tr><td>Router still uses its factory password</td><td>Medium</td><td>High</td><td>Fix second</td></tr>
+          <tr><td>A visitor can see the club’s shared files</td><td>Low</td><td>Medium</td><td>Check the settings</td></tr>
+          </tbody>
+          </table></div>
+          <p><strong>Judgement:</strong> the shared password is the most likely to be misused and would cause the most harm, so it comes first. A network is only as safe as its weakest point.</p>
+          <div class="callout warning"><strong>Watch out</strong> Only check your own network, or one you have permission to check. Trying to get into someone else’s network or device is never a test, and it can break the law.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Score each weakness for risk. Give likelihood a score from 1 to 3 and harm a score from 1 to 3, then multiply them. Rank the weaknesses above, and name one limit of this method. The scores are judgements, so two people may score the same weakness differently.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Evaluate, name two or three weaknesses, rate how likely each is and how much harm it could do, and give a reasoned priority. A common slip is to list threats without judging how serious they are.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="careers-connecting">
+          <h2 class="syllabus-phase">Careers in Connecting People and Systems</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> careers in connecting people and systems</em></p>
+
+          <p>Many jobs involve connecting people and systems. Some people build networks. Others keep them safe, design how people use them or study the data they produce. Your school’s careers adviser can tell you more about any of these roles.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Role</th><th>What the person does</th><th>Link to this topic</th></tr></thead>
+          <tbody>
+          <tr><td>Network technician</td><td>Sets up, checks and repairs routers, switches and Wi-Fi.</td><td>Hardware, connectedness and reliability.</td></tr>
+          <tr><td>Cybersecurity analyst</td><td>Looks for threats and helps protect data and networks.</td><td>Vulnerabilities, mitigation and risk.</td></tr>
+          <tr><td>App or web developer</td><td>Builds the software people use to connect and share.</td><td>Requirements, test cases and iterative design.</td></tr>
+          <tr><td>UX designer</td><td>Plans how people move through a product and whether it is easy to use.</td><td>User profiles, navigation maps and accessibility.</td></tr>
+          <tr><td>Data analyst</td><td>Checks data for errors, finds trends and presents them clearly.</td><td>Validation, queries and visuals.</td></tr>
+          </tbody>
+          </table></div>
+          <p>Job titles and duties differ between employers. Treat this table as a starting point, and check each role before you decide. To explore a career, look at three things: what the work involves each day, what skills it needs and what study or training it may need.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one role from the table. Write three things the person does each day. Then write one question you would like to ask someone who does that job.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, a strong answer names a role and describes the work. The answer links the role to one skill from this topic and gives one reason it might suit the student. A common slip is to state pay or job numbers with no source.</div>
+        </section>
+
+        <div class="quiz" data-quiz="net-4"></div>
+      </div>
+
+        <nav class="topic-pager" aria-label="Previous and next topic">
+          <span class="pager-card pager-prev pager-empty" aria-hidden="true"></span>
+          <a class="pager-card pager-next nav-item-eis" href="user-experience.html" rel="next"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="pager-text"><span class="pager-dir">Next topic</span><span class="pager-title">Designing for User Experience</span><span class="pager-desc">Interfaces, users and UX</span></span></a>
+        </nav>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Modelling Networks and Social Connections</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/quizzes/modelling-networks.js?v=03f60d4e"></script>
+  <script src="../js/quiz.js?v=3e6185a0" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/anim.js?v=01170645" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <script src="../js/labs.js?v=aaf76492"></script>
+  <script src="../js/pages/modelling-networks.js?v=9dd7fbde"></script>
+  <!--═══════════════════════════════════════════════════════ -->
+  <!-- Diagram Lightbox Modal -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-modal" id="diagram-lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-container">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Diagram View</h2>
+        <button type="button" class="lightbox-close" aria-label="Close diagram view">✕</button>
+      </div>
+      <div class="lightbox-canvas">
+        <div class="lightbox-content" id="lightbox-content"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="zoom-level">100%</span>
+        <button type="button" class="lightbox-btn" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-btn" id="reset-view" aria-label="Reset view">⟲</button>
+      </div>
+      <div class="lightbox-info">
+        <p>Scroll to zoom • Drag to pan • <kbd>Esc</kbd> to close</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/progress.js?v=ef1cec3e" defer></script>
+  <script src="../js/topic-header.js?v=af48f2c4" defer></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+</body>
+</html>

@@ -1,0 +1,1630 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-focus="ux">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Designing for User Experience | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/user-experience.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Designing for User Experience | Computing Technology 7–10" />
+  <meta property="og:description" content="Learn how to design screens that people find easy and enjoyable. Write requirements, test with real users and judge what you find." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/user-experience.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Designing for User Experience | Computing Technology 7–10" />
+  <meta name="twitter:description" content="Learn how to design screens that people find easy and enjoyable. Write requirements, test with real users and judge what you find." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Enterprise information systems",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#eis"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Designing for User Experience",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/user-experience.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="Learn how to design screens that people find easy and enjoyable. Write requirements, test with real users and judge what you find." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+  <link rel="stylesheet" href="../css/anim.css?v=6b71b390" />
+  <link rel="stylesheet" href="../css/labs.css?v=9bf5d06c" />
+  <link rel="stylesheet" href="../css/pages/user-experience.css?v=17df9701" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#eis">Enterprise information systems</a> <span>›</span>
+        <span>Designing for User Experience</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-eis" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><h1>Designing for User Experience</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        This focus area is about designing screens that people can use with ease. You will learn about <strong>user interfaces</strong> and <strong>user experience</strong>, then <strong>plan</strong>, <strong>build</strong>, <strong>test</strong> and <strong>evaluate</strong> a product with real users.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill eis">Enterprise information systems</span>
+        <span class="meta-pill">Stage 4 and Stage 5 · Years 7–10</span>
+        <span class="meta-pill">Outcomes: CT5 (10 outcomes)</span>
+      </div>
+      <div class="topic-actions"><a class="topic-start" data-start href="#ui-purpose">Start learning <span aria-hidden="true">→</span></a><a class="topic-map-link" href="https://github.com/4BZDOG/Computing-Technology-7-10/blob/main/resources/Syllabus-Mapping.md" target="_blank" rel="noopener">Syllabus mapping ↗</a></div>
+      <div class="topic-viz" role="img" aria-label="A web page wireframe with a video hero, content cards and a cursor, beside file-size bars and a quality slider."><svg viewBox="0 0 560 340" role="presentation" focusable="false"><rect class="tv-panel" x=".5" y=".5" width="559" height="339" rx="10"/><circle class="tv-dim" cx="22" cy="20" r="4"/><circle class="tv-dim" cx="36" cy="20" r="4"/><circle class="tv-dim" cx="50" cy="20" r="4"/><text class="tv-text" x="68" y="24">user-experience / preview</text><circle class="tv-fill" cx="538" cy="20" r="3.5"/><line class="tv-grid" x1="0" y1="40" x2="560" y2="40"/><rect class="tv-inset" x="24" y="56" width="330" height="272" rx="6"/><rect class="tv-dim" x="40" y="72" width="300" height="14" rx="3"/><circle class="tv-fill" cx="50" cy="79" r="3"/><rect class="tv-soft" x="40" y="96" width="300" height="96" rx="4"/><circle class="tv-fill" cx="190" cy="144" r="22"/><polygon class="tv-ink" points="183,133 183,155 201,144"/><rect class="tv-card" x="40" y="204" width="92" height="56" rx="4"/><rect class="tv-fill" x="40" y="204" width="92" height="3" rx="1.5"/><rect class="tv-dim" x="48" y="218" width="60" height="5" rx="2"/><rect class="tv-dim" x="48" y="230" width="44" height="5" rx="2"/><rect class="tv-card" x="144" y="204" width="92" height="56" rx="4"/><rect class="tv-fill" x="144" y="204" width="92" height="3" rx="1.5"/><rect class="tv-dim" x="152" y="218" width="60" height="5" rx="2"/><rect class="tv-dim" x="152" y="230" width="44" height="5" rx="2"/><rect class="tv-card" x="248" y="204" width="92" height="56" rx="4"/><rect class="tv-fill" x="248" y="204" width="92" height="3" rx="1.5"/><rect class="tv-dim" x="256" y="218" width="60" height="5" rx="2"/><rect class="tv-dim" x="256" y="230" width="44" height="5" rx="2"/><rect class="tv-fill" x="40" y="274" width="84" height="26" rx="13"/><rect class="tv-dim" x="136" y="280" width="130" height="6" rx="3"/><rect class="tv-dim" x="136" y="292" width="86" height="6" rx="3"/><polygon class="tv-amber a-float" points="290,238 290,270 298,263 304,276 311,273 305,260 315,260"/><rect class="tv-inset" x="370" y="56" width="166" height="272" rx="6"/><text class="tv-text" x="386" y="77">COMPRESSION</text><text class="tv-text" x="386" y="100">RAW</text><rect class="tv-dim" x="386" y="106" width="132" height="10" rx="3"/><text class="tv-text" x="386" y="134">PNG</text><rect class="tv-soft2" x="386" y="140" width="92" height="10" rx="3"/><text class="tv-text" x="386" y="168">JPEG</text><rect class="tv-fill" x="386" y="174" width="34" height="10" rx="3"/><line class="tv-line" x1="386" y1="210" x2="520" y2="210"/><circle class="tv-amber" cx="466" cy="210" r="7"/><text class="tv-text" x="386" y="232">QUALITY 72%</text><line class="tv-line a-wave" style="--i:0" x1="388.0" y1="285.0" x2="388.0" y2="295.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:1" x1="397.6" y1="279.0" x2="397.6" y2="301.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:2" x1="407.2" y1="273.0" x2="407.2" y2="307.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:3" x1="416.8" y1="281.0" x2="416.8" y2="299.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:4" x1="426.4" y1="270.0" x2="426.4" y2="310.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:5" x1="436.0" y1="276.0" x2="436.0" y2="304.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:6" x1="445.6" y1="283.0" x2="445.6" y2="297.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:7" x1="455.2" y1="272.0" x2="455.2" y2="308.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:8" x1="464.8" y1="278.0" x2="464.8" y2="302.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:9" x1="474.4" y1="268.0" x2="474.4" y2="312.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:10" x1="484.0" y1="280.0" x2="484.0" y2="300.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:11" x1="493.6" y1="275.0" x2="493.6" y2="305.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:12" x1="503.2" y1="284.0" x2="503.2" y2="296.0" stroke-width="3"/><line class="tv-line a-wave" style="--i:13" x1="512.8" y1="277.0" x2="512.8" y2="303.0" stroke-width="3"/><text class="tv-text" x="386" y="320">AUDIO · 44.1 KHZ</text></svg></div>
+      <div class="topic-stats"><div class="topic-stat"><span class="topic-stat-num">37</span><span class="topic-stat-label">Dot points</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Parts</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Years</span></div><div class="topic-stat"><span class="topic-stat-num">10</span><span class="topic-stat-label">Outcomes</span></div></div>
+      <nav class="topic-parts" aria-label="Parts of this focus area"><a class="topic-part" href="#ui-purpose" data-sections="ui-purpose,how-data-moves,functional-requirements,non-functional-requirements,social-ethical-impacts,terms-of-use-eulas,audience-communication,data-compression"><span class="topic-part-num">Part 1</span><span class="topic-part-name">Identifying and defining</span><span class="topic-part-count">8 dot points →</span></a><a class="topic-part" href="#iterative-project-plan" data-sections="iterative-project-plan,ui-evolution,ui-evaluation-techniques,design-principles,review-existing-uis,immersive-ar-vr,define-problem,alternative-designs"><span class="topic-part-num">Part 2</span><span class="topic-part-name">Researching and planning</span><span class="topic-part-count">8 dot points →</span></a><a class="topic-part" href="#design-author-product" data-sections="design-author-product,implement-ui,information-architecture,privacy-cybersecurity,specify-data-collection,represent-store-data,model-entities,specialist-terminology,project-record,access-collect-data,validate-data,spreadsheet-summaries,filter-group-sort,dashboards-decisions,visualise-trends"><span class="topic-part-num">Part 3</span><span class="topic-part-name">Producing and implementing</span><span class="topic-part-count">15 dot points →</span></a><a class="topic-part" href="#evaluate-own-project" data-sections="evaluate-own-project,evaluate-responsibilities,test-usability,test-efficiency,evaluate-ui-information,careers-ui-design"><span class="topic-part-num">Part 4</span><span class="topic-part-name">Testing and evaluating</span><span class="topic-part-count">6 dot points →</span></a></nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-eis" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Part 1 — Identifying and defining</li>
+        <li><a href="#ui-purpose"><span class="toc-num">1</span>Purpose of UIs and the User Experience</a></li>
+        <li><a href="#how-data-moves"><span class="toc-num">2</span>How Data Moves Through a UI</a></li>
+        <li><a href="#functional-requirements"><span class="toc-num">3</span>Functional Requirements and Test Cases</a></li>
+        <li><a href="#non-functional-requirements"><span class="toc-num">4</span>Non-Functional Requirements</a></li>
+        <li><a href="#social-ethical-impacts"><span class="toc-num">5</span>Social Impacts and Responsibilities</a></li>
+        <li><a href="#terms-of-use-eulas"><span class="toc-num">6</span>Reading Terms of Use and EULAs</a></li>
+        <li><a href="#audience-communication"><span class="toc-num">7</span>Communicating with Diverse Audiences</a></li>
+        <li><a href="#data-compression"><span class="toc-num">8</span>Compressing Data: Lossy and Lossless</a></li>
+        <li class="sidebar-label">Part 2 — Researching and planning</li>
+        <li><a href="#iterative-project-plan"><span class="toc-num">9</span>Planning an Iterative Project</a></li>
+        <li><a href="#ui-evolution"><span class="toc-num">10</span>How User Interfaces Have Evolved</a></li>
+        <li><a href="#ui-evaluation-techniques"><span class="toc-num">11</span>Techniques for Evaluating a UI</a></li>
+        <li><a href="#design-principles"><span class="toc-num">12</span>Design Principles and Issues</a></li>
+        <li><a href="#review-existing-uis"><span class="toc-num">13</span>Reviewing and Reusing Existing UIs</a></li>
+        <li><a href="#immersive-ar-vr"><span class="toc-num">14</span>Immersive Experiences: AR, MR and VR</a></li>
+        <li><a href="#define-problem"><span class="toc-num">15</span>Defining the Problem and Its Users</a></li>
+        <li><a href="#alternative-designs"><span class="toc-num">16</span>Choosing Between Alternative Designs</a></li>
+        <li class="sidebar-label">Part 3 — Producing and implementing</li>
+        <li><a href="#design-author-product"><span class="toc-num">17</span>Designing and Authoring a Product</a></li>
+        <li><a href="#implement-ui"><span class="toc-num">18</span>Building a UI That Is Usable and Accessible</a></li>
+        <li><a href="#information-architecture"><span class="toc-num">19</span>Information Architecture in Practice</a></li>
+        <li><a href="#privacy-cybersecurity"><span class="toc-num">20</span>Privacy and Cybersecurity in Data Collection</a></li>
+        <li><a href="#specify-data-collection"><span class="toc-num">21</span>Specifying Data Ownership and Protection</a></li>
+        <li><a href="#represent-store-data"><span class="toc-num">22</span>Representing and Storing Data</a></li>
+        <li><a href="#model-entities"><span class="toc-num">23</span>Modelling Entities and Attributes</a></li>
+        <li><a href="#specialist-terminology"><span class="toc-num">24</span>Using Specialist Terminology</a></li>
+        <li><a href="#project-record"><span class="toc-num">25</span>Keeping a Project Development Record</a></li>
+        <li><a href="#access-collect-data"><span class="toc-num">26</span>Accessing and Collecting Data Safely</a></li>
+        <li><a href="#validate-data"><span class="toc-num">27</span>Validating Data and Its Impact</a></li>
+        <li><a href="#spreadsheet-summaries"><span class="toc-num">28</span>Summarising Data with Spreadsheet Formulas</a></li>
+        <li><a href="#filter-group-sort"><span class="toc-num">29</span>Filtering, Grouping and Sorting Data</a></li>
+        <li><a href="#dashboards-decisions"><span class="toc-num">30</span>Dashboards, Predictions and Decisions</a></li>
+        <li><a href="#visualise-trends"><span class="toc-num">31</span>Visualising Trends and Outliers</a></li>
+        <li class="sidebar-label">Part 4 — Testing and evaluating</li>
+        <li><a href="#evaluate-own-project"><span class="toc-num">32</span>Evaluating Your Own and Peers' Projects</a></li>
+        <li><a href="#evaluate-responsibilities"><span class="toc-num">33</span>Evaluating Responsibilities and Security</a></li>
+        <li><a href="#test-usability"><span class="toc-num">34</span>Testing a UI for Usability</a></li>
+        <li><a href="#test-efficiency"><span class="toc-num">35</span>Testing a UI for Efficiency</a></li>
+        <li><a href="#evaluate-ui-information"><span class="toc-num">36</span>Evaluating How a UI Conveys Information</a></li>
+        <li><a href="#careers-ui-design"><span class="toc-num">37</span>Careers in UI Design and Media</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="eis topic-breakout" aria-label="Topic introduction">
+          <span class="breakout-label">Why this matters now</span>
+          <p>Almost every app, game and website you use has a user interface. That is the part you see, tap and hear. Some interfaces feel quick and easy. Others leave you lost or annoyed.</p>
+          <p>By the end, you will write clear requirements and test cases for a screen. You will test a design with real people, and build a small interactive product. You will also think about privacy, fairness and the law.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you learn</span> Which app do you open first each day, and does it make that job easy?</p>
+        </aside>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  IDENTIFYING AND DEFINING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 1</span>
+          <span class="part-name">Identifying and defining</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about deciding what a product should do before anyone builds it. You will look at what a user interface is, how data moves through one, and how to write requirements that can be tested.</p>
+          <p class="breakout-question">Think of the last app or game you used. What did it do well, and what made you want to stop?</p>
+        </aside>
+
+        <section id="ui-purpose">
+          <h2 class="syllabus-phase">Purpose of UIs and the User Experience</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Describe</strong> the purpose of user interfaces (UIs) and interactive media and how these affect the user experience (UX)</em></p>
+
+          <p>A <strong>user interface</strong> (UI) is the part of a product that you see, touch or hear when you use it. Buttons, menus, text boxes, icons and sounds are all parts of a UI.</p>
+          <p><strong>Interactive media</strong> is content that responds to what you do. A quiz that tells you straight away whether you are right is interactive media. So is a game, or a web page with buttons to click. A plain video you can only watch, with no choices about what happens next, is not.</p>
+          <p>A UI lets you use a product without knowing how it works inside. A microwave’s buttons are a simple example.</p>
+          <p><strong>User experience</strong> (UX) is how a person feels while using a product. Was it easy? Did it do what they needed? Did they enjoy it? The UI shapes all three answers, in three main ways:</p>
+          <ul>
+          <li><strong>Speed.</strong> A clear layout lets you finish a task quickly. A confusing one makes you search for the right button.</li>
+          <li><strong>Confidence.</strong> Clear feedback, such as “Order sent”, tells you that the system heard you.</li>
+          <li><strong>Enjoyment.</strong> Pleasant colours and smooth movement can make a product fun. Too much clutter can make it tiring.</li>
+          </ul>
+          <div class="callout info"><strong>Scenario</strong> Jaden wants a snack from a canteen app. The Order button is hidden under a grey menu. He taps the wrong item three times and gives up. The app works, but its UI makes the experience poor.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Describe, say what the thing is, then give one detail and one example. A common slip is to describe how a UI looks when the question asks what it is for.</div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Wireframe</span></p>
+              <h4 class="figure-title">A canteen order screen, part by part</h4>
+              <p class="figure-lead">A wireframe is a plain sketch of a screen’s layout. Numbered markers link four parts of this made-up order screen to a note about what each one is for.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-canteen-order-wireframe"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each part has one job on the screen.</li><li>The Order button sits at the bottom, after the student has made their choices.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Sketch a screen for an app you use, with three numbered parts. Write one line about the purpose of each part.</p>
+            </div>
+          </figure>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>User interface (UI)</strong><span>The means by which a person interacts with a computer or software.</span></div>
+          <div class="key-term-item"><strong>Interactive media</strong><span>Content that responds to what the user does.</span></div>
+          <div class="key-term-item"><strong>User experience (UX)</strong><span>How a person feels while using a product: easy, useful or enjoyable.</span></div>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A UI can look very good and still be hard to use. Explain the difference between how a UI looks (aesthetics) and how well it works (usability). Give one made-up example of each, and say which matters more to a student in a hurry.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="how-data-moves">
+          <h2 class="syllabus-phase">How Data Moves Through a UI</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> inputs, storage, transmission, processes and outputs in UIs or interactive media</em></p>
+
+          <p>Every UI is part of a larger system. Data moves through five stages. Knowing them helps you see where data can be lost, or seen by the wrong people.</p>
+          <ul>
+          <li><strong>Input</strong> is data that goes in, such as a tap on a menu item.</li>
+          <li><strong>Transmission</strong> is sending data from one place to another, such as over Wi-Fi or mobile data.</li>
+          <li><strong>Storage</strong> is keeping data so it can be used later. It can be kept on your phone or on a <strong>server</strong>, which is a computer that stores data and shares it with other devices.</li>
+          <li><strong>Process</strong> is what the system does with the data, such as adding up a total or checking stock.</li>
+          <li><strong>Output</strong> is what the system gives back, such as a message on screen, a sound or a printed ticket.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Follow one canteen order.
+          <ol>
+          <li><strong>Input:</strong> Mia taps a chicken wrap, then taps Order.</li>
+          <li><strong>Transmission:</strong> the order travels over Wi-Fi to the canteen’s server.</li>
+          <li><strong>Storage:</strong> the server saves the order with its time and an order number.</li>
+          <li><strong>Process:</strong> the system checks that a wrap is in stock and works out the price.</li>
+          <li><strong>Output:</strong> Mia’s screen says “Order received”, and a ticket with the order number prints in the canteen.</li>
+          </ol>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Block diagram</span></p>
+              <h4 class="figure-title">Five stages of one canteen order</h4>
+              <p class="figure-lead">A block diagram: each box is one stage that data passes through, and each arrow shows the direction of flow. The example is Mia’s chicken wrap order.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-data-stages-block"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Data moves in one direction, from input to output.</li><li>Every stage is a place where data can be lost or seen by the wrong people.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Choose one stage and name one thing that could go wrong there, such as a dropped Wi-Fi signal.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Draw the five stages for an app you use, with boxes and arrows. Write one example for each stage. Which stage would you least want someone else to see?</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Data can be scrambled before it is sent, using a method called <strong>encryption</strong>. Only someone with the right key can unscramble it. Explain at which stage encryption would protect a student’s order best, and why. Then explain why a scrambled message can still be lost.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="functional-requirements">
+          <h2 class="syllabus-phase">Functional Requirements and Test Cases</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> the functional requirements of a UI or interactive media product, including stating the purpose of a solution, describing use cases and developing test cases of inputs and expected outputs</em></p>
+
+          <p>A <strong>functional requirement</strong> says what a product must <em>do</em>. Each one should be clear enough to test. Then you can check whether the product does it.</p>
+          <p>To specify functional requirements, follow four steps:</p>
+          <ol>
+          <li><strong>State the purpose.</strong> Write one sentence that says why the product exists.</li>
+          <li><strong>Describe a use case.</strong> A <strong>use case</strong> is a short story of one user doing one task, step by step.</li>
+          <li><strong>List the requirements.</strong> Number each one, and start it with “The system must”.</li>
+          <li><strong>Write test cases.</strong> A <strong>test case</strong> has an input (what is typed or tapped) and an expected output (what should happen).</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> This is for a made-up canteen app.
+          <p><strong>Purpose:</strong> to let students order lunch before the queue, so they spend less of their break waiting.</p>
+          <p><strong>Use case: order a chicken wrap.</strong> The student logs in, taps Chicken wrap, taps Order and sees “Order received”.</p>
+          <ul>
+          <li>FR1: The system must let a student log in with a username and password.</li>
+          <li>FR2: The system must let a student add a menu item to an order.</li>
+          <li>FR3: The system must show “Order received” after a student taps Order.</li>
+          <li>FR4: The system must not send an order that has no items.</li>
+          </ul>
+          </div>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Test</th><th>Input</th><th>Expected output</th></tr></thead>
+          <tbody>
+          <tr><td>T1</td><td>Log in with the correct username and password.</td><td>The menu screen opens.</td></tr>
+          <tr><td>T2</td><td>Log in with a wrong password.</td><td>“Password not recognised” appears. The menu does not open.</td></tr>
+          <tr><td>T3</td><td>Add one chicken wrap, then tap Order.</td><td>“Order received” appears, and the order lists one chicken wrap.</td></tr>
+          <tr><td>T4</td><td>Tap Order with an empty basket.</td><td>“Your basket is empty” appears. No order is sent.</td></tr>
+          </tbody>
+          </table></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Storyboard</span></p>
+              <h4 class="figure-title">Four screens for ordering a chicken wrap</h4>
+              <p class="figure-lead">A storyboard: one small screen sketch for each step of the use case. Each one is numbered, with one line under it that says what happens.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-use-case-storyboard"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The arrows show the order of the steps.</li><li>The last screen matches test T3 in the table above: the student sees Order received.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Add a fifth screen for a student who taps Order with an empty basket. What should it show? Check your answer against test T4.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer gives a purpose, a short use case, at least three numbered “must” requirements, and two or more test cases. A common slip is a test with no expected output.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Not every requirement is equally urgent. The MoSCoW method sorts them into Must have, Should have, Could have and Won’t have this time. Sort FR1 to FR4 into those groups. Which one would you drop first if the project ran out of time, and why?</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="non-functional-requirements">
+          <h2 class="syllabus-phase">Non-Functional Requirements</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> the non-functional requirements of a UI or interactive media solution</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Branding and marketing of the solution.</li><li>Minimising cognitive load and physical movement to use the interface.</li></ul>
+
+          <p>A <strong>non-functional requirement</strong> says how well a product should work, or what it should be like. These cover qualities such as cost, appearance and ease of use. They matter as much as functional requirements, but they are harder to test. So write each one so that you can check it.</p>
+          <p>The syllabus gives two examples. Here is how each could look for the canteen app.</p>
+          <h3>Branding and marketing</h3>
+          <p><strong>Branding</strong> is the look and feel that makes a product easy to recognise. It includes the logo, colours, fonts and tone of voice. <strong>Marketing</strong> is how a product is promoted to the people who might use it. The canteen app might use the school’s logo and colours, so students know it is the official app.</p>
+          <p>A possible requirement: <em>the home screen must show the canteen logo and use the approved colours</em>. A possible test: open the home screen and compare it with the approved colour and logo list.</p>
+          <div class="callout warning"><strong>Watch out</strong> Branding must never make text hard to read. Pale text on a pale background may look stylish, but some people will struggle to read it.</div>
+          <h3>Minimising cognitive load and physical movement</h3>
+          <p><strong>Cognitive load</strong> is how much thinking a task takes. <strong>Physical movement</strong> is how many taps, swipes or steps you need. A good UI keeps both low. It shows one main action per screen, uses familiar icons and hides options you do not need yet.</p>
+          <p>A possible requirement: <em>a student must be able to order a snack from the home screen in four taps or fewer</em>. A possible test: time a new user, and count the taps they use.</p>
+          <div class="callout tip"><strong>Try this</strong> Choose an app you use often. Write one requirement about its branding and one about its taps or thinking load. Check that each could be tested.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Specify, a strong answer writes at least two non-functional requirements, each with a test that gives a number or a clear yes or no. A common slip is “the app should be easy to use”, which cannot be tested as written.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="social-ethical-impacts">
+          <h2 class="syllabus-phase">Social Impacts and Responsibilities</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Consider</strong> the social impacts and ethical and legal responsibilities of UIs or interactive media products</em></p>
+
+          <p>Every UI affects more people than the one tapping it. To <strong>consider</strong> these effects, sort them into three groups: social impacts, ethical responsibilities and legal responsibilities.</p>
+          <h3>Social impacts</h3>
+          <p>Social impacts are the effects on people and communities. A canteen app may speed up lunch for busy students. But some students may not have a phone, and they could be left out. A social impact can be good, bad or both.</p>
+          <h3>Ethical responsibilities</h3>
+          <p>An <strong>ethical responsibility</strong> is about doing what is fair and honest, even when no law requires it. A designer should not hide the cancel button to keep people paying. Designers should keep personal information private, and be honest about what the app does with it.</p>
+          <h3>Legal responsibilities</h3>
+          <p>A <strong>legal responsibility</strong> is something the law requires. In Australia, the <em>Privacy Act 1988</em> (Cth) and the Australian Privacy Principles set rules for how many organisations handle personal information. The Office of the Australian Information Commissioner (OAIC) explains these rules. The <em>Copyright Act 1968</em> protects original work, such as images, music and text. You usually need permission, or a licence that allows reuse, before you use that work in a UI.</p>
+          <div class="callout info"><strong>Scenario</strong> A made-up canteen app shows each student’s order history to every canteen worker. It may speed up service. But students may feel watched or embarrassed about what they buy, and the set-up could raise privacy questions. Judgement: show staff only the orders they need to fill, and keep each student’s history private.</div>
+          <div class="callout warning"><strong>Watch out</strong> If an app asks for personal details that worry you, or makes you feel unsafe, tell a trusted adult.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Consider, name at least one social impact, one ethical responsibility and one legal responsibility. Say who each one affects. A common slip is to list ideas without saying who they touch.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A <strong>stakeholder</strong> is anyone affected by a product. For the canteen app, list three stakeholders, such as students, parents and canteen workers. Write one benefit and one concern for each, then decide whose concern matters most. Not every organisation is covered by the Privacy Act, so check the OAIC’s guidance first.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="terms-of-use-eulas">
+          <h2 class="syllabus-phase">Reading Terms of Use and EULAs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Analyse</strong> ‘terms of use’ policies and End User License Agreements (EULA) and predict ways in which these can affect attitudes and data protection of individuals and societies</em></p>
+
+          <p>Before you tap “I agree”, a document has already set the rules. A <strong>terms of use</strong> document sets out what you may and may not do on a website or app. An <strong>End User Licence Agreement</strong> (EULA) is the agreement for using a piece of software. People usually accept these by ticking a box, and many never read them.</p>
+          <p>To <strong>analyse</strong> a terms document, break it into parts, then check each part against questions like these:</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Question</th><th>What to look for</th></tr></thead>
+          <tbody>
+          <tr><td>What data is collected?</td><td>Names, locations, photos, answers or purchases.</td></tr>
+          <tr><td>Who can see or receive it?</td><td>Only the company, or partner companies too?</td></tr>
+          <tr><td>How long is it kept?</td><td>Until you delete it, or for an unclear period?</td></tr>
+          <tr><td>Can the terms change?</td><td>Can the company change them without asking you again?</td></tr>
+          <tr><td>How do you remove your data?</td><td>Is there a clear way to ask for it to be deleted?</td></tr>
+          </tbody>
+          </table></div>
+          <p>Analysing also means predicting. Ask how the terms might change the way people feel about the product, and how they might affect people’s data and the wider community.</p>
+          <div class="callout info"><strong>Scenario</strong> A made-up quiz app says: “We may share your answers and username with our partners for advertising.” A student reads this and feels uneasy. Prediction: the student may trust the app less, share less, or stop using it. Other students may never notice the sentence at all.</div>
+          <div class="callout warning"><strong>Watch out</strong> Ask a trusted adult before you accept terms for any new app or game. Some services also have minimum ages.</div>
+          <div class="callout tip"><strong>Try this</strong> Pick a free app you already have. Find its data section. Answer the five questions in the table, then write two sentences predicting how the terms could affect you and your friends.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Analyse, a strong answer goes past summarising. It names the parts it checked, then gives at least one prediction with a reason. A common slip is to retell what the terms say without working out what it means for people.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="audience-communication">
+          <h2 class="syllabus-phase">Communicating with Diverse Audiences</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COM-01, CT5-DES-01, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate and evaluate</strong> the influence of communication methods on an audience, including the perspectives of diverse groups that may include Aboriginal and Torres Strait Islander Peoples, culturally and linguistically diverse people, people of different ages and gender, and people with disability</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Subtitles for people who are d/Deaf or hard of hearing.</li><li>Protocols and permissions for displaying images of Aboriginal people who are deceased.</li></ul>
+
+          <p>A message can land well with one group and badly with another. The way information is presented is the <strong>communication method</strong>, such as text, speech, images, video or sound. The people who receive it are the <strong>audience</strong>. A <strong>diverse</strong> audience differs in age, language, culture, gender and ability.</p>
+          <p>To <strong>investigate and evaluate</strong> a method, ask who it reaches, who it leaves out, and what would make it fair. Then give a judgement.</p>
+          <h3>Subtitles for people who are d/Deaf or hard of hearing</h3>
+          <p>A canteen video may have sound but no words on screen. A person who is d/Deaf, or hard of hearing, may miss the message. <strong>Subtitles</strong> are words on screen that show what is said. They also help people who speak another language, or who are in a noisy room.</p>
+          <h3>Images of Aboriginal and Torres Strait Islander people who have died</h3>
+          <p>Aboriginal and Torres Strait Islander communities have their own rules about sharing images and stories, including some rules about images of people who have died. Do not guess these rules. Ask the community or family first, and get permission before you show an image. The answer may be no, and that answer must be respected. Many images and stories are part of a community’s Indigenous Cultural and Intellectual Property (ICIP), so the community may have a say.</p>
+          <div class="callout info"><strong>Scenario</strong> A made-up youth club app wants to show an old photo of a community member who has died. The right step is to pause, find out through the right people, and leave the photo off until permission is given.</div>
+          <h3>Other groups to consider</h3>
+          <ul>
+          <li><strong>Culturally and linguistically diverse people.</strong> Offer key messages in more than one language, with simple words and clear pictures.</li>
+          <li><strong>People of different ages.</strong> Older users may need larger text. Younger users may want short steps.</li>
+          <li><strong>People of different gender.</strong> Avoid stereotypes, such as showing only men in technical roles.</li>
+          <li><strong>People with disability.</strong> Add alternative text to images, so a <strong>screen reader</strong> (software that reads words aloud) can describe them.</li>
+          </ul>
+          <div class="callout assessor"><strong>Show what you know</strong> For Investigate and evaluate, compare at least two views, use clear criteria, and end with a judgement. A common slip is to treat “diverse groups” as one group.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-compression">
+          <h2 class="syllabus-phase">Compressing Data: Lossy and Lossless</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-01, CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explain</strong> simple compression of data and types of compression, including lossy and lossless compression</em></p>
+
+          <p><strong>Compression</strong> makes a file smaller, so it takes less storage and can be sent faster. It works by finding repeats or by removing detail. There are two main types.</p>
+          <ul>
+          <li><strong>Lossless compression</strong> makes a file smaller, but the original can be rebuilt exactly. Examples include ZIP folders and PNG images. It suits text and code.</li>
+          <li><strong>Lossy compression</strong> makes a file smaller by throwing away detail that people may not notice. The copy can never be exactly the same as the original. Examples include JPEG photos and MP3 music.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Lossless compression with <strong>run-length encoding</strong>, which replaces each run of the same letter with a count and the letter.
+          <ol>
+          <li>Start with the text AAAABBBCCDAA.</li>
+          <li>Four A’s: write 4A. Three B’s: write 3B. Two C’s: write 2C.</li>
+          <li>One D: write 1D. Two A’s at the end: write 2A.</li>
+          <li>The code is 4A3B2C1D2A. Reversing each step gives AAAABBBCCDAA back exactly.</li>
+          </ol>
+          <p>For short text the saving is small. It works best on long runs of repeats.</p>
+          </div>
+          <p>A lossy example is a photo of a netball team saved as a JPEG. The computer merges shades of colour that look almost the same. You may not notice, but you cannot get the exact original back.</p>
+          <div class="callout tip"><strong>Try this</strong> On paper, write a word with repeated letters. Compress it with run-length encoding, then decode it. Change one number and decode it again. What happens?</div>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Compression</strong><span>Making a file smaller so that it takes less storage or moves faster.</span></div>
+          <div class="key-term-item"><strong>Lossless compression</strong><span>Compression where the original file can be rebuilt exactly.</span></div>
+          <div class="key-term-item"><strong>Lossy compression</strong><span>Compression that discards some detail, so the original cannot be rebuilt exactly.</span></div>
+          </div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explain, name both types, give one example of each, and say why you would choose one over the other. A common slip is to say that lossy compression is always bad. It is a choice, and it can be a sensible one.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Each time a lossy file is saved again, more detail can be lost. Explain why. Then choose a type of compression for a student’s assignment, a school photo for a website, and a quiz app’s stored answers, and give a reason for each.</div>
+        </section>
+
+        <div class="quiz" data-quiz="ux-1"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  RESEARCHING AND PLANNING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 2</span>
+          <span class="part-name">Researching and planning</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about research and planning, before anyone starts building a product. You will plan a project in short cycles, see how interfaces have changed, and learn ways to check whether a UI works.</p>
+          <p class="breakout-question">If you could ask five people one question about how an app feels to use, what would you ask?</p>
+        </aside>
+
+        <section id="iterative-project-plan">
+          <h2 class="syllabus-phase">Planning an Iterative Project</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Plan and manage</strong> a project using an iterative approach</em></p>
+
+          <p>An <strong>iterative approach</strong> builds a project in short cycles. Each cycle is called an <strong>iteration</strong>. In each iteration you set a small goal, build a working part, test it, then review what you learned before planning the next cycle.</p>
+          <p>A linear plan finishes each stage before the next one starts, so changes are hard to make later. An iterative plan finds problems early, while they are still cheap to fix.</p>
+          <p>Each iteration has four steps:</p>
+          <ol>
+          <li><strong>Plan</strong> the goal for this iteration.</li>
+          <li><strong>Build</strong> a small working version.</li>
+          <li><strong>Test</strong> it with real users or with your test cases.</li>
+          <li><strong>Review</strong> what worked, what did not, and what to change next.</li>
+          </ol>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Cycle</span></p>
+              <h4 class="figure-title">The iteration cycle</h4>
+              <p class="figure-lead">A cycle: the arrows run clockwise from Plan to Build, Test and Review, and Review loops back to Plan for the next iteration.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-iteration-cycle"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The loop repeats. Each full pass round the cycle is one iteration.</li><li>Testing comes before review, so the review uses real evidence.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Use the cycle to plan a fourth iteration for the canteen app. Write one goal, one test and one thing to review.</p>
+            </div>
+          </figure>
+          <div class="callout info"><strong>Worked example</strong> A plan for the made-up canteen app, in three iterations.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Iteration</th><th>Goal</th><th>What we build</th><th>How we test</th><th>What we review</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>Show the menu</td><td>A login screen and a list of three items</td><td>Tests T1 and T2, then a student trial</td><td>Are the item names clear?</td></tr>
+          <tr><td>2</td><td>Place an order</td><td>Add and Order buttons, and the confirmation</td><td>Tests T3 and T4</td><td>Does the confirmation appear every time?</td></tr>
+          <tr><td>3</td><td>Speed up ordering</td><td>Pictures and bigger buttons</td><td>Time a new user</td><td>Four taps or fewer?</td></tr>
+          </tbody>
+          </table></div>
+          </div>
+          <p>To manage the project, keep a task list, a timeline and a record of what you learned. A <strong>Gantt chart</strong> is a bar chart that shows each task and when it happens.</p>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Iterative approach</strong><span>Building a project in short cycles, with testing and review in each cycle.</span></div>
+          <div class="key-term-item"><strong>Iteration</strong><span>One cycle of planning, building, testing and reviewing.</span></div>
+          <div class="key-term-item"><strong>Gantt chart</strong><span>A bar chart that shows project tasks and when each one happens.</span></div>
+          </div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Plan and manage, a strong plan has at least three iterations. Each one has a goal, a test and a review point, and says what will change if a test fails. A common slip is trying to build everything in the first iteration.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> <strong>Scope creep</strong> is when a project keeps growing, with new features added after the plan is set. Explain how this could happen to the canteen app. Then describe how a fixed list of must-have features for each iteration can control it.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="ui-evolution">
+          <h2 class="syllabus-phase">How User Interfaces Have Evolved</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> how UIs or interactive media have evolved in response to people&#x27;s needs and opportunities</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>History of user interfaces, such as punch cards, text, graphical user interfaces (GUI), to gestures and speech.</li><li>Development of input and output technology.</li><li>Intelligent interfaces and virtual assistants.</li><li>Augmented reality (AR) and virtual reality (VR).</li><li>Augmentative and alternative communication (ACC) technology.</li><li>Accessibility features.</li><li>Cyber safety and security, such as biometric authentication.</li></ul>
+
+          <p>User interfaces have changed a lot. Each change came from a need, or from a new technology. Looking at this history helps you see why today’s interfaces work the way they do.</p>
+          <h3>From punch cards to screens</h3>
+          <p>Early computers were often programmed with <strong>punch cards</strong>. These were stiff paper cards with holes in set places, and the machine read the holes. Later, people typed <strong>text commands</strong> at a prompt. Then <strong>graphical user interfaces</strong> (GUI) used windows, icons, menus and a pointer that you moved with a mouse.</p>
+          <h3>Gestures, speech and virtual assistants</h3>
+          <p>Touch screens let you swipe and pinch with your fingers. Speech interfaces let you talk to a device. A <strong>virtual assistant</strong> is a program that responds to spoken or typed requests. Some are <strong>intelligent interfaces</strong>, which try to work out what you mean.</p>
+          <h3>Tools that help people communicate</h3>
+          <p><strong>Augmentative and alternative communication</strong> (AAC) helps people who find it hard to speak. The syllabus writes this as ACC. Examples include picture boards, symbol books and speech apps that say aloud the words a person chooses.</p>
+          <h3>Accessibility and security</h3>
+          <p>Many devices have <strong>accessibility features</strong>, such as a screen reader, large text, captions and voice control. <strong>Biometric authentication</strong> uses a part of your body, such as a fingerprint or face scan, to check who you are. Input and output have changed too, from keyboards to touch screens.</p>
+          <div class="callout tip"><strong>Try this</strong> Ask a grandparent or older relative about the first computer or phone they used. Write down two differences between it and the device you use now.</div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Timeline</span></p>
+              <h4 class="figure-title">Five ways people have given input to a computer</h4>
+              <p class="figure-lead">A timeline in rough order of arrival, with a small sketch of each input method. The stops show the order of the changes, not exact dates.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-input-timeline"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each sketch shows a different way of giving input: holes, typed words, pointing, touching and speaking.</li><li>Each change came from a need or a new technology.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Which stop is closest to a way you use every day? Explain in one sentence why it suits you.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, a strong answer names a change, the need or opportunity behind it, and one example. A common slip is to list changes in date order without saying why they happened.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Pick one change from this history. Explain the need it met, then one new problem it created. For example, touch screens let people point without a mouse, but small buttons can be hard to tap accurately. Explain your choice.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="ui-evaluation-techniques">
+          <h2 class="syllabus-phase">Techniques for Evaluating a UI</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Investigate</strong> techniques to evaluate a UI</em></p>
+
+          <p>To <strong>investigate</strong> a UI, you need ways to find out how well it works for real people. An <strong>evaluation technique</strong> is a method for gathering that evidence. No single technique tells you everything, so most projects use more than one.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Technique</th><th>What it shows</th><th>Its limit</th><th>Example</th></tr></thead>
+          <tbody>
+          <tr><td><strong>Usability testing</strong></td><td>Where people get stuck, and how long a task takes</td><td>Takes time, and needs a quiet space</td><td>Watch three students order a snack with no help</td></tr>
+          <tr><td><strong>Think-aloud</strong></td><td>What a person is thinking as they use the UI</td><td>Speaking aloud can change how someone behaves</td><td>Ask a tester to say what they think each button does</td></tr>
+          <tr><td>Questionnaire</td><td>Views from many people, using rating scales</td><td>Answers can be shallow</td><td>A 1 to 5 rating for “The menu was easy to find”</td></tr>
+          <tr><td>Interview</td><td>The reasons behind an opinion</td><td>Results depend on the questions you ask</td><td>Ask “What made you stop?”</td></tr>
+          <tr><td><strong>Heuristic evaluation</strong></td><td>Breaks in common design rules</td><td>Depends on the checker’s skill</td><td>Check each screen against a list of principles</td></tr>
+          </tbody>
+          </table></div>
+          <p>A <strong>heuristic</strong> is a rule of thumb. A heuristic evaluation checks a UI against a list of these rules, such as “show the user what is happening”.</p>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Usability testing</strong><span>Watching real people complete set tasks with a UI, and noting problems.</span></div>
+          <div class="key-term-item"><strong>Think-aloud</strong><span>A method where the tester says their thoughts out loud while using the UI.</span></div>
+          <div class="key-term-item"><strong>Heuristic</strong><span>A rule of thumb used to check whether a design is likely to work well.</span></div>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> Ask every tester before you start. Tell them what you will record, and do not share their names or photos without permission.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Investigate, name at least two techniques, say what each shows and what limits it, and say which one suits your task. A common slip is to name techniques without explaining what they show.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Explain why testing a canteen app with only your closest friends may give a misleading result. Think about what they already know about the app, and whether they might be too polite to say what they really think. Then suggest a group of testers who would give a fairer result.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="design-principles">
+          <h2 class="syllabus-phase">Design Principles and Issues</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> design principles and issues relevant to UIs or interactive media</em></p>
+
+          <p>A <strong>design principle</strong> is a guideline that helps a UI work well for people. Usability experts have written lists of principles. One well-known list was written by Jakob Nielsen. You do not need to memorise a list. You do need to explain a principle, and spot when it is broken.</p>
+          <p>These principles come up again and again:</p>
+          <ul>
+          <li><strong>Keep it simple.</strong> Show only what a person needs for this step.</li>
+          <li><strong>Be consistent.</strong> A button that means “Save” should look and work the same on every screen.</li>
+          <li><strong>Show what is happening.</strong> A loading icon or a “Saved” message tells people the system has responded.</li>
+          <li><strong>Let people undo.</strong> An Undo option lets people fix a mistake without fear.</li>
+          <li><strong>Prevent errors.</strong> Grey out the Order button until an item is chosen.</li>
+          <li><strong>Do not rely on colour alone.</strong> Add a word or an icon, so people who are colour blind can tell the difference.</li>
+          </ul>
+          <h3>Issues to watch for</h3>
+          <ul>
+          <li><strong>Clutter.</strong> Too many buttons on one screen slow people down.</li>
+          <li><strong>Dark patterns.</strong> These are tricks that push people into choices they did not mean to make. Examples include a hard-to-find “unsubscribe” link, or a box that is already ticked to sign you up for extras.</li>
+          <li><strong>Poor contrast.</strong> Pale text on a pale background is hard for many people to read.</li>
+          <li><strong>Inconsistent navigation.</strong> If the menu moves around, people lose their way.</li>
+          </ul>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Comparison</span></p>
+              <h4 class="figure-title">Too many buttons, or a clear few?</h4>
+              <p class="figure-lead">Two sketches of the same canteen order screen. The cluttered version has nine small buttons; the simple version has three large, labelled ones.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-clutter-comparison"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Both screens do the same job.</li><li>On the cluttered screen a student must read nine labels before choosing.</li><li>On the simple screen the next step is easy to see.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Take the cluttered screen and remove buttons until three are left. Which three would you keep, and why?</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Pick one screen you use. Check it against the six principles. Which one does it break most often? Suggest one fix.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, name at least two principles, give an example of each, and describe one issue with a fix. A common slip is to write “make it look nice” as a principle.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="review-existing-uis">
+          <h2 class="syllabus-phase">Reviewing and Reusing Existing UIs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> existing UIs and assess their suitability and whether they could be modified or used in other products</em></p>
+
+          <p>Before you design from scratch, look at what already exists. To <strong>evaluate</strong> an existing UI, decide how well it suits your purpose. Then decide whether you could modify it, or use an idea from it in another product.</p>
+          <p>Use criteria, and score each one from 1 (poor) to 3 (good). Write one reason for each score:</p>
+          <ul>
+          <li><strong>Purpose:</strong> does it do the job you need?</li>
+          <li><strong>Usability:</strong> can a new user finish a task without help?</li>
+          <li><strong>Accessibility:</strong> can people with different needs use it?</li>
+          <li><strong>Reuse:</strong> can you legally use or adapt it?</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> A made-up library borrowing website.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Criterion</th><th>Score</th><th>Reason</th></tr></thead>
+          <tbody>
+          <tr><td>Purpose</td><td>3</td><td>Students can search for and reserve books.</td></tr>
+          <tr><td>Usability</td><td>1</td><td>The search box is hidden under a menu.</td></tr>
+          <tr><td>Accessibility</td><td>2</td><td>Videos have no captions.</td></tr>
+          <tr><td>Reuse</td><td>1</td><td>The images show no licence, so they cannot be reused.</td></tr>
+          </tbody>
+          </table></div>
+          <p><strong>Decision:</strong> keep the search idea, but move the search box to the top of the page and add captions. Do not copy the images.</p>
+          </div>
+          <p>Copying an image, some text or code without permission can break copyright. Check the licence first, and credit the creator. Reuse ideas, not exact copies, unless the licence allows it.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Evaluate, use clear criteria, give a score or evidence for each, and end with a decision and a reason. A common slip is judging a UI only by whether you like it.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A licence tells you whether you may reuse a design. It does not tell you whether the design will suit your users. Explain why a design you are allowed to reuse could still fail when its new users differ from the original users.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="immersive-ar-vr">
+          <h2 class="syllabus-phase">Immersive Experiences: AR, MR and VR</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> how augmented reality (AR), mixed reality (MR) and virtual reality (VR) create immersive experiences</em></p>
+
+          <p>An <strong>immersive experience</strong> makes you feel you are inside the action, not just looking at a screen. Three technologies do this in different ways.</p>
+          <ul>
+          <li><strong>Augmented reality (AR)</strong> adds computer-made information to the real world, usually through a phone camera or glasses. For example, directions can be drawn over the view of a street.</li>
+          <li><strong>Mixed reality (MR)</strong> goes a step further. Virtual objects appear in a real room and can respond to real surfaces, so they seem to sit on a real table.</li>
+          <li><strong>Virtual reality (VR)</strong> replaces the real view with a simulated world. A headset blocks out the room, and you look around and move through the virtual world.</li>
+          </ul>
+          <p>These experiences work by combining features. A view fits around your eyes. Sound seems to come from a direction. Movement tracking changes the view when you turn your head.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">AR, MR and VR: what each person can see</h4>
+              <p class="figure-lead">Three panels with one person in each. Grey is the real world; blue shapes and dashed lines are added by a computer. In VR the whole scene is computer-made.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-ar-mr-vr-panels"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>AR adds to the real world, MR places objects in it that respond to real surfaces, and VR replaces the real view.</li><li>A headset blocks out the room in VR, so the person cannot see the real room.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Sort these three examples into AR, MR or VR. First, a map drawn over a real street. Second, a virtual cup that stays on a real table. Third, a game played in a headset that blocks out the room.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Compare AR, MR and VR for a school tour. Write one advantage and one limit for each.</div>
+          <div class="callout warning"><strong>Watch out</strong> Some people feel dizzy or unwell when they use VR. Take breaks, stop if you feel unwell, and follow your teacher’s rules. Never wear a headset while walking or riding.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, define each of the three, give one example of each, and explain one feature that makes it immersive. A common slip is to call every headset “VR”.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="define-problem">
+          <h2 class="syllabus-phase">Defining the Problem and Its Users</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Define</strong> a real-world problem or need that can be solved by UIs or interactive media, including breaking it down into manageable parts and describing the users of the solution</em></p>
+
+          <p>A <strong>problem</strong> is something that is wrong or missing, and that people want fixed. A <strong>solution</strong> is one way to fix it. Define the problem first. “We need an app” is a solution. “Students queue for too long at lunch” is a problem.</p>
+          <p>Next, <strong>decompose</strong> the problem. This means breaking it into smaller parts that are easier to understand and solve. Here is a made-up canteen problem, broken into three parts:</p>
+          <ul>
+          <li><strong>Ordering:</strong> students cannot choose their food before they reach the counter.</li>
+          <li><strong>Paying:</strong> paying at the counter is slow.</li>
+          <li><strong>Collecting:</strong> students cannot tell when their order is ready.</li>
+          </ul>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Breaking the canteen problem into three parts</h4>
+              <p class="figure-lead">A decomposition tree. The problem sits at the top, and each branch is one smaller part, labelled with the user it affects.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-canteen-decomposition"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each part is small enough to plan and test on its own.</li><li>One part can affect more than one kind of user.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Think of a fourth part the canteen problem could have. Which user would it affect?</p>
+            </div>
+          </figure>
+          <p>Then describe the <strong>users</strong>, the people who will use the solution. A <strong>persona</strong> is a made-up profile of a typical user. It helps a team design for a real person.</p>
+          <div class="callout info"><strong>Scenario</strong> Persona: Priya is in Year 8. She has a short lunch break, often forgets her wallet, and wants to know when her food is ready. Her needs: order before break, pay without queuing, and get a clear alert when the order is ready.</div>
+          <div class="callout warning"><strong>Watch out</strong> Use made-up names and profiles. Never use a real student’s details when you write a persona.</div>
+          <div class="callout tip"><strong>Try this</strong> Pick a problem from your own life, such as the bus stop, a sports roster or a group chat. Write it in one sentence. Break it into three parts. Describe two users and what each one needs.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Define, a strong answer writes a clear problem in one or two sentences. It breaks the problem into at least three parts, and describes at least two users and their needs. A common slip is writing a solution where the problem should be.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="alternative-designs">
+          <h2 class="syllabus-phase">Choosing Between Alternative Designs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Generate</strong> alternative designs and evaluate them against the requirements to select a preferred design</em></p>
+
+          <p>A <strong>design</strong> is one way of solving the problem. Good designers do not stop at the first idea. They <strong>generate</strong> alternatives, then compare them with the requirements from Part 1.</p>
+          <p>To choose a design, follow four steps:</p>
+          <ol>
+          <li>Sketch at least three different designs for the same screen.</li>
+          <li>List the requirements that matter most, from your functional and non-functional lists.</li>
+          <li>Score each design against each requirement, from 1 (poor) to 3 (good).</li>
+          <li>Pick the design with the best total, then check that it passes every must-have requirement. If a design fails a must-have, fix the design and score it again.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> Three designs for the canteen order screen.
+          <ul>
+          <li><strong>Design A:</strong> a long text list with tick boxes.</li>
+          <li><strong>Design B:</strong> a grid of pictures, with the name and price under each.</li>
+          <li><strong>Design C:</strong> voice ordering, where the student says the item.</li>
+          </ul>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Requirement</th><th>Design A</th><th>Design B</th><th>Design C</th></tr></thead>
+          <tbody>
+          <tr><td>FR2: add a menu item to an order</td><td>3</td><td>3</td><td>2</td></tr>
+          <tr><td>Order in four taps or fewer</td><td>2</td><td>3</td><td>3</td></tr>
+          <tr><td>Easy to understand with little reading</td><td>1</td><td>3</td><td>2</td></tr>
+          <tr><td>Cost to build</td><td>3</td><td>2</td><td>1</td></tr>
+          <tr><td><strong>Total (out of 12)</strong></td><td><strong>9</strong></td><td><strong>11</strong></td><td><strong>8</strong></td></tr>
+          </tbody>
+          </table></div>
+          <p>Design B has the best total. Its pictures must be your own or properly licensed, so note that as a risk.</p>
+          </div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Wireframe</span></p>
+              <h4 class="figure-title">Three designs for the canteen order screen</h4>
+              <p class="figure-lead">Three wireframes of the same canteen order screen. A wireframe shows the layout and boxes, not the final colours or pictures.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-alternative-designs-sketches"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The three sketches show the same screen, so only the design changes.</li><li>Each design has one main feature, written under it.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Sketch a fourth design for the canteen order screen. Score it against the same requirements as the worked example, then say whether it beats Design B.</p>
+            </div>
+          </figure>
+          <div class="callout assessor"><strong>Show what you know</strong> For Generate and evaluate, a strong answer shows at least three designs, scores them against named requirements, picks one with a reason, and names a trade-off. A common slip is to choose the first idea, then score it only to justify the choice.</div>
+        </section>
+
+        <div class="quiz" data-quiz="ux-2"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  PRODUCING AND IMPLEMENTING                            -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 3</span>
+          <span class="part-name">Producing and implementing</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about making things. You will plan a product, build a screen that people can use, and collect and organise data safely. You will also use a spreadsheet to summarise, sort and show what the data says.</p>
+          <p class="breakout-question">Think of an app or game you use often. Which single screen would you change first, and why?</p>
+        </aside>
+
+        <section id="design-author-product">
+          <h2 class="syllabus-phase">Designing and Authoring a Product</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-OPL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design and author</strong> an interactive media product</em></p>
+
+          <p><strong>Interactive media</strong> is a product that responds when the user does something. The user might click a button, choose an answer or type a word. A quiz, a choose-your-own-adventure story and an interactive map of a school are all examples.</p>
+          <p>To <strong>design</strong> a product means to plan it before you build it. To <strong>author</strong> it means to build it with a tool. Plan first. A product built without a plan often has screens that nobody needs.</p>
+          <p>Follow these steps:</p>
+          <ol>
+          <li><strong>Set the purpose and audience.</strong> Write one sentence, such as “This guide helps Year 7 students find the library’s opening hours.”</li>
+          <li><strong>Plan the screens.</strong> List each screen and what it shows.</li>
+          <li><strong>Draw the links.</strong> Sketch each screen as a box. Draw an arrow for each button, to show which screen it opens.</li>
+          <li><strong>Author it.</strong> Build the screens in a free tool, such as a slideshow program with links between slides, or a free block coding tool.</li>
+          <li><strong>Test and change.</strong> Ask a user to try it. Write down what confused them, make one change, then test again.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> A student plans a small guide to the school library with three screens.
+          <ul>
+          <li><strong>Home:</strong> three buttons, “Opening hours”, “Borrowing rules” and “Exit”.</li>
+          <li><strong>Opening hours:</strong> a table of days and times, with a “Home” button.</li>
+          <li><strong>Borrowing rules:</strong> three short points, with a “Home” button.</li>
+          </ul>
+          <p>Each button on Home that opens a screen has one arrow. “Exit” does not open a screen, so it has no arrow. The student tests the guide with a friend. The friend looked for “Opening hours” near the bottom, so the student moves that button to the top.</p></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Storyboard</span></p>
+              <h4 class="figure-title">Three linked screens for a library guide</h4>
+              <p class="figure-lead">A storyboard plan. Each dot on a button, with an arrow, is a button that opens another screen, and the highlighted button is the screen you are on.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-design-author-product-plan"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Home has one arrow for each button that opens a screen.</li><li>Each screen has a Home button with an arrow back, so the reader can always return.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Trace the route a student takes to find the opening hours. Then check that every button has a sensible place to go.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Sketch three linked screens for a product about your favourite sport or club. Draw an arrow for every button, then check that every arrow goes somewhere sensible.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Design and author, a strong response gives a purpose and an audience. It also has a labelled plan of the screens, with arrows between them, the tool used, and one change made after testing. A common slip is to start building before deciding the purpose, which leads to screens that nobody needs.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="implement-ui">
+          <h2 class="syllabus-phase">Building a UI That Is Usable and Accessible</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-OPL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design and implement</strong> a UI, UX or interactive media product allowing for functionality, accessibility, usability and aesthetics</em></p>
+
+          <p>A <strong>user interface (UI)</strong> is the part of a product that people see and touch, such as buttons, text boxes and menus. The <strong>user experience (UX)</strong> is how a person feels while using it, including how easy and enjoyable it is.</p>
+          <p>A good UI allows for four things:</p>
+          <ul>
+          <li><strong>Functionality.</strong> The product does what it should. Pressing Send should send the form.</li>
+          <li><strong>Accessibility.</strong> People with a wide range of needs can use it, including people with disability and people who use a screen reader.</li>
+          <li><strong>Usability.</strong> The product is easy to learn and use, so a person can finish a task without getting stuck.</li>
+          <li><strong>Aesthetics.</strong> The product looks pleasing and suits its purpose.</li>
+          </ul>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Wireframe</strong><span>A simple sketch of a screen that shows the layout, boxes and labels, but not the final colours or pictures.</span></div>
+          <div class="key-term-item"><strong>Accessibility</strong><span>How well a product can be used by people with a wide range of needs.</span></div>
+          <div class="key-term-item"><strong>Usability</strong><span>How easy a product is to learn and use.</span></div>
+          </div>
+          <div class="callout info"><strong>Worked example</strong> Design a sign-up form for a school games club. It collects only a name and a year level.
+          <ol>
+          <li><strong>Functionality:</strong> when Send is pressed, the details are saved to the club list.</li>
+          <li><strong>Wireframe:</strong> sketch a box labelled “Name”, a drop-down list labelled “Year level” and a “Send” button.</li>
+          <li><strong>Accessibility:</strong> put a label above each box. Use black text on white for strong contrast. On a web page, check that the Tab key moves between boxes.</li>
+          <li><strong>Usability:</strong> place Send below the boxes, where people look for it. If the name is missing, the message says “Please type your name”, not “Error 4”.</li>
+          <li><strong>Aesthetics:</strong> use one font and two colours, with space between the boxes.</li>
+          <li><strong>Test:</strong> give the form to two people. Watch them, and note any step where they pause.</li>
+          </ol></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Wireframe</span></p>
+              <h4 class="figure-title">Sign-up form for a games club</h4>
+              <p class="figure-lead">A wireframe of the sign-up form. Each label sits above its box, and the Send button sits below the boxes.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-implement-ui-wireframe"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The labels Name and Year level tell the student what to type or choose.</li><li>Year level is a drop-down list, so the student picks a year instead of typing one.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Ask a friend to find the Send button on this sketch. Time how long they take. Then try a different spot for Send, and say what changes.</p>
+            </div>
+          </figure>
+          <div class="callout tip"><strong>Try this</strong> Draw a wireframe of a canteen order screen. Label every box. Then write one accessibility check and one usability check you would make.</div>
+          <div data-lab="readable" class="lab">
+            <p>Without JavaScript this tool cannot change the colours, but the two checks are simple. Text needs enough contrast with its background to be easy to read: a ratio of at least 4.5:1 is a common guideline for normal text. Black text on white gives 21:1, the strongest contrast. Light grey text on cream gives about 1.8:1, which is hard to read. A button people tap should also be at least 44 by 44 pixels, which is a common guideline for touch targets.</p>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> The W3C publishes the Web Content Accessibility Guidelines (WCAG). Choose two that apply to your form and explain how you would check each. Why might a real user find problems that a checklist misses?</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Design and implement, a strong response gives one clear example for each quality, linked to the product. A common slip is to treat accessibility as something to add later.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="information-architecture">
+          <h2 class="syllabus-phase">Information Architecture in Practice</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Apply</strong> information architecture elements in the development of a product</em></p>
+          <ul class="syllabus-including" aria-label="Examples from the syllabus"><li>Fishbone diagrams: fault-finding in projects.</li><li>Stories: plan user journeys through a website.</li><li>Storyboards: test the fluency of an animation.</li><li>Prototypes: input interfaces.</li></ul>
+
+          <p><strong>Information architecture</strong> is how a product organises, labels and links its content, so people can find what they need. Menus, headings, page order and the route a user takes are all parts of it.</p>
+          <h3>Fishbone diagrams</h3>
+          <p>A <strong>fishbone diagram</strong> is a cause-and-effect diagram shaped like a fish skeleton. The head is the problem, such as “the form does not send”. Each bone is a group of possible causes. Use one for fault-finding in a project, and cross off the causes you can rule out.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Fishbone diagram: the form does not send</h4>
+              <p class="figure-lead">A fishbone (cause-and-effect) diagram. The head is the problem, each bone groups possible causes, and a cause that is ruled out is crossed off.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-information-architecture-fishbone"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The four bones group the causes: form input, code, connection and device.</li><li>No internet is crossed off and marked ruled out, so the search can move on to the other causes.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Add a fifth bone with two possible causes. Cross off any cause you can rule out, and write one line saying how you checked it.</p>
+            </div>
+          </figure>
+          <h3>Stories and user journeys</h3>
+          <p>A <strong>user story</strong> describes one person doing one thing, and why: “As a parent, I want to see next week’s training time, so I can plan the drive.” A <strong>user journey</strong> is the screen-by-screen path to finish that story, such as Home, Training, Next week, Add to calendar. If the journey is long, look for a shorter route.</p>
+          <h3>Storyboards</h3>
+          <p>A <strong>storyboard</strong> is a row of numbered boxes, each with a sketch and notes about the action and timing. To test the <strong>fluency</strong> of an animation (how smoothly it flows), read the frames in order. Each frame should lead naturally to the next.</p>
+          <div class="callout info"><strong>Worked example</strong> A five-frame storyboard shows a bottle being recycled. Frame 2 shows the bottle above a bin, and Frame 3 shows it already inside. Read aloud, the flow jumps, so the drop is missing. The student adds a drop frame between them and tests the flow again.</div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Storyboard</span></p>
+              <h4 class="figure-title">Six frames of a bottle being recycled</h4>
+              <p class="figure-lead">A storyboard strip. Read the numbered frames from left to right. Frame 3 is the drop frame that was added after the flow was tested.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-information-architecture-storyboard"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Without frame 3, the bottle seems to jump from above the bin to inside it.</li><li>Each frame should lead naturally to the next. That is what fluency means.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Draw a six-frame storyboard of something you do at school, such as packing a bag. Read the frames aloud and mark any frame where the action jumps.</p>
+            </div>
+          </figure>
+          <h3>Prototypes</h3>
+          <p>A <strong>prototype</strong> is a trial model that you test before the final product is built. For an input interface, try a paper prototype. Draw each screen on a card, and move the matching card when the user “presses” a button. Watch whether they press the right thing, then change the design.</p>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> A storyboard tests how a sequence flows. A prototype tests how a user gives information. Which would you use to check whether users can find the Send button? Explain in two sentences.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Apply, name the element, show where it is used in your product, and say what it does for the user. A common slip is to name a tool, such as a fishbone diagram, without saying what problem it helped you solve.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="privacy-cybersecurity">
+          <h2 class="syllabus-phase">Privacy and Cybersecurity in Data Collection</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Consider</strong> privacy and cybersecurity in collecting and interpreting data</em></p>
+
+          <p><strong>Privacy</strong> means that people can decide how their own information is used. <strong>Cybersecurity</strong> is the protection of computer hardware, software, data and networks. When you collect data, think about both.</p>
+          <p>In Australia, the <strong>Privacy Act 1988 (Cth)</strong> sets rules for handling personal information. The <strong>Australian Privacy Principles</strong> are part of that Act. The Office of the Australian Information Commissioner (OAIC) explains them. Your school may have its own rules too, so check with your teacher.</p>
+          <p>Before you collect data, ask four questions:</p>
+          <ul>
+          <li><strong>Need:</strong> do we need this detail to answer the question?</li>
+          <li><strong>Consent:</strong> have people agreed, after being told why it is collected?</li>
+          <li><strong>Storage:</strong> who can see the data, and where is it kept?</li>
+          <li><strong>Time:</strong> how long will we keep it, and how will we delete it?</li>
+          </ul>
+          <p>When you interpret data, be careful. A <strong>bias</strong> is when some people are left out or counted more than others, so the results are unfair or wrong. Ask who is missing from your data. Do not describe a whole group from a small sample.</p>
+          <div class="callout info"><strong>Scenario</strong> A class wants to find out favourite lunch foods. They ask only for the food choice. They tell each student why they are asking, and say they can skip the question. The file is password protected and shared only with the teacher. The results come from 24 students, so the class writes “in our class”, not “all students in the school”.</div>
+          <div class="callout warning"><strong>Watch out</strong> Never post a classmate’s answers online or share them outside the class. If anyone asks you for personal details online, tell a trusted adult.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Consider, a strong answer gives at least two privacy points, one cybersecurity point and a judgement on whether the collection is fair. A common slip is to list risks without saying what to do about them.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Look up the Australian Privacy Principles on the OAIC website and choose one. Explain how your survey plan does, or does not, follow it. Ask your teacher which rules apply to a school project before you decide.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="specify-data-collection">
+          <h2 class="syllabus-phase">Specifying Data Ownership and Protection</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Specify</strong> what data is collected, who owns it, and how it will be protected</em></p>
+
+          <p>To <strong>specify</strong> data means to state exactly what you will collect and how you will look after it. “Keep it safe” cannot be checked. A clear specification can.</p>
+          <p>A <strong>data owner</strong> is the person or group who decides how the data is used and protected. Ask “who decides?” before you collect anything. The answer might be the school, the club or the teacher. Write your answer down, and check it with your teacher.</p>
+          <p>If the data is about Aboriginal or Torres Strait Islander communities, the community may have a say in how it is collected, owned and used. This idea is called <strong>Indigenous Data Sovereignty</strong>. It is the right of Aboriginal and Torres Strait Islander Peoples to decide how data about their communities is collected, owned and used. Ask the community for guidance before you start.</p>
+          <p>Use a table to specify each data item. Here is a made-up example for the lunch survey:</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Data item</th><th>Why it is needed</th><th>Owner and who can see it</th><th>How it is protected and when it is deleted</th></tr></thead>
+          <tbody>
+          <tr><td>Favourite lunch food, chosen from a list</td><td>To plan a canteen menu for the class project.</td><td>The school. The teacher and project group can see it.</td><td>Kept in a password-protected file. Not posted online. Deleted when the menu is decided.</td></tr>
+          <tr><td>Full name, birthday, home address</td><td>Not collected. The question does not need them.</td><td>Not applicable</td><td>Not applicable</td></tr>
+          </tbody></table></div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Turn each protection into a test. For example, “only the teacher’s account can open the file” can be checked by trying to open it from another account. Write one test for each protection in your table.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="represent-store-data">
+          <h2 class="syllabus-phase">Representing and Storing Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Represent, store and display</strong> data to facilitate computation, including selecting appropriate data types, understanding data type limitations and structuring data systematically</em></p>
+
+          <p><strong>Representing</strong> data means choosing how it is written in a computer. <strong>Storing</strong> means keeping it in a file or database. <strong>Displaying</strong> means showing it to a reader. Good choices make data easy to add up, sort and read.</p>
+          <p>Each value has a <strong>data type</strong>. A data type tells the computer what kind of value it is. Pick the type that matches how you will use the data.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Data type</th><th>Example</th><th>Good for</th><th>Limitation</th></tr></thead>
+          <tbody>
+          <tr><td>Text</td><td>“0800”</td><td>Names, codes, postcodes</td><td>Cannot be added up.</td></tr>
+          <tr><td>Whole number</td><td>17</td><td>Counts, ages, scores</td><td>Cannot hold a decimal part.</td></tr>
+          <tr><td>Decimal number</td><td>4.50</td><td>Prices and measurements</td><td>Rounding can cause small errors.</td></tr>
+          <tr><td>Date</td><td>05/09/2026</td><td>Sorting by time</td><td>Can be read two ways: 5 September or 9 May.</td></tr>
+          <tr><td>Yes or no</td><td>TRUE</td><td>Ticked boxes</td><td>Only two values.</td></tr>
+          </tbody></table></div>
+          <p>A key limitation is the leading zero. Northern Territory postcodes start with 0, and Darwin’s is 0800. If you store 0800 as a number, it becomes 800, and the postcode is now wrong. Store postcodes and phone numbers as text.</p>
+          <div class="code-block"><pre><code class="language-python"># Text keeps the leading zero, because it is stored exactly as typed
+postcode_text = "0800"
+# A number loses the leading zero, because 0800 is the same number as 800
+postcode_number = int("0800")
+print(postcode_text)       # 0800
+print(postcode_number)     # 800
+# A whole number can be added up, so a total can be worked out
+tickets_sold = 17
+print(tickets_sold + 3)    # 20</code></pre></div>
+          <p>Structure the data as a table. Each row is one <strong>record</strong>, such as one student. Each column is one <strong>field</strong>, such as year level. Keep one data type in each column. Display formatting, such as showing money with two decimal places, changes how a value looks. It does not change the stored value.</p>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="model-entities">
+          <h2 class="syllabus-phase">Modelling Entities and Attributes</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Model</strong> entities, events and their attributes using structured data</em></p>
+
+          <p>An <strong>entity</strong> is a thing you store data about, such as a player, a team or a venue. An <strong>attribute</strong> is a detail about an entity, such as a team’s training day. An <strong>event</strong> is something that happens at a time, such as a training session.</p>
+          <p>To model these, make one table for each entity or event. Each row is one record. Each column is one attribute. Give every record a <strong>unique ID</strong>, a code that no other record has. Names can repeat, so do not use a name as an ID.</p>
+          <div class="callout info"><strong>Worked example</strong> A netball club models three tables. Every ID is made up.
+          <p><strong>Teams</strong> (entity)</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>TeamID</th><th>Team name</th><th>Training day</th></tr></thead>
+          <tbody><tr><td>T1</td><td>Under 14 Blue</td><td>Tuesday</td></tr><tr><td>T2</td><td>Under 16 Red</td><td>Thursday</td></tr></tbody>
+          </table></div>
+          <p><strong>Players</strong> (entity)</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>PlayerID</th><th>Position</th><th>TeamID</th></tr></thead>
+          <tbody><tr><td>P01</td><td>Goal shooter</td><td>T1</td></tr><tr><td>P02</td><td>Centre</td><td>T2</td></tr></tbody>
+          </table></div>
+          <p><strong>Training events</strong> (event)</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>EventID</th><th>Venue</th><th>TeamID</th></tr></thead>
+          <tbody><tr><td>E01</td><td>Court 2</td><td>T1</td></tr></tbody>
+          </table></div>
+          <p>The TeamID links the tables. To find the training venue for player P01, look up P01’s TeamID, which is T1. Then find the event with T1. That is E01, at Court 2.</p></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Concept diagram</span></p>
+              <h4 class="figure-title">Three tables joined by TeamID</h4>
+              <p class="figure-lead">Three tables from the netball club, with a line joining each TeamID column to its team. The green path follows the route from player P01 to the training venue.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-model-entities-tables"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>Each table holds one entity or event, and each row is one record.</li><li>The TeamID column links the tables: P01 is in T1, and T1 has the event E01 at Court 2.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Follow the route for player P02. Which table has no matching record, and what does that tell you about the data?</p>
+            </div>
+          </figure>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Entity</strong><span>A thing you store data about, such as a player or a team.</span></div>
+          <div class="key-term-item"><strong>Attribute</strong><span>A detail about an entity, such as a team’s training day.</span></div>
+          <div class="key-term-item"><strong>Event</strong><span>Something that happens at a time, such as a training session.</span></div>
+          <div class="key-term-item"><strong>Record</strong><span>One row in a table, holding the details of one entity or event.</span></div>
+          <div class="key-term-item"><strong>Unique ID</strong><span>A code that belongs to only one record.</span></div>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Suppose the Under 14 Blue team is renamed. If the team name is stored in every event row, you must change every row. If the events store only the TeamID, you change the name once, in the Teams table. Explain this in your own words.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="specialist-terminology">
+          <h2 class="syllabus-phase">Using Specialist Terminology</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select and use</strong> specialist terminology in context</em></p>
+
+          <p><strong>Specialist terminology</strong> is the set of words that people in a field use to be precise. Designers talk about wireframes and usability. Data analysts talk about validation and data types. These words save time, but only when the reader understands them.</p>
+          <p>To use a term well, do three things:</p>
+          <ol>
+          <li><strong>Select</strong> a term that is precise and that your reader will understand.</li>
+          <li><strong>Define</strong> it once, in a short phrase, the first time you use it.</li>
+          <li><strong>Use</strong> it the same way each time, so the reader is not confused.</li>
+          </ol>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Plain words</th><th>Specialist term</th><th>Use it when</th></tr></thead>
+          <tbody>
+          <tr><td>“A rough drawing of a screen”</td><td>wireframe</td><td>You describe the layout before colour and pictures are added.</td></tr>
+          <tr><td>“How easy it is to use”</td><td>usability</td><td>You describe a test with real users.</td></tr>
+          <tr><td>“Checking the data follows the rules”</td><td>validation</td><td>You describe the rules for a form or spreadsheet.</td></tr>
+          </tbody></table></div>
+          <p>Choose words for your reader. A parent may need “a test with real users” more than “usability testing”. A developer will expect the precise term.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Use, a strong response uses the term correctly in a sentence about your own product, such as “The usability test showed that two steps confused users.” A common slip is to use a term for the wrong thing. For example, calling a single number a dataset is wrong, because a dataset is a collection of data combined for a specific purpose.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="project-record">
+          <h2 class="syllabus-phase">Keeping a Project Development Record</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COL-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> a record of project development demonstrating iterative design and evaluation</em></p>
+
+          <p>A <strong>project record</strong> is a log of what you made, what you tested and what you changed. It shows your thinking over time. It also shows <strong>iteration</strong>: repeating a cycle of design, test and change, where each cycle builds towards the goal.</p>
+          <p>Add a new entry at the end of each cycle. Use this layout:</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Cycle</th><th>What I made</th><th>What I tested, and with whom</th><th>What I found</th><th>What I changed next</th></tr></thead>
+          <tbody>
+          <tr><td>1</td><td>Paper wireframe of a sign-up form</td><td>Two classmates tried to sign up (made-up example)</td><td>One could not find the Send button</td><td>Moved Send below the boxes</td></tr>
+          <tr><td>2</td><td>Working form with the change</td><td>The same two classmates</td><td>Both found Send without help</td><td>Added a label to the year-level list, then tested again</td></tr>
+          </tbody></table></div>
+          <p>Write each entry as you go, not from memory. Keep the failures too, because a test that went wrong is useful evidence. Link each change to a requirement, such as “the form must save the details”.</p>
+          <div class="callout warning"><strong>Watch out</strong> A record written from memory at the end often leaves out the wrong turns. Those wrong turns are the evidence of iteration.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="access-collect-data">
+          <h2 class="syllabus-phase">Accessing and Collecting Data Safely</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Access</strong> datasets and collect data from users or the environment considering privacy and personally identifying information (PII)</em></p>
+
+          <p>There are two main ways to get data. You can <strong>access</strong> an existing <strong>dataset</strong>, which is a collection of data combined for a specific purpose. Or you can <strong>collect</strong> new data, from people (such as a survey) or from the environment (such as a sensor that records room temperature).</p>
+          <p><strong>Personally identifying information (PII)</strong> is information that can identify a person, such as a full name, home address, phone number or birthday. Keep PII out of your data unless you really need it.</p>
+          <h3>Accessing a dataset</h3>
+          <p>Before you use a dataset, check these points. Where did it come from? Do you have permission to use it? Copyright law may protect a dataset under the Copyright Act 1968 (Cth), so check its licence. Does it contain PII that you should remove?</p>
+          <h3>Collecting from people</h3>
+          <ol>
+          <li><strong>Explain the purpose</strong> in plain words before you ask anything.</li>
+          <li><strong>Ask only for what you need.</strong> Ask for an age group, not a birthday.</li>
+          <li><strong>Let people say no.</strong> Make sure nobody feels pressured to answer.</li>
+          <li><strong>Remove identifying details.</strong> This is called <strong>anonymising</strong>, which means changing or removing details so that a person cannot be identified.</li>
+          </ol>
+          <h3>Collecting from the environment</h3>
+          <p>A temperature sensor on a windowsill can record the room temperature every hour. This data has no PII. An adult should supervise any hardware you set up, and you should check that the sensor is not recording people.</p>
+          <div class="callout info"><strong>Worked example</strong> A class surveys sport habits to plan sports day.
+          <ol>
+          <li><strong>Plan:</strong> three questions. Favourite sport, days a week you play, and age group.</li>
+          <li><strong>Remove PII:</strong> no names, birthdays or addresses.</li>
+          <li><strong>Explain:</strong> “We are asking about sport to plan sports day. You can skip any question.”</li>
+          <li><strong>Check:</strong> read every column. Could any answer identify one person? If so, remove it.</li>
+          </ol></div>
+          <div class="callout warning"><strong>Watch out</strong> Never give personal details to someone you meet online, and never collect data about someone without their permission. If anyone asks you for personal details online, tell a trusted adult.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Even without a name, a few details can identify someone. In a small group, a birth year, a postcode and a school together may point to one person. Explain why combining safe details can still be a risk. Then say which detail you would remove first, and why.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="validate-data">
+          <h2 class="syllabus-phase">Validating Data and Its Impact</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Validate</strong> data is correct and investigate the impact of invalid data</em></p>
+
+          <p><strong>Validation</strong> checks that data follows a rule before it is used. Rules can check that a box is not empty, that a value is a number, and that a number is in a sensible range. Data that breaks a rule is <strong>invalid</strong>.</p>
+          <p>Validation does not prove that data is true. A value can pass every check and still be wrong. A student who types 15 when they are 14 passes a range check for ages.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Rule</th><th>What it checks</th><th>Example for an age box (made-up rules)</th></tr></thead>
+          <tbody>
+          <tr><td>Presence</td><td>The box is not empty.</td><td>A blank entry is rejected.</td></tr>
+          <tr><td>Type</td><td>The value is the right kind of data.</td><td>“seventeen” is rejected, because only whole numbers are allowed.</td></tr>
+          <tr><td>Range</td><td>The number is between two limits.</td><td>Only 10 to 18 is accepted.</td></tr>
+          </tbody></table></div>
+          <div class="code-block"><pre><code class="language-python"># Made-up rules: the age must be a whole number from 10 to 18
+def is_valid_age(text):
+    # Presence check: the box must not be empty
+    if text.strip() == "":
+        return False
+    # Type check: every character must be a digit
+    if not text.isdigit():
+        return False
+    # Range check: the number must be from 10 to 18
+    age = int(text)
+    return 10 &lt;= age &lt;= 18
+
+# Test four typed values
+for entry in ["15", "170", "seventeen", ""]:
+    print(repr(entry), is_valid_age(entry))</code></pre></div>
+          <p>Invalid data can change results. Suppose four ages are typed in: 14, 15, 13 and 170. The 170 should be 17. The average with the typing error is 53. With the correct value, it is about 14.8. A wrong average could lead to a wrong decision, such as buying too many team shirts.</p>
+          <p>When you investigate the impact of invalid data, look for:</p>
+          <ul>
+          <li><strong>Wrong results</strong>, such as the average above.</li>
+          <li><strong>Wrong decisions</strong>, made from those results.</li>
+          <li><strong>Unfair treatment</strong>, such as a person placed in the wrong team.</li>
+          <li><strong>Privacy risks</strong>, such as a wrong match that shows someone else’s details.</li>
+          </ul>
+          <div class="callout assessor"><strong>Show what you know</strong> For Validate, name one rule, give one valid and one invalid example, and explain one impact of the invalid data. A common slip is to say that validation proves the data is correct.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Explain the difference between valid and correct. Give one value that passes every check in the age box but is still wrong. Say whether a check could catch it, and why some errors can only be found by a person.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="spreadsheet-summaries">
+          <h2 class="syllabus-phase">Summarising Data with Spreadsheet Formulas</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-OPL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Summarise</strong> data using a spreadsheet, including complex formulas, aggregate functions and lookup functions</em></p>
+
+          <p>A <strong>formula</strong> is a calculation in a spreadsheet cell. It starts with an equals sign, such as <code>=SUM(B2:B4)</code>. A <strong>function</strong> is a built-in formula, such as SUM.</p>
+          <p>An <strong>aggregate function</strong> combines many values into one, such as a total or an average. Common ones are SUM, COUNT (how many cells hold numbers), AVERAGE, MAX and MIN. A <strong>lookup function</strong> finds a value in one table and returns a matching value from another. VLOOKUP is a common example.</p>
+          <p>Here is a made-up canteen example. The Prices sheet lists each item and its price. The Sales sheet lists how many of each item were sold.</p>
+          <div class="table-wrap"><table>
+          <thead><tr><th>Item</th><th>Quantity sold</th><th>Price (lookup)</th><th>Money made</th></tr></thead>
+          <tbody>
+          <tr><td>Toastie</td><td>12</td><td>4.50</td><td>54.00</td></tr>
+          <tr><td>Muffin</td><td>8</td><td>3.00</td><td>24.00</td></tr>
+          <tr><td>Juice</td><td>15</td><td>2.00</td><td>30.00</td></tr>
+          </tbody></table></div>
+          <div class="callout info"><strong>Worked example</strong> Build the Sales sheet step by step.
+          <ol>
+          <li>In the Price cell for Toastie, type <code>=VLOOKUP(A2,Prices!$A$2:$B$4,2,FALSE)</code>. It finds “Toastie” in the first column of the Prices table and returns the value from column 2. FALSE means the match must be exact.</li>
+          <li>Copy the formula down for the other two items. The $ signs keep the Prices range fixed.</li>
+          <li>In the Money made cell, type <code>=B2*C2</code>. That gives 12 × 4.50 = 54.00. This formula combines a lookup with a multiplication.</li>
+          <li>Summarise the table. <code>=SUM(D2:D4)</code> gives 108.00 in total. <code>=AVERAGE(B2:B4)</code> gives an average of 11.67 sold per item, rounded. <code>=MAX(B2:B4)</code> gives 15, the most sold.</li>
+          </ol></div>
+          <div class="callout warning"><strong>Watch out</strong> The lookup column must be the first column of the range, or VLOOKUP returns the wrong value. If an item is missing from the Prices list, the formula shows #N/A. Check the spelling first.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Summarise, show one formula, say what it returns, and check the answer another way, such as adding the numbers by hand. A common slip is to leave out FALSE. The lookup then accepts a close match, and can return the wrong price.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="filter-group-sort">
+          <h2 class="syllabus-phase">Filtering, Grouping and Sorting Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Filter, group and sort</strong> data using a spreadsheet, including applying filters and sorting, using conditional formatting and grouping, and aggregating data using pivot tables</em></p>
+
+          <p><strong>Filtering</strong> hides the rows you do not need, so you see only the rows that match a rule. <strong>Sorting</strong> puts rows in order, such as largest to smallest. <strong>Conditional formatting</strong> changes how a cell looks, such as its colour, when a rule is met. A <strong>pivot table</strong> groups rows by a category and totals them.</p>
+          <p>Add a column called Type to the canteen sheet. Toastie and Muffin are Food. Juice is Drink.</p>
+          <div class="callout info"><strong>Worked example</strong> Work through these steps on the Sales sheet.
+          <ol>
+          <li><strong>Sort.</strong> Select the whole table, including the headings. Sort by Money made, largest first. Toastie (54.00) moves to the top.</li>
+          <li><strong>Filter.</strong> Apply a filter and show only Food. Two rows remain: Toastie and Muffin.</li>
+          <li><strong>Conditional formatting.</strong> Add a rule that colours any Money made cell above 40 green. Toastie is coloured.</li>
+          <li><strong>Pivot table.</strong> Insert a pivot table. Set Type as the row and the sum of Money made as the value. Food gives 78.00 and Drink gives 30.00. The total is 108.00, the same as the SUM formula.</li>
+          </ol></div>
+          <p>Menu names differ between spreadsheet programs. Look in the Insert, Data or Format menus, or search the help for “pivot table” or “conditional formatting”.</p>
+          <div class="callout warning"><strong>Watch out</strong> Sorting one column on its own mixes up the rows. The money values would be re-ordered, but the item names would not, so each amount could end up beside the wrong item. Always select the whole table before you sort.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="dashboards-decisions">
+          <h2 class="syllabus-phase">Dashboards, Predictions and Decisions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Present</strong> data and make predictions and decisions using a spreadsheet, including creating a data dashboard or report in a spreadsheet, decision formulas and optimisation</em></p>
+
+          <p>A <strong>dashboard</strong> is a one-page summary. It shows the key numbers and one or two charts, so a reader can see the main points quickly. A <strong>report</strong> explains the data in more words. Both help people make decisions.</p>
+          <p>A <strong>decision formula</strong> gives an answer based on a rule. The IF function is the common one: <code>=IF(condition, result if true, result if false)</code>. Suppose column E holds the stock left for each item. The formula <code>=IF(E2&lt;10,"Reorder","OK")</code> shows “Reorder” when fewer than 10 are left.</p>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Wireframe</span></p>
+              <h4 class="figure-title">A canteen dashboard: totals, a chart and a stock list</h4>
+              <p class="figure-lead">A dashboard sketch with key numbers, a bar chart and a stock list whose status comes from a decision formula. All numbers are made up.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-dashboards-decisions-dashboard"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The bar chart starts at zero, so the bar heights can be compared fairly.</li><li>Every status comes from one rule: Reorder when stock is under 10, otherwise OK.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Muffin has 12 left. What would the Status column say if the rule were fewer than 15 instead of fewer than 10?</p>
+            </div>
+          </figure>
+          <p>A <strong>prediction</strong> is an estimate of what will happen next, based on past data. Juice sales were 15, 18 and 21 over three days. Their average is 18, so a simple prediction for the next day is about 18 juices. This is only an estimate. A hot day or a sports carnival could change it.</p>
+          <p><strong>Optimisation</strong> means choosing the option with the best result. Plan A keeps the toastie at 4.50 and earns 108.00. Plan B raises the toastie to 5.00. If toastie sales stay at 12, Plan B earns 114.00. A formula such as <code>=MAX(C2,C3)</code> picks the higher total. But if the higher price makes sales fall, the result changes, so test the plan before you choose it.</p>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="visualise-trends">
+          <h2 class="syllabus-phase">Visualising Trends and Outliers</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DAT-02, CT5-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Visualise</strong> data to identify trends and outliers using a range of tools</em></p>
+
+          <p>A <strong>chart</strong> turns numbers into a picture, so patterns are easier to see. A <strong>trend</strong> is a pattern over time, such as sales slowly going up. An <strong>outlier</strong> is a value that sits far away from the rest.</p>
+          <p>Choose the chart that fits your question:</p>
+          <ul>
+          <li><strong>Line chart:</strong> best for trends over time, such as weekly sales.</li>
+          <li><strong>Bar chart:</strong> best for comparing categories, such as sales for each item.</li>
+          <li><strong>Scatter plot:</strong> best for checking whether two numbers are related, such as study time and test score.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Juice sales for six weeks were 20, 22, 21, 24, 60 and 26. All numbers are made up.
+          <ol>
+          <li>Put the weeks along the bottom and the sales up the side. Label both axes.</li>
+          <li>Draw a line chart. The line rises slowly from 20 to 26. That is the trend.</li>
+          <li>Look for a point far from the rest. Week 5, at 60, is the outlier.</li>
+          <li>Ask why. Perhaps a sports carnival was held that week. Do not delete the value without a reason. Mark it on the chart and explain it in your report.</li>
+          </ol></div>
+          <figure class="figure">
+            <figcaption class="figure-head">
+              <p class="figure-kicker"><span class="figure-kind">Chart</span></p>
+              <h4 class="figure-title">Juice sales over six weeks, with an outlier</h4>
+              <p class="figure-lead">A line chart of six weekly values. The side axis starts at zero, the dashed trend line is fitted to the other five weeks, and week 5 is marked as an outlier.</p>
+            </figcaption>
+            <div class="figure-canvas figure-canvas--still"><div class="anim" data-anim="ux-visualise-trends-line-chart"></div></div>
+            <div class="figure-notes">
+              <div><h5>What to notice</h5><ul><li>The line rises slowly from 20 to 26. That is the trend.</li><li>Week 5, at 60, sits far above the rest. Mark it and explain it, rather than deleting it.</li></ul></div>
+              <p class="figure-try"><strong>Try this</strong>Imagine the side axis started at 50 instead of 0. How would the rise from week 1 to week 6 look, and why should a reader check where an axis starts?</p>
+            </div>
+          </figure>
+          <div class="callout warning"><strong>Watch out</strong> Check the side axis. If it starts at 50 instead of 0, small changes look huge. This is a common way that charts mislead readers.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Visualise, name the chart type and say why it fits. Describe the trend, name the outlier and suggest one possible cause. A common slip is to call a pattern a trend when it comes from only two points.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Draw the same data as a bar chart and as a line chart. Which one shows the trend better? Then change the side axis to start at 50, and explain how a reader might judge the change differently.</div>
+        </section>
+
+        <div class="quiz" data-quiz="ux-3"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  TESTING AND EVALUATING                                -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 4</span>
+          <span class="part-name">Testing and evaluating</span>
+        </div>
+
+        <aside class="eis topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about checking your work. You will test whether a user interface is easy to use and efficient. You will also judge your own and your peers’ projects against the requirements you wrote, and think about responsibilities, security and careers.</p>
+          <p class="breakout-question">If a user got stuck on your screen, what would you do first to find out why?</p>
+        </aside>
+
+        <section id="evaluate-own-project">
+          <h2 class="syllabus-phase">Evaluating Your Own and Peers' Projects</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DPM-01, CT5-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> their own project and that of their peers using the previously developed functional and non-functional requirements</em></p>
+
+          <p>To <strong>evaluate</strong> means to judge something against clear criteria, using evidence. Your criteria are the requirements you wrote at the start of the project. A <strong>functional requirement</strong> says what the product must do. A <strong>non-functional requirement</strong> says how well it must do it, such as how quickly or how easily.</p>
+          <p>Build a table with one row for each requirement. Test each one, rate it, and write down the evidence. Use these three ratings:</p>
+          <ul>
+          <li><strong>Met:</strong> the requirement works fully, as written.</li>
+          <li><strong>Partly met:</strong> some of the requirement works, and some does not.</li>
+          <li><strong>Not met:</strong> none of the requirement works, or it is missing.</li>
+          </ul>
+          <p>A limit, such as “three taps or fewer”, is either met or not met. Use Partly met only for a requirement that has several parts.</p>
+          <div class="callout info"><strong>Worked example</strong> A peer has built a quiz app. The requirements and test results below are made up.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Requirement</th><th>Test</th><th>Result</th><th>Evidence</th></tr></thead>
+          <tbody>
+          <tr><td>FR1: The app must show 10 questions.</td><td>Play one full quiz and count the questions.</td><td>Met</td><td>Counted 10 questions.</td></tr>
+          <tr><td>FR2: The app must say whether each answer is right or wrong.</td><td>Answer one question right and one wrong.</td><td>Met</td><td>Both messages appeared.</td></tr>
+          <tr><td>NFR1: A new user can start a quiz in three taps or fewer.</td><td>Give the app to a new user and count the taps.</td><td>Not met</td><td>It took 5 taps.</td></tr>
+          </tbody></table></div>
+          <p>Judgement: the app meets both functional requirements but not the non-functional one. A useful next step is to put the Start button on the first screen, then test again.</p></div>
+          <p>When you evaluate a peer’s project, give feedback that is kind, specific and useful. Use three parts: one thing that works, one clear suggestion and one question. Evaluate the product, not the person.</p>
+          <div class="callout assessor"><strong>Show what you know</strong> For Evaluate, a strong response uses the requirements as criteria, gives evidence for each result and ends with a judgement that has a reason. A common slip is to write “it is good” or “it needs work” with no evidence, or to judge the person instead of the product.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Not every requirement carries the same weight. For a quiz app, a teacher may care more about the 10-question rule than the number of taps. Explain how you would weigh a failed non-functional requirement against a met functional one. Is the product still good enough to use?</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="evaluate-responsibilities">
+          <h2 class="syllabus-phase">Evaluating Responsibilities and Security</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-SAF-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> whether solutions meet social, ethical and legal responsibilities and cybersecurity principles</em></p>
+
+          <p>Earlier in this topic you looked at social, ethical and legal responsibilities. Now you judge whether a finished product meets them. Ask one question for each group:</p>
+          <ul>
+          <li><strong>Social:</strong> who could be left out, or harmed, by this product?</li>
+          <li><strong>Ethical:</strong> is it fair, honest and respectful to every user?</li>
+          <li><strong>Legal:</strong> does it handle personal information in line with the Privacy Act 1988 (Cth)? Does it use images, music or text only with permission or a licence? The Copyright Act 1968 (Cth) usually requires this, so check with your teacher if you are unsure.</li>
+          </ul>
+          <p><strong>Cybersecurity principles</strong> help keep data and systems safe. Three of them are:</p>
+          <ul>
+          <li><strong>Confidentiality:</strong> only the right people can see the data.</li>
+          <li><strong>Integrity:</strong> the data stays accurate, and only the right people can change it.</li>
+          <li><strong>Availability:</strong> the product works when people need it.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> A club has built a messaging app for families. All results are made up.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Area</th><th>Question</th><th>Evidence</th><th>Judgement</th></tr></thead>
+          <tbody>
+          <tr><td>Confidentiality</td><td>Can only members read the messages?</td><td>A log-in is needed, and only members added by the coordinator can join.</td><td>Met. The coordinator must remove people who leave.</td></tr>
+          <tr><td>Integrity</td><td>Can someone edit a message after it is sent?</td><td>A test user tried to edit another person’s message. The app did not allow it.</td><td>Met.</td></tr>
+          <tr><td>Availability</td><td>Does it work on a weak connection?</td><td>On a weak signal, a message did not send and no warning appeared.</td><td>Not met. Add a warning and a retry option.</td></tr>
+          <tr><td>Legal</td><td>Are the club’s images and music allowed to be used?</td><td>The club logo was drawn by a member.</td><td>Met, if the member has given permission.</td></tr>
+          </tbody></table></div>
+          <p>Overall judgement: the app meets three of its four areas. Availability needs a warning before the next release.</p></div>
+          <div class="callout warning"><strong>Watch out</strong> A solution can meet a legal duty and still be unfair. Check each group separately, instead of assuming that one group covers the others.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-usability">
+          <h2 class="syllabus-phase">Testing a UI for Usability</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Test and evaluate</strong> a UI to improve usability of an interactive media product</em></p>
+
+          <p><strong>Usability</strong> is how easy a product is to learn and use. A <strong>usability test</strong> watches real people try to finish <strong>tasks</strong>, which are jobs such as “find the opening hours”. Usability is often described in five parts: easy to learn, efficient to use, easy to remember, few errors, and pleasant to use.</p>
+          <div class="key-terms">
+          <div class="key-term-item"><strong>Usability test</strong><span>Watching real people try to finish set tasks, and recording what happens.</span></div>
+          <div class="key-term-item"><strong>Task</strong><span>A job that the user tries to finish, such as finding a time.</span></div>
+          <div class="key-term-item"><strong>Think-aloud</strong><span>A method where the participant says what they are looking at and thinking as they work.</span></div>
+          </div>
+          <p>Plan the test in six steps:</p>
+          <ol>
+          <li><strong>Set a goal.</strong> For example, “Can a new user find the opening hours without help?”</li>
+          <li><strong>Choose two or three participants.</strong> Ask permission first. Use codes such as P1 and P2 in your notes, not names.</li>
+          <li><strong>Write three tasks.</strong> Say what to achieve, not how. “Find out when the library opens on Friday” is good. “Tap Home, then Hours” is not, because it gives the answer away.</li>
+          <li><strong>Choose what to measure.</strong> Record whether the task was finished, how long it took and how many wrong taps happened.</li>
+          <li><strong>Run the test.</strong> Ask the participant to think aloud. Watch quietly. Do not help unless they are stuck, and write down when you helped.</li>
+          <li><strong>Change and retest.</strong> Fix the most common problem first, then test again with new participants.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> A school library app has a Home screen. Three participants tried the task “Find out when the library opens on Friday”. All results are made up.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Participant</th><th>Finished?</th><th>Time</th><th>Wrong taps</th></tr></thead>
+          <tbody>
+          <tr><td>P1</td><td>Yes</td><td>20 seconds</td><td>0</td></tr>
+          <tr><td>P2</td><td>Yes</td><td>35 seconds</td><td>2</td></tr>
+          <tr><td>P3</td><td>No</td><td>Stopped at 60 seconds</td><td>4</td></tr>
+          </tbody></table></div>
+          <p>Observation: P2 and P3 both opened “About” first, where the hours were hidden. The change is to move “Hours” to the Home screen. Two new participants then finished with no wrong taps.</p></div>
+          <div class="callout warning"><strong>Watch out</strong> Do not record a participant’s face or voice, or share their names, without permission. Keep your notes anonymous.</div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Three people are a clue, not proof. Two out of three finished, which is about 67%. Explain why a bigger group gives stronger evidence.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Test and evaluate, write the goal, the tasks, what you measured and the change you made. A common slip is to ask leading questions, such as “Isn’t this easy?”, which push people to agree.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="test-efficiency">
+          <h2 class="syllabus-phase">Testing a UI for Efficiency</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-DES-01, CT5-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Test and evaluate</strong> a UI to improve overall efficiency</em></p>
+
+          <p><strong>Efficiency</strong> means reaching a goal with little wasted effort or time. In a UI, effort can be counted in taps, clicks or key presses. Time is measured on a clock. A screen can look simple and still be slow to use.</p>
+          <p>To test efficiency:</p>
+          <ol>
+          <li>Choose one common task, such as ordering a toastie and a juice.</li>
+          <li>Count the taps or clicks from the start screen to the end.</li>
+          <li>Time the task three times, then find the average.</li>
+          <li>Change one thing, then count and time again.</li>
+          </ol>
+          <div class="callout info"><strong>Worked example</strong> Two versions of a canteen order screen are compared. All numbers are made up.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Version</th><th>Taps to order</th><th>Three timings (seconds)</th><th>Average</th></tr></thead>
+          <tbody>
+          <tr><td>A (current)</td><td>9</td><td>24, 26, 22</td><td>24 seconds</td></tr>
+          <tr><td>B (favourites on the first screen)</td><td>5</td><td>15, 14, 16</td><td>15 seconds</td></tr>
+          </tbody></table></div>
+          <ol>
+          <li><strong>Taps:</strong> (9 − 5) ÷ 9 is about 44%, so Version B needs 44% fewer taps.</li>
+          <li><strong>Time:</strong> (24 − 15) ÷ 24 is 37.5%, so Version B takes 37.5% less time.</li>
+          <li><strong>Judgement:</strong> Version B is more efficient for this task. Check that it still works for other tasks, and that the favourites are clearly labelled. A fast screen that confuses people is not a good screen.</li>
+          </ol></div>
+          <div class="callout tip"><strong>Try this</strong> Time one task on a screen you use every day, three times. Count the taps. Then suggest one change that would cut a tap, and say how you would test it.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="evaluate-ui-information">
+          <h2 class="syllabus-phase">Evaluating How a UI Conveys Information</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-COM-01, CT5-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Evaluate</strong> the functionality of the UI to convey information to a variety of audiences</em></p>
+
+          <p>A UI <strong>conveys information</strong> well when people understand what it says and know what to do next. Evaluate this for each audience, not just for yourself. Ask four questions:</p>
+          <ul>
+          <li><strong>Clear?</strong> Are the words short and plain? Does each button say what it does?</li>
+          <li><strong>Accessible?</strong> Can people who use a screen reader, who cannot see colour well, or who are d/Deaf or hard of hearing still get the message? Subtitles help the last group.</li>
+          <li><strong>Respectful?</strong> Does the content respect the people shown and the communities they belong to?</li>
+          <li><strong>Useful?</strong> Does the screen show the right information when the audience needs it?</li>
+          </ul>
+          <p>If your UI shows images or stories of Aboriginal or Torres Strait Islander people, including people who have died, ask the community for guidance first. Do not guess what is appropriate.</p>
+          <div class="callout info"><strong>Worked example</strong> A school notice screen shows “CANTEEN CLOSED: STOCKTAKE” in red text only. Three audiences check it. All results are made up.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Audience</th><th>Problem found</th><th>Change</th></tr></thead>
+          <tbody>
+          <tr><td>Year 7 student</td><td>The word “stocktake” means little to them.</td><td>Say “Closed today while staff count stock”.</td></tr>
+          <tr><td>Viewer at a distance</td><td>The text is too small to read from the door.</td><td>Use larger text and fewer words.</td></tr>
+          <tr><td>Student with colour blindness</td><td>For some people, the red is hard to see against the background.</td><td>Add a clear written word and a labelled icon.</td></tr>
+          </tbody></table></div>
+          </div>
+          <div class="callout stretch"><strong>Years 9–10: go further</strong> Explain why asking people from the audience to test a screen can find problems you would miss by guessing. Then suggest one way to involve them earlier, before the screen is built.</div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="careers-ui-design">
+          <h2 class="syllabus-phase">Careers in UI Design and Media</h2>
+          <p class="outcome-subtitle">🎯 <em>(CT5-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> careers in UI design or interactive media</em></p>
+
+          <p>Many jobs use the skills in this topic. Some people design screens. Others study how people use products, or check that products work for everyone. Here are some roles to explore:</p>
+          <ul>
+          <li><strong>UI designer:</strong> plans how screens look, and how buttons and menus are laid out.</li>
+          <li><strong>UX researcher:</strong> finds out what users need, and tests whether a product meets that need.</li>
+          <li><strong>Accessibility specialist:</strong> checks that products can be used by people with a wide range of needs.</li>
+          <li><strong>Multimedia designer or animator:</strong> makes interactive media, animations and video.</li>
+          <li><strong>Front-end developer:</strong> builds the parts of a website or app that people see and use.</li>
+          </ul>
+          <p>Ways to explore a career:</p>
+          <ul>
+          <li>Talk to a careers adviser at your school.</li>
+          <li>Ask someone who works with screens about their day, with their permission.</li>
+          <li>Read official careers information from Australian government sources.</li>
+          </ul>
+          <div class="callout info"><strong>Worked example</strong> Compare two roles in a table. Fill in one row for each question.
+          <div class="table-wrap"><table>
+          <thead><tr><th>Question</th><th>UI designer</th><th>UX researcher</th></tr></thead>
+          <tbody>
+          <tr><td>What does the work involve?</td><td>Sketching screens and changing layouts after feedback.</td><td>Planning user tests and watching people use a product.</td></tr>
+          <tr><td>Which skills from this topic help most?</td><td>Wireframes and aesthetics.</td><td>Usability testing and clear reporting.</td></tr>
+          </tbody></table></div>
+          </div>
+          <div class="callout warning"><strong>Watch out</strong> Do not rely on pay rates or job numbers from an advertisement or a social media post unless you can check where they came from.</div>
+          <div class="callout assessor"><strong>Show what you know</strong> For Explore, describe two or three roles, the skills each one needs and one source you used. A common slip is to list job titles only, or to make claims about pay or demand with no source.</div>
+        </section>
+
+        <div class="quiz" data-quiz="ux-4"></div>
+      </div>
+
+        <nav class="topic-pager" aria-label="Previous and next topic">
+          <a class="pager-card pager-prev nav-item-eis" href="modelling-networks.html" rel="prev"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="pager-text"><span class="pager-dir">Previous topic</span><span class="pager-title">Modelling Networks and Social Connections</span><span class="pager-desc">Networks, IoT and connecting people</span></span></a>
+          <a class="pager-card pager-next nav-item-eis" href="analysing-data.html" rel="next"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="pager-text"><span class="pager-dir">Next topic</span><span class="pager-title">Analysing Data</span><span class="pager-desc">Collect, store, analyse and show data</span></span></a>
+        </nav>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Designing for User Experience</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/quizzes/user-experience.js?v=1f7c27df"></script>
+  <script src="../js/quiz.js?v=3e6185a0" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/anim.js?v=01170645" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <script src="../js/labs.js?v=aaf76492"></script>
+  <script src="../js/pages/user-experience.js?v=a83229bd"></script>
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- Diagram Lightbox Modal -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-modal" id="diagram-lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-container">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Diagram View</h2>
+        <button type="button" class="lightbox-close" aria-label="Close diagram view">✕</button>
+      </div>
+      <div class="lightbox-canvas">
+        <div class="lightbox-content" id="lightbox-content"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="zoom-level">100%</span>
+        <button type="button" class="lightbox-btn" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-btn" id="reset-view" aria-label="Reset view">⟲</button>
+      </div>
+      <div class="lightbox-info">
+        <p>Scroll to zoom • Drag to pan • <kbd>Esc</kbd> to close</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/progress.js?v=ef1cec3e" defer></script>
+  <script src="../js/topic-header.js?v=af48f2c4" defer></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+</body>
+</html>

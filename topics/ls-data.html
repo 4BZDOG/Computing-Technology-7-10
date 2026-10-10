@@ -1,0 +1,1103 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-focus="lsdata">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Skills: Analysing Data | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-data.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Life Skills: Analysing Data | Computing Technology 7–10" />
+  <meta property="og:description" content="Learn how data helps you every day. Collect data safely, use simple spreadsheet formulas, read charts and tables, and share what you find." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-data.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Life Skills: Analysing Data | Computing Technology 7–10" />
+  <meta name="twitter:description" content="Learn how data helps you every day. Collect data safely, use simple spreadsheet formulas, read charts and tables, and share what you find." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Life Skills",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#life-skills"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Life Skills: Analysing Data",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-data.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="Learn how data helps you every day. Collect data safely, use simple spreadsheet formulas, read charts and tables, and share what you find." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#life-skills">Life Skills</a> <span>›</span>
+        <span>Life Skills: Analysing Data</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><h1>Life Skills: Analysing Data</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        You use data every day, often without noticing it. You will <strong>collect data</strong>, <strong>keep it safe</strong> and <strong>show what you find</strong>.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill core">Life Skills</span>
+        <span class="meta-pill">Stages 4 and 5 · Life Skills</span>
+        <span class="meta-pill">Outcomes: CTLS (10 outcomes)</span>
+      </div>
+      <div class="topic-actions"><a class="topic-start" data-start href="#everyday-data-uses">Start learning <span aria-hidden="true">→</span></a><a class="topic-map-link" href="https://github.com/4BZDOG/Computing-Technology-7-10/blob/main/resources/Syllabus-Mapping.md" target="_blank" rel="noopener">Syllabus mapping ↗</a></div>
+      <div class="topic-viz" role="img" aria-label="A spreadsheet table with one blank cell, a scatter plot with a trend line and three spreadsheet formulas."><svg viewBox="0 0 560 340" role="presentation" focusable="false"><rect class="tv-panel" x=".5" y=".5" width="559" height="339" rx="10"/><circle class="tv-dim" cx="22" cy="20" r="4"/><circle class="tv-dim" cx="36" cy="20" r="4"/><circle class="tv-dim" cx="50" cy="20" r="4"/><text class="tv-text" x="68" y="24">analysing-data / workbench</text><circle class="tv-fill" cx="538" cy="20" r="3.5"/><line class="tv-grid" x1="0" y1="40" x2="560" y2="40"/><rect class="tv-inset" x="24" y="56" width="270" height="272" rx="6"/><rect class="tv-soft" x="36" y="68" width="246" height="24" rx="3"/><text class="tv-text" x="44" y="84">ID</text><text class="tv-text" x="106" y="84">STATION</text><text class="tv-text" x="168" y="84">MINS</text><text class="tv-text" x="230" y="84">FARE</text><line class="tv-grid" x1="36" y1="122" x2="282" y2="122"/><rect class="tv-dim" x="44" y="106" width="22" height="7" rx="2"/><rect class="tv-dim" x="106" y="106" width="38" height="7" rx="2"/><rect class="tv-dim" x="168" y="106" width="26" height="7" rx="2"/><rect class="tv-dim" x="230" y="106" width="30" height="7" rx="2"/><line class="tv-grid" x1="36" y1="150" x2="282" y2="150"/><rect class="tv-dim" x="44" y="134" width="19" height="7" rx="2"/><rect class="tv-dim" x="106" y="134" width="35" height="7" rx="2"/><rect class="tv-dim" x="168" y="134" width="23" height="7" rx="2"/><rect class="tv-dim" x="230" y="134" width="27" height="7" rx="2"/><line class="tv-grid" x1="36" y1="178" x2="282" y2="178"/><rect class="tv-dim" x="44" y="162" width="16" height="7" rx="2"/><rect class="tv-dim" x="106" y="162" width="32" height="7" rx="2"/><rect class="tv-dim" x="168" y="162" width="20" height="7" rx="2"/><rect class="tv-dim" x="230" y="162" width="24" height="7" rx="2"/><line class="tv-grid" x1="36" y1="206" x2="282" y2="206"/><rect class="tv-dim" x="44" y="190" width="22" height="7" rx="2"/><rect class="tv-dim" x="106" y="190" width="38" height="7" rx="2"/><rect class="tv-dim" x="168" y="190" width="26" height="7" rx="2"/><rect class="tv-dim" x="230" y="190" width="30" height="7" rx="2"/><line class="tv-grid" x1="36" y1="234" x2="282" y2="234"/><rect class="tv-dim" x="44" y="218" width="19" height="7" rx="2"/><rect class="tv-dim" x="106" y="218" width="35" height="7" rx="2"/><rect class="tv-dim" x="168" y="218" width="23" height="7" rx="2"/><rect class="tv-dim" x="230" y="218" width="27" height="7" rx="2"/><line class="tv-grid" x1="36" y1="262" x2="282" y2="262"/><rect class="tv-dim" x="44" y="246" width="16" height="7" rx="2"/><rect class="tv-dim" x="106" y="246" width="32" height="7" rx="2"/><rect class="tv-dim" x="168" y="246" width="20" height="7" rx="2"/><rect class="tv-dim" x="230" y="246" width="24" height="7" rx="2"/><line class="tv-grid" x1="36" y1="290" x2="282" y2="290"/><rect class="tv-dim" x="44" y="274" width="22" height="7" rx="2"/><rect class="tv-dim" x="106" y="274" width="38" height="7" rx="2"/><rect class="tv-dim" x="168" y="274" width="26" height="7" rx="2"/><rect class="tv-dim" x="230" y="274" width="30" height="7" rx="2"/><line class="tv-grid" x1="36" y1="318" x2="282" y2="318"/><rect class="tv-dim" x="44" y="302" width="19" height="7" rx="2"/><rect class="tv-dim" x="106" y="302" width="35" height="7" rx="2"/><rect class="tv-dim" x="168" y="302" width="23" height="7" rx="2"/><rect class="tv-dim" x="230" y="302" width="27" height="7" rx="2"/><rect class="tv-flag" x="168" y="182" width="56" height="24" rx="3"/><text class="tv-text ink" x="176" y="198">BLANK</text><rect class="tv-inset" x="310" y="56" width="226" height="140" rx="6"/><text class="tv-text" x="326" y="77">TRIPS VS MINS</text><line class="tv-axis" x1="326" y1="180" x2="522" y2="180"/><line class="tv-line" x1="326" y1="176" x2="522" y2="94" stroke-dasharray="5 4" stroke-opacity=".7"/><circle class="tv-fill a-pop" style="--i:0" cx="334" cy="168" r="3.5"/><circle class="tv-fill a-pop" style="--i:1" cx="350" cy="156" r="3.5"/><circle class="tv-fill a-pop" style="--i:2" cx="364" cy="160" r="3.5"/><circle class="tv-fill a-pop" style="--i:3" cx="378" cy="142" r="3.5"/><circle class="tv-fill a-pop" style="--i:4" cx="392" cy="148" r="3.5"/><circle class="tv-fill a-pop" style="--i:5" cx="408" cy="130" r="3.5"/><circle class="tv-fill a-pop" style="--i:6" cx="420" cy="136" r="3.5"/><circle class="tv-fill a-pop" style="--i:7" cx="436" cy="118" r="3.5"/><circle class="tv-fill a-pop" style="--i:8" cx="452" cy="124" r="3.5"/><circle class="tv-fill a-pop" style="--i:9" cx="466" cy="104" r="3.5"/><circle class="tv-fill a-pop" style="--i:10" cx="482" cy="112" r="3.5"/><circle class="tv-fill a-pop" style="--i:11" cx="498" cy="96" r="3.5"/><rect class="tv-inset" x="310" y="208" width="226" height="120" rx="6"/><text class="tv-code" x="326" y="238"><tspan class="kw">=SUM</tspan>(C2:C9)</text><text class="tv-code" x="326" y="264"><tspan class="kw">=AVERAGE</tspan>(D2:D9)</text><text class="tv-code" x="326" y="290"><tspan class="kw">=MAX</tspan>(D2:D9)</text></svg></div>
+      <div class="topic-stats"><div class="topic-stat"><span class="topic-stat-num">38</span><span class="topic-stat-label">Dot points</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Parts</span></div><div class="topic-stat"><span class="topic-stat-num">2</span><span class="topic-stat-label">Stages</span></div><div class="topic-stat"><span class="topic-stat-num">10</span><span class="topic-stat-label">Outcomes</span></div></div>
+      <nav class="topic-parts" aria-label="Parts of this focus area"><a class="topic-part" href="#everyday-data-uses" data-sections="everyday-data-uses,data-types-uses,data-vs-information,small-big-datasets,collection-methods,collection-challenges,collection-usefulness"><span class="topic-part-num">Part 1</span><span class="topic-part-name">Identifying and defining</span><span class="topic-part-count">7 dot points →</span></a><a class="topic-part" href="#analysis-uses" data-sections="analysis-uses,plan-data-collection,sensitive-data-secure,security-collected-data,keep-data-safe,programs-process-data,data-analysis-tools,show-data-digital,survey-questions,survey-data-collection,spreadsheet-formulas,read-graphs-tables,data-everyday-life,plan-collection-team"><span class="topic-part-num">Part 2</span><span class="topic-part-name">Researching and planning</span><span class="topic-part-count">14 dot points →</span></a><a class="topic-part" href="#manage-time-resources" data-sections="manage-time-resources,help-collect-data,collect-share-results,spot-patterns,graph-chart-table,software-show-data,display-of-data,patterns-spreadsheets,highlight-data-links,simple-database,present-collected-data,why-data-security"><span class="topic-part-num">Part 3</span><span class="topic-part-name">Producing and implementing</span><span class="topic-part-count">12 dot points →</span></a><a class="topic-part" href="#data-helpful-tool" data-sections="data-helpful-tool,data-model-checks,check-database-works,share-test-results,careers-analysing-data"><span class="topic-part-num">Part 4</span><span class="topic-part-name">Testing and evaluating</span><span class="topic-part-count">5 dot points →</span></a></nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Part 1 — Identifying and defining</li>
+        <li><a href="#everyday-data-uses"><span class="toc-num">1</span>Everyday Uses of Data</a></li>
+        <li><a href="#data-types-uses"><span class="toc-num">2</span>Types of Data and Their Uses</a></li>
+        <li><a href="#data-vs-information"><span class="toc-num">3</span>Data and Information Are Different</a></li>
+        <li><a href="#small-big-datasets"><span class="toc-num">4</span>Small and Big Datasets</a></li>
+        <li><a href="#collection-methods"><span class="toc-num">5</span>Ways to Collect and Record Data</a></li>
+        <li><a href="#collection-challenges"><span class="toc-num">6</span>Problems When Collecting Data</a></li>
+        <li><a href="#collection-usefulness"><span class="toc-num">7</span>Which Collection Method Works Best</a></li>
+        <li class="sidebar-label">Part 2 — Researching and planning</li>
+        <li><a href="#analysis-uses"><span class="toc-num">8</span>What Data Analysis Is Used For</a></li>
+        <li><a href="#plan-data-collection"><span class="toc-num">9</span>Planning to Collect Data</a></li>
+        <li><a href="#sensitive-data-secure"><span class="toc-num">10</span>Keeping Sensitive Data Secure</a></li>
+        <li><a href="#security-collected-data"><span class="toc-num">11</span>Security of Collected Data</a></li>
+        <li><a href="#keep-data-safe"><span class="toc-num">12</span>Simple Ways to Keep Data Safe</a></li>
+        <li><a href="#programs-process-data"><span class="toc-num">13</span>How Programs Handle Data</a></li>
+        <li><a href="#data-analysis-tools"><span class="toc-num">14</span>Trying Data-Analysis Tools</a></li>
+        <li><a href="#show-data-digital"><span class="toc-num">15</span>Showing Data With Digital Tools</a></li>
+        <li><a href="#survey-questions"><span class="toc-num">16</span>Writing Survey Questions</a></li>
+        <li><a href="#survey-data-collection"><span class="toc-num">17</span>Collecting Data With a Survey</a></li>
+        <li><a href="#spreadsheet-formulas"><span class="toc-num">18</span>Using Spreadsheet Formulas</a></li>
+        <li><a href="#read-graphs-tables"><span class="toc-num">19</span>Reading Graphs, Tables and Charts</a></li>
+        <li><a href="#data-everyday-life"><span class="toc-num">20</span>Data in Everyday Life</a></li>
+        <li><a href="#plan-collection-team"><span class="toc-num">21</span>Planning Data Collection as a Team</a></li>
+        <li class="sidebar-label">Part 3 — Producing and implementing</li>
+        <li><a href="#manage-time-resources"><span class="toc-num">22</span>Managing Time and Resources</a></li>
+        <li><a href="#help-collect-data"><span class="toc-num">23</span>Helping to Collect Data</a></li>
+        <li><a href="#collect-share-results"><span class="toc-num">24</span>Collecting Data and Sharing Results</a></li>
+        <li><a href="#spot-patterns"><span class="toc-num">25</span>Spotting Patterns in Collected Data</a></li>
+        <li><a href="#graph-chart-table"><span class="toc-num">26</span>Making a Graph, Chart or Table</a></li>
+        <li><a href="#software-show-data"><span class="toc-num">27</span>Choosing Software to Show Data</a></li>
+        <li><a href="#display-of-data"><span class="toc-num">28</span>Making a Display of Data</a></li>
+        <li><a href="#patterns-spreadsheets"><span class="toc-num">29</span>Finding Patterns With Spreadsheets</a></li>
+        <li><a href="#highlight-data-links"><span class="toc-num">30</span>Highlighting Links Between Data</a></li>
+        <li><a href="#simple-database"><span class="toc-num">31</span>Making a Simple Database</a></li>
+        <li><a href="#present-collected-data"><span class="toc-num">32</span>Presenting Collected Data</a></li>
+        <li><a href="#why-data-security"><span class="toc-num">33</span>Why Data Security Matters</a></li>
+        <li class="sidebar-label">Part 4 — Testing and evaluating</li>
+        <li><a href="#data-helpful-tool"><span class="toc-num">34</span>Data as a Helpful Tool</a></li>
+        <li><a href="#data-model-checks"><span class="toc-num">35</span>Setting Checks for Data Models</a></li>
+        <li><a href="#check-database-works"><span class="toc-num">36</span>Checking a Database Works</a></li>
+        <li><a href="#share-test-results"><span class="toc-num">37</span>Sharing Test Results</a></li>
+        <li><a href="#careers-analysing-data"><span class="toc-num">38</span>Jobs That Use Data</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="core topic-breakout" aria-label="Topic introduction">
+          <span class="breakout-label">Why this matters now</span>
+          <p>A shop counts what it sells each day. A sports team writes down every score it gets. People use this data to make better choices.</p>
+          <p>You will learn how to collect data carefully. You will use simple spreadsheet formulas to add up numbers. You will also learn why sensitive data needs to stay secure.</p>
+          <p>You can draw, point or speak your answers. A helper can write for you.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you learn</span> What list could you add up or count to learn something new?</p>
+        </aside>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  IDENTIFYING AND DEFINING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 1</span>
+          <span class="part-name">Identifying and defining</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>data</strong>. Data is facts or numbers. You meet data every day, even when you do not notice it.</p>
+          <p>You will learn where data comes from and how people collect it. You will also learn why some ways of collecting data work better than others.</p>
+          <p class="breakout-question">What data did you use or record today, without noticing?</p>
+        </aside>
+
+        <section id="everyday-data-uses">
+          <h2 class="syllabus-phase">Everyday Uses of Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> common everyday uses of data and of analysing data</em></p>
+
+          <p><strong>Data</strong> is a set of facts or numbers. <strong>Analysing data</strong> means looking closely at it to learn something.</p>
+          <p>You use data every day, often without noticing. A weather app shows the temperature for tomorrow. A shop counts how many of each item it sold.</p>
+          <p>Analysing data helps people make better choices every day. A sports coach looks at scores to pick the team. A café looks at sales to decide what to make more of.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper and a pencil. Draw, point or say instead of writing. Ask someone to read it aloud.<ol><li>Write three things you did yesterday that used data.</li><li>For each one, write what the data helped you decide.</li><li>Read your list aloud to a partner.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-types-uses">
+          <h2 class="syllabus-phase">Types of Data and Their Uses</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> various types of data and their uses</em></p>
+
+          <p>Data comes in different <strong>types</strong>, each with its own uses. The type tells you what kind of data it is.</p>
+          <ul>
+          <li><strong>Text</strong> is words, such as a name or a favourite colour.</li>
+          <li><strong>Numbers</strong> are counts or measurements, such as 12 students or 150 centimetres.</li>
+          <li><strong>Dates and times</strong> show when something happens, such as a birthday or a start time.</li>
+          <li><strong>Yes or no</strong> data answers one question, such as "Did you bring a lunch?"</li>
+          </ul>
+          <p>Knowing the type helps you pick the right tool. You can find the total of a set of scores. You can sort a list of names from A to Z.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper or cards. Draw, point or say instead of writing.<ol><li>Write four facts about your favourite game, such as the score.</li><li>Next to each fact, write text, number, date or yes or no.</li><li>Say one thing you could do with each type.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-vs-information">
+          <h2 class="syllabus-phase">Data and Information Are Different</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> differences between data and information</em></p>
+
+          <p><strong>Data</strong> is facts or numbers on their own. <strong>Information</strong> is the meaning you get when data is explained.</p>
+          <p>Imagine a list of four numbers: 14, 16, 15 and 18. On its own, that list is only data.</p>
+          <p>Now add a label: they are books that four students read. Now you know what the numbers mean, so this is information.</p>
+          <p>The same numbers can mean different things with a different label.</p>
+          <div class="callout tip"><strong>Try this</strong> Use five numbers from a game score or made-up numbers. Draw, point or say instead of writing.<ol><li>Write the five numbers on paper. These are your data.</li><li>Write one sentence that says what the numbers mean. This is your information.</li><li>Say which part is data and which part is information.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="small-big-datasets">
+          <h2 class="syllabus-phase">Small and Big Datasets</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> small and big datasets</em></p>
+
+          <p>A <strong>dataset</strong> is a set of data that belongs together. For example, all test scores from one class form a dataset.</p>
+          <p>A <strong>small dataset</strong> has only a few items, such as ten scores. You can check a small dataset by hand.</p>
+          <p>A <strong>big dataset</strong> has many thousands of items. For example, a large shop has every sale from one year. A computer program is usually used to handle it.</p>
+          <p>Size is not the only thing that matters. A small, careful dataset can still answer a question well.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper and a pencil. Draw, point or say instead of writing.<ol><li>Write ten numbers, such as the minutes you read each night this week.</li><li>Count the numbers. Say whether this is a small or big dataset.</li><li>Describe a big dataset on the same topic. For example, a year of reading minutes for a whole school.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="collection-methods">
+          <h2 class="syllabus-phase">Ways to Collect and Record Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> methods of data collection and recording</em></p>
+
+          <p><strong>Collecting data</strong> means gathering facts or numbers from people or things. <strong>Recording data</strong> means saving it, so you can use it later.</p>
+          <p>Here are four common methods, each for a different job.</p>
+          <ul>
+          <li><strong>Survey</strong>: asking people the same questions.</li>
+          <li><strong>Observation</strong>: watching and counting what happens.</li>
+          <li><strong>Measurement</strong>: using a tool, such as a ruler, timer or thermometer.</li>
+          <li><strong>Automatic recording</strong>: a device, such as a step counter, saves data by itself.</li>
+          </ul>
+          <p>For example, a class wants to know how students get to school. It could ask each student with a survey. Or it could count students at the school gate.</p>
+          <p>A tally is a count made with marks.</p>
+          <div class="callout tip"><strong>Try this</strong> Use coins or pictures of fruit.<ol><li>Pick a question, such as which fruit your friends like best.</li><li>Make a tally on paper. Put one mark for each answer.</li><li>Say what method you used to collect the answers.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="collection-challenges">
+          <h2 class="syllabus-phase">Problems When Collecting Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> challenges in the collection of data</em></p>
+
+          <p>Collecting data is not always easy, and some problems are common. Planning can help you avoid many of these problems.</p>
+          <ul>
+          <li>People may not answer honestly.</li>
+          <li>Some people do not want to take part.</li>
+          <li>Someone may write a number wrongly.</li>
+          <li>Some answers may be left blank.</li>
+          </ul>
+          <p>For example, a survey asks 20 students about screen time. Two students leave some of the questions blank. Now the results are less complete than planned.</p>
+          <p>Private data needs extra care and respect from everyone. Ask people before you collect anything about them. If you are unsure, ask a trusted adult.</p>
+          <div class="callout tip"><strong>Try this</strong> Make a practice survey with two questions. Draw, point or say instead of writing.<ol><li>Write two short questions on paper.</li><li>With your teacher’s okay, ask one classmate. Watch for questions they find hard.</li><li>Change any question that caused a problem. Then try again.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="collection-usefulness">
+          <h2 class="syllabus-phase">Which Collection Method Works Best</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Compare</strong> the usefulness of different methods of data collection</em></p>
+
+          <p>To compare two methods, ask three simple questions:</p>
+          <ul>
+          <li>Is it quick to do?</li>
+          <li>Is it accurate, meaning close to the truth?</li>
+          <li>Is it easy for people to take part?</li>
+          </ul>
+          <p>For example, a survey is quick for favourite foods. A timer is more accurate for measuring a walk.</p>
+          <div class="table-wrap"><table><thead><tr><th>Method</th><th>Good for</th><th>Watch out for</th></tr></thead><tbody><tr><td>Survey</td><td>Opinions</td><td>People may not answer honestly</td></tr><tr><td>Measurement</td><td>Exact amounts</td><td>The tool must work properly</td></tr><tr><td>Observation</td><td>What people actually do</td><td>The watcher may miss things</td></tr></tbody></table></div>
+          <div class="callout tip"><strong>Try this</strong> Use the table above.<ol><li>Pick a question, such as how students get to school.</li><li>Name two methods that could answer it.</li><li>Say which is quicker and which is more accurate.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> You can show this skill in one of these ways:<ul><li>Point to data on a chart and say what it shows.</li><li>Draw a tally and say what it counts.</li><li>Say one everyday example of data.</li></ul></div>
+        </section>
+
+        <div class="quiz" data-quiz="lsd-1"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  RESEARCHING AND PLANNING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 2</span>
+          <span class="part-name">Researching and planning</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>planning</strong> and <strong>keeping data safe</strong>. A good plan saves time. Keeping data safe protects the people who shared it.</p>
+          <p>You will learn how to write survey questions, use spreadsheet formulas and read charts.</p>
+          <p class="breakout-question">Before you ask anyone a question, what should you plan first?</p>
+        </aside>
+
+        <section id="analysis-uses">
+          <h2 class="syllabus-phase">What Data Analysis Is Used For</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> the uses for data analysis</em></p>
+
+          <p><strong>Data analysis</strong> means looking at data to find answers to questions. People use it to solve problems and make choices.</p>
+          <p>Here are some common uses of data analysis:</p>
+          <ul>
+          <li>To find the most common answer, such as the most popular sport.</li>
+          <li>To compare two groups, such as sales in two different shops.</li>
+          <li>To spot a pattern, such as the busiest time at a library.</li>
+          <li>To decide what to do next, such as which snack to stock.</li>
+          </ul>
+          <p>A canteen asks 100 students which lunch they like best. It counts the answers, then decides which lunch to make more of.</p>
+          <p>A pattern is a clue, not always a proof.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper, or made-up data on a device. Draw, point or say instead of writing.<ol><li>Write the favourite food of five made-up people.</li><li>Count how many people chose each food.</li><li>Say which food is most popular. You have just done a simple analysis.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="plan-data-collection">
+          <h2 class="syllabus-phase">Planning to Collect Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em>Collaboratively <strong>plan</strong> the collection of data for a particular purpose</em></p>
+
+          <p>Good data always starts with a clear plan. A plan says what you want to find out and how.</p>
+          <p>A simple plan has five parts:</p>
+          <ol>
+          <li>The <strong>purpose</strong>, or why you need the data. For example, to choose a school lunch.</li>
+          <li>The <strong>question</strong> you will ask.</li>
+          <li>The <strong>method</strong>, such as a survey or a tally.</li>
+          <li>The <strong>people</strong> or things you will collect from, and how many.</li>
+          <li>Where the data will be <strong>saved</strong>.</li>
+          </ol>
+          <p>Data about Aboriginal and Torres Strait Islander people needs community guidance. Ask the community how they would like to be involved.</p>
+          <p>If your plan has personal details, tell a trusted adult first.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper and pretend details only. Draw, point or say instead of writing.<ol><li>Write the purpose. For example, "Choose a new lunch for the canteen."</li><li>Write one question and three answer choices.</li><li>Write who you will ask and how many people. For example, ten students.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="sensitive-data-secure">
+          <h2 class="syllabus-phase">Keeping Sensitive Data Secure</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> that data is sensitive and needs to be stored securely</em></p>
+
+          <p><strong>Sensitive data</strong> could hurt someone if other people saw it. Examples include a home address, a phone number and health details.</p>
+          <p>Some information about a group can be sensitive too. Data about Aboriginal and Torres Strait Islander communities is one example. Ask for community guidance before you share it.</p>
+          <p>Sensitive data must always be stored in a secure way. This means only the right people can see it. It is also protected by a password or a locked folder.</p>
+          <p>If you are not sure, ask a trusted adult first.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper and a pencil. Draw, point or say instead of writing.<ol><li>List five kinds of data you might collect, such as names, ages or favourite colours.</li><li>Mark any item that is sensitive.</li><li>Ask a trusted adult to check your list.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="security-collected-data">
+          <h2 class="syllabus-phase">Security of Collected Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> security of data and its collection</em></p>
+
+          <p><strong>Security</strong> means keeping data safe from people who should not see it. It also means not losing the data by accident.</p>
+          <p>Security starts at the very beginning of a data project. Think about what you collect and why.</p>
+          <p>Here are three ways to protect collected data:</p>
+          <ul>
+          <li>Only collect the data you need.</li>
+          <li>Ask people for permission before you collect data about them.</li>
+          <li>Delete data when you no longer need it.</li>
+          </ul>
+          <p>For example, a class survey asks for each student’s name and age. The teacher only needs the ages for the chart. So the survey should not ask for names.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a paper form, with a teacher. Ask someone to read it aloud.<ol><li>Read each question. Ask yourself: do we really need this answer?</li><li>Mark any question that asks for a personal detail.</li><li>Tell a trusted adult if a form asks for a home address or phone number.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="keep-data-safe">
+          <h2 class="syllabus-phase">Simple Ways to Keep Data Safe</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Demonstrate</strong> ways to keep data safe</em></p>
+
+          <p>You can keep data safe with simple habits.</p>
+          <ul>
+          <li>Use a strong password. A strong password is long and hard to guess.</li>
+          <li>Never share your password, even with a friend.</li>
+          <li>Lock your device when you step away.</li>
+          <li>Log out of shared computers, such as those at a library.</li>
+          <li>Make a backup copy, so a lost file can be restored.</li>
+          </ul>
+          <p>Priya saves her survey to a school folder. She locks her tablet when she leaves her desk.</p>
+          <p>Never share a password, a home address or a phone number online. If something looks wrong, tell a trusted adult straight away.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a picture of a phone or tablet.<ol><li>Point to the lock screen. Say why it is there.</li><li>Say three things you should do to keep the device safe.</li><li>Say what to do if the device goes missing. Tell a trusted adult.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="programs-process-data">
+          <h2 class="syllabus-phase">How Programs Handle Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> how programs process data</em></p>
+
+          <p>A <strong>program</strong> is a set of instructions for a computer. A program takes in data, works on it and gives a result.</p>
+          <p>Programmers often think about a program in three parts:</p>
+          <ul>
+          <li><strong>Input</strong> is the data that goes in, such as numbers typed into a calculator.</li>
+          <li><strong>Process</strong> is what the program does with the data, such as adding the numbers.</li>
+          <li><strong>Output</strong> is the result, such as the total on the screen.</li>
+          </ul>
+          <p>A bus timetable app works in the same way. You type in the name of your stop. The app looks up the next bus times. It then shows the result on the screen.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a calculator, or paper and a pencil. Draw, point or say instead of writing.<ol><li>Write two numbers, such as 4 and 5. These are the input.</li><li>Add them together. This is the process.</li><li>Write the total. This is the output. Say what each step did.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-analysis-tools">
+          <h2 class="syllabus-phase">Trying Data-Analysis Tools</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Engage</strong> with different data-analysis tools</em></p>
+
+          <p>A <strong>data-analysis tool</strong> helps you look at data and find answers. Some tools use paper, and others use a device.</p>
+          <ul>
+          <li><strong>A tally</strong> on paper counts items with marks.</li>
+          <li><strong>A spreadsheet</strong> uses rows and columns to sort, total and chart data.</li>
+          <li><strong>A database</strong> keeps data in tables and can search for records.</li>
+          <li><strong>An online chart tool</strong> turns a table of numbers into a chart.</li>
+          </ul>
+          <p>Your teacher will show you which tools you can use. Choose the tool that suits your question best.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper, then a spreadsheet, with teacher help. Draw, point or say instead of writing.<ol><li>Count five answers using a tally on paper.</li><li>Type the same five answers into a spreadsheet.</li><li>Say which tool was quicker, and why.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="show-data-digital">
+          <h2 class="syllabus-phase">Showing Data With Digital Tools</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Demonstrate</strong> how different data is displayed using digital tools</em></p>
+
+          <p>Different kinds of data suit different types of display. A display is a picture or table that shows data clearly.</p>
+          <ul>
+          <li>A <strong>bar graph</strong> compares amounts, such as favourite sports.</li>
+          <li>A <strong>pie chart</strong> shows parts of a whole, such as how a class travels to school.</li>
+          <li>A <strong>line graph</strong> shows change over time, such as the temperature each day.</li>
+          <li>A <strong>table</strong> lists exact values in rows and columns.</li>
+          </ul>
+          <p>A spreadsheet can make all of these from one set of data.</p>
+          <p>Pick the display that answers your question best.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a spreadsheet with a teacher, or draw on paper. Draw, point or say instead of writing.<ol><li>Type five numbers into one column of a spreadsheet.</li><li>Use the chart tool to make a bar graph from the numbers.</li><li>Add a title that says what the graph shows.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="survey-questions">
+          <h2 class="syllabus-phase">Writing Survey Questions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COM-01, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Participate</strong> in composing questions for an online questionnaire or survey</em></p>
+
+          <p>A <strong>survey</strong> asks people the same questions to learn about them.</p>
+          <p>A good survey question is clear, short and fair. Keep these four simple tips in mind when you write:</p>
+          <ul>
+          <li>Use plain words that everyone knows.</li>
+          <li>Ask about one thing at a time.</li>
+          <li>Give clear answer choices.</li>
+          <li>Do not lead people to an answer.</li>
+          </ul>
+          <p>For example, "Do you love our great new menu?" is unfair. A fairer question is: What do you think of the new menu?</p>
+          <p>Keep personal questions out of your survey altogether. Avoid asking for names, addresses or phone numbers. Check any online form with a trusted adult first.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper, with a classmate. Draw, point or say instead of writing.<ol><li>Write one question about school, such as "What is your favourite school sport?"</li><li>Write three answer choices, such as netball, soccer or athletics.</li><li>Ask a classmate if the question is clear.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="survey-data-collection">
+          <h2 class="syllabus-phase">Collecting Data With a Survey</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Collect</strong> various datasets using an online questionnaire or survey for visual analysis</em></p>
+
+          <p>Once your survey is ready, collect the answers. Share it only with the people in your plan.</p>
+          <ol>
+          <li>Share the survey with the people in your plan.</li>
+          <li>Keep a count of how many people answer.</li>
+          <li>Save all the answers in one place, such as a spreadsheet.</li>
+          <li>Look for mistakes, such as a blank answer or a number that is far too big.</li>
+          </ol>
+          <p>For example, a class survey about favourite fruit gets 24 answers. The teacher saves all the answers in a spreadsheet. Then the class makes a bar graph to see the results.</p>
+          <p>Looking closely at a chart is called visual analysis.</p>
+          <div class="callout tip"><strong>Try this</strong> Use five people you know, with a teacher’s okay. Draw, point or say instead of writing.<ol><li>Ask each person one question from your survey.</li><li>Write each answer in a column on paper or in a spreadsheet.</li><li>Make a simple bar graph of the answers. Describe what you see.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="spreadsheet-formulas">
+          <h2 class="syllabus-phase">Using Spreadsheet Formulas</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> formulas in a spreadsheet to analyse datasets</em></p>
+
+          <p>A <strong>cell</strong> is one box in a spreadsheet. A <strong>formula</strong> is an instruction typed into a cell. Every formula starts with an equals sign (=).</p>
+          <p>Formulas help a spreadsheet do the sums for you. Here are three useful formulas you can try:</p>
+          <ul>
+          <li><strong>=SUM(B2:B6)</strong> adds the numbers in cells B2 to B6.</li>
+          <li><strong>=AVERAGE(B2:B6)</strong> finds the average, which is the typical value.</li>
+          <li><strong>=MAX(B2:B6)</strong> finds the largest number in those cells.</li>
+          </ul>
+          <p>For example, cells B2 to B4 hold 12, 15 and 18. The formula =SUM(B2:B4) gives a total of 45.</p>
+          <p>Then check whether the answer looks sensible for your numbers.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a spreadsheet, with teacher help. Draw, point or say instead of writing.<ol><li>Type five numbers into cells B2 to B6.</li><li>In cell B7, type =SUM(B2:B6) and press Enter.</li><li>Add the numbers on paper. Does your answer match?</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="read-graphs-tables">
+          <h2 class="syllabus-phase">Reading Graphs, Tables and Charts</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore and describe</strong> datasets in displayed graphs, tables or charts</em></p>
+
+          <p>Before you read a chart, look at its <strong>title</strong>. The title tells you what the chart is about.</p>
+          <p>Next, check these three parts of the chart:</p>
+          <ol>
+          <li>The <strong>axes</strong>, which are the lines along the bottom and the side of a graph.</li>
+          <li>The labels on the axes, which tell you what each axis measures.</li>
+          <li>The <strong>key</strong>, which tells you what each colour means.</li>
+          </ol>
+          <p>Then describe what the chart shows, in your own words. Name the biggest number, the smallest number and any clear pattern. For example, "Bananas were the most popular fruit."</p>
+          <div class="callout tip"><strong>Try this</strong> Use a bar graph from a school book or a device.<ol><li>Point to the title. Say what the graph is about.</li><li>Find the tallest bar. Say what it shows.</li><li>Find the shortest bar. Say what it shows.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-everyday-life">
+          <h2 class="syllabus-phase">Data in Everyday Life</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COM-01, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Communicate</strong> how data can be used in everyday situations</em></p>
+
+          <p>Data helps people make many of their everyday choices. Using data this way is common in many places.</p>
+          <ul>
+          <li>A player counts goals each game, to see how their play is improving.</li>
+          <li>A family compares its power bills each month, to spot big changes.</li>
+          <li>A café tracks hot drink sales, to decide how many to make on a cold day.</li>
+          <li>A library counts borrowed books, to choose which new books to buy.</li>
+          </ul>
+          <p>Telling others how data helps is called communicating.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a notebook or a note on a device.<ol><li>Pick one choice you make each day, such as what to pack for lunch.</li><li>Name one piece of data that could help. For example, the weather.</li><li>Tell a friend your choice. Explain the data you used.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="plan-collection-team">
+          <h2 class="syllabus-phase">Planning Data Collection as a Team</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em>Collaboratively <strong>plan</strong> the collection of data for a particular purpose</em></p>
+
+          <p>Everyone shares ideas, and the group agrees on one plan.</p>
+          <p>A good team plan follows these four steps:</p>
+          <ol>
+          <li>Each person shares one idea.</li>
+          <li>Listen to every idea before you decide.</li>
+          <li>Agree on one question, one method and one date to finish.</li>
+          <li>Give each person a job, such as asking questions or recording answers.</li>
+          </ol>
+          <p>Write the plan down so everyone can see it. If it has personal details, ask a trusted adult to check it.</p>
+          <div class="callout tip"><strong>Try this</strong> Use cards and a small group of three. Draw, point or say instead of writing.<ol><li>Each person writes one question.</li><li>Choose one question together, and say why.</li><li>Write one job for each person on a card.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Show this skill in one of these ways:<ul><li>Point to the purpose and the question on a plan.</li><li>Draw a plan with four labelled boxes.</li><li>Say one idea you shared with your group, and why.</li></ul></div>
+        </section>
+
+        <div class="quiz" data-quiz="lsd-2"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  PRODUCING AND IMPLEMENTING                            -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 3</span>
+          <span class="part-name">Producing and implementing</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>making</strong> things with data. You will plan your time, collect data and make charts, tables and databases.</p>
+          <p>You will also look for patterns. A pattern can change how someone uses an app or a product.</p>
+          <p class="breakout-question">What would you make first if you had a data project to finish?</p>
+        </aside>
+
+        <section id="manage-time-resources">
+          <h2 class="syllabus-phase">Managing Time and Resources</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> a scaffold to manage resources and time to complete a data project</em></p>
+
+          <p>A <strong>scaffold</strong> is a plan that breaks a big job into steps. It helps you finish the job on time.</p>
+          <p><strong>Resources</strong> are the things you use to finish a job. Time, paper, devices and people are all resources.</p>
+          <p>For example, a data project is due in four weeks. A student writes four steps: collect, check, chart and present. Each step gets about one week of work.</p>
+          <p>Check your plan at the end of each week. If a step runs late, adjust the plan and ask for help.</p>
+          <div class="callout tip"><strong>Try this</strong> Use sticky notes or paper squares. Draw, point or say instead of writing.<ol><li>Write the four steps of a data project on separate notes.</li><li>Put the notes in order. Write a day or week beside each one.</li><li>Move each note to a Done pile when the step is finished.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="help-collect-data">
+          <h2 class="syllabus-phase">Helping to Collect Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Participate</strong> in the collection of data</em></p>
+
+          <p>You can help collect data, even if you are not the leader. Every job matters when the data needs to be right.</p>
+          <p>There are many ways you can help out:</p>
+          <ul>
+          <li>Handing out survey forms.</li>
+          <li>Counting answers with a tally.</li>
+          <li>Measuring with a ruler or timer.</li>
+          <li>Writing results into a spreadsheet.</li>
+          </ul>
+          <p>Always follow the plan your group agreed on. If you think the plan should change, tell the leader first.</p>
+          <p>For example, Omar hands out the survey forms. Priya counts all the ticks on each form. Their teacher then checks the final totals carefully.</p>
+          <div class="callout tip"><strong>Try this</strong> Use ten buttons or coins, with a partner.<ol><li>Ask your teacher which collection job you can do.</li><li>Practise the job with the buttons. For example, count them into groups.</li><li>Check your count with a partner. If the numbers do not match, count again.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="collect-share-results">
+          <h2 class="syllabus-phase">Collecting Data and Sharing Results</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Collect</strong> data and communicate the results</em></p>
+
+          <p>After you collect data, share what you found clearly. Good results are easy to read and easy to check.</p>
+          <ol>
+          <li>Write the question you asked, and how many people answered.</li>
+          <li>Show the answers in a table or a chart.</li>
+          <li>Write one or two sentences that say what the data shows.</li>
+          </ol>
+          <p>For example, 12 of 20 students like apples best. So apples are the most popular fruit in that survey.</p>
+          <p>When you share results, leave out names and personal details. Tell a trusted adult before you post results online.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a practice set of answers on paper. Draw, point or say instead of writing. Ask someone to read it aloud.<ol><li>Pick five answers from a practice survey, such as favourite fruit.</li><li>Draw a table with two columns: answer and number of people.</li><li>Count each answer and fill in the table.</li><li>Read one sentence aloud that says what the table shows.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="spot-patterns">
+          <h2 class="syllabus-phase">Spotting Patterns in Collected Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Interpret</strong> the collected data and find patterns that may affect a user’s interaction with a program or product</em></p>
+
+          <p>A <strong>pattern</strong> is something that repeats or stands out in data. For example, the same answer comes up again and again.</p>
+          <p><strong>Interpreting</strong> data means explaining what it could mean. Ask yourself why this pattern might be happening.</p>
+          <p>For example, a canteen app records which screen users visit. Many users leave the app at the payment screen. This pattern gives a useful clue about the app. Maybe the payment screen is hard to use.</p>
+          <p>A pattern is a clue, not a final answer. Test your idea before you change a product.</p>
+          <div class="callout tip"><strong>Try this</strong> Use seven made-up numbers. Draw, point or say instead of writing.<ol><li>Write seven numbers, one for each day. These are made-up minutes of app use.</li><li>Find the highest number and the lowest number.</li><li>Say one reason the pattern might happen. Say that it is only a guess.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="graph-chart-table">
+          <h2 class="syllabus-phase">Making a Graph, Chart or Table</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> collected data from an online questionnaire or spreadsheet to develop a graph, chart or table using appropriate digital tools and technologies</em></p>
+
+          <p>Choose the display that fits your data best. A bar graph compares different groups, such as favourite sports. A line graph shows how things change over time. A table lists exact numbers in rows and columns.</p>
+          <p>Here is a simple worked example to follow. A class survey finds these four favourite sports.</p>
+          <div class="table-wrap"><table><thead><tr><th>Sport</th><th>Number of students</th></tr></thead><tbody><tr><td>Netball</td><td>8</td></tr><tr><td>Soccer</td><td>6</td></tr><tr><td>Athletics</td><td>4</td></tr><tr><td>Swimming</td><td>2</td></tr></tbody></table></div>
+          <ol>
+          <li>Type the sport names in one column and the numbers in the next column.</li>
+          <li>Select the names and numbers together.</li>
+          <li>Use the chart tool to choose a bar graph.</li>
+          <li>Add a title, and label each axis.</li>
+          </ol>
+          <p>Check the numbers against your survey before you share the chart.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a spreadsheet, with teacher help. Draw, point or say instead of writing.<ol><li>Type four labels and four numbers into a spreadsheet.</li><li>Choose a bar graph from the chart tool.</li><li>Add a title. Say what the graph shows.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="software-show-data">
+          <h2 class="syllabus-phase">Choosing Software to Show Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Select</strong> the most appropriate software or hardware to display data</em></p>
+
+          <p><strong>Software</strong> is the programs you use on a device. <strong>Hardware</strong> is equipment you can touch, such as a screen or printer.</p>
+          <p>The right choice depends on who will see the data and how. Ask yourself these three questions before you choose:</p>
+          <ul>
+          <li>Will the data be shown to a whole class?</li>
+          <li>Does someone need a paper copy?</li>
+          <li>Will the data need to change later?</li>
+          </ul>
+          <p>For example, a bar graph on a projector suits a whole class. A printed copy suits each student who wants to keep one.</p>
+          <p>A spreadsheet suits data that might change later.</p>
+          <div class="callout tip"><strong>Try this</strong> Use three cards, with a teacher. Draw, point or say instead of writing.<ol><li>Write three display jobs on cards. For example, show a class or print a copy.</li><li>Next to each job, write one tool that could do it.</li><li>Pick one job. Say why that tool fits best.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="display-of-data">
+          <h2 class="syllabus-phase">Making a Display of Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Create</strong> a display for data collected</em></p>
+
+          <p>A <strong>display</strong> shows data so people can see the main idea quickly. A chart, a table or a poster can all be displays.</p>
+          <p>To make a clear display, follow these steps:</p>
+          <ol>
+          <li>Write a title that says what the data is about.</li>
+          <li>Add your chart or table.</li>
+          <li>Write one key finding in a short sentence.</li>
+          <li>Use clear colours and large, easy-to-read text.</li>
+          </ol>
+          <p>For example, a display could be titled "Favourite Fruit in Our Class." It shows a bar graph of apples, bananas and grapes. Its key finding says that apples are the most popular.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a sheet of paper and coloured pens. Draw, point or say instead of writing.<ol><li>Write a title at the top of the paper.</li><li>Draw four bars of different heights. Write a number under each bar.</li><li>Write one key finding under the bars. Show it to a friend.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="patterns-spreadsheets">
+          <h2 class="syllabus-phase">Finding Patterns With Spreadsheets</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> data patterns using spreadsheets related to real-world scenarios</em></p>
+
+          <p>A spreadsheet can sort, filter and total data. These tools help you spot patterns more quickly.</p>
+          <ul>
+          <li><strong>Sort</strong> puts rows in order, such as from highest to lowest.</li>
+          <li><strong>Filter</strong> shows only the rows that match, such as one day of the week.</li>
+          <li><strong>Total</strong> adds up numbers, using a formula such as =SUM.</li>
+          </ul>
+          <p>Here is a worked example using made-up data. A school canteen records lunches sold each day for two weeks. A student sorts the rows by lunch type, then totals each type. The totals show which lunch sold the most.</p>
+          <p>Ask a question about any pattern you see. For example, does one day always sell more?</p>
+          <div class="callout tip"><strong>Try this</strong> Use a spreadsheet, with teacher help. Draw, point or say instead of writing.<ol><li>Type ten made-up sales numbers, with a day beside each one.</li><li>Sort the rows from highest to lowest.</li><li>Say which day sold the most. Say one pattern you can see.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="highlight-data-links">
+          <h2 class="syllabus-phase">Highlighting Links Between Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Highlight</strong> patterns and relationships between sets of data and information</em></p>
+
+          <p>A <strong>relationship</strong> is when two sets of data change together. For example, one set might go up when the other goes up.</p>
+          <p>To <strong>highlight</strong> a link, make it easy to see. You can colour cells, circle a chart point or add a note.</p>
+          <p>Imagine a made-up shop with two lists of data. One list shows the hours of sun each day. Another list shows ice creams sold each day. When sun goes up, sales may go up too.</p>
+          <p>Remember that two things can change together without one causing the other. Always check before you claim a link is a cause.</p>
+          <div class="callout tip"><strong>Try this</strong> Use two lists of five made-up numbers on paper. Draw, point or say instead of writing.<ol><li>Write the two lists side by side.</li><li>Colour the highest number in each list with the same colour.</li><li>Say whether the two lists seem to go up and down together.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="simple-database">
+          <h2 class="syllabus-phase">Making a Simple Database</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Produce</strong> a flat-file database using database software related to real-world scenarios</em></p>
+
+          <p>A <strong>database</strong> stores data in tables, so it can be searched. A <strong>flat-file database</strong> uses just one table of data.</p>
+          <p>Know these two key words:</p>
+          <ul>
+          <li>A <strong>field</strong> is one column. It holds one kind of data, such as a title.</li>
+          <li>A <strong>record</strong> is one row. It holds all the data about one item.</li>
+          </ul>
+          <p>A made-up book list has three fields: Title, Author and Year.</p>
+          <ol>
+          <li>Decide the fields you need.</li>
+          <li>Type the field names across the top row.</li>
+          <li>Type one record in each row.</li>
+          </ol>
+          <p>Use only made-up data when you are practising. Never store real names or phone numbers. If you are unsure, tell a trusted adult.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper or a spreadsheet, with teacher help. Draw, point or say instead of writing.<ol><li>Write three field names: Toy Name, Colour and Size.</li><li>Add three records, using made-up toys.</li><li>Find one record. Say which fields helped you find it.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="present-collected-data">
+          <h2 class="syllabus-phase">Presenting Collected Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COM-01, CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Collect</strong> data and present it using appropriate software</em></p>
+
+          <p><strong>Presenting</strong> means showing your data to other people in a clear way. Good presentations are short, accurate and easy to follow.</p>
+          <p>Pick software that suits who will see your work. A slide program can show the chart while you talk.</p>
+          <ol>
+          <li>Check your data again before you present.</li>
+          <li>Make one slide or one poster with one chart on it.</li>
+          <li>Write one sentence that gives the main finding.</li>
+          <li>Practise saying the finding aloud, or show it with a picture card.</li>
+          </ol>
+          <p>For example, a group presents a survey about the library.</p>
+          <p>Never show names or private details on a slide. If you are unsure, tell a trusted adult.</p>
+          <div class="callout tip"><strong>Try this</strong> Use one chart from earlier, with a partner. Draw, point or say instead of writing.<ol><li>Write the main finding of your chart in one sentence.</li><li>Point to the part of the chart that shows it.</li><li>Say the finding aloud to your partner.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="why-data-security">
+          <h2 class="syllabus-phase">Why Data Security Matters</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Communicate</strong> the importance of data security</em></p>
+
+          <p><strong>Data security</strong> keeps data safe from harm and loss. If the wrong people see or change data, people can be affected.</p>
+          <p>Security matters for three reasons:</p>
+          <ul>
+          <li>Everyone has a right to privacy.</li>
+          <li>Lost files can mean lost work.</li>
+          <li>A shared password can let someone change your data.</li>
+          </ul>
+          <p>Imagine a survey list with phone numbers is shared online by mistake. The student tells a trusted adult straight away.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper and a pencil. Draw, point or say instead of writing.<ol><li>Write three things that could go wrong.</li><li>Next to each, write one way to stop it.</li><li>Say your list to a trusted adult.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> You can show this skill in one of these ways:<ul><li>Point to a password on a picture and say why it helps.</li><li>Draw three risks to data and one way to stop each.</li><li>Use a device, with a teacher, to show a locked folder.</li></ul></div>
+        </section>
+
+        <div class="quiz" data-quiz="lsd-3"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  TESTING AND EVALUATING                                -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 4</span>
+          <span class="part-name">Testing and evaluating</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>testing</strong> your data work. Testing helps you find mistakes before other people use your work.</p>
+          <p>You will also learn how to share what you found, and see some jobs that use data.</p>
+          <p class="breakout-question">How could you tell whether a chart is wrong?</p>
+        </aside>
+
+        <section id="data-helpful-tool">
+          <h2 class="syllabus-phase">Data as a Helpful Tool</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Share</strong> ideas about data as a useful tool for completing tasks</em></p>
+
+          <p>Data is a very helpful tool for many tasks. It helps you finish tasks faster and make better decisions.</p>
+          <p>Here are three everyday examples of data at work:</p>
+          <ul>
+          <li>A bus timetable tells you when each bus arrives.</li>
+          <li>A tally of study minutes shows how much time you spent on a project.</li>
+          <li>A shared shopping list in a spreadsheet tells everyone what to buy.</li>
+          </ul>
+          <p>Data is only useful when it is correct. Wrong data can lead people to poor choices.</p>
+          <p>Share your ideas with a classmate or partner. Say one task that data helped you finish.</p>
+          <div class="callout tip"><strong>Try this</strong> Use paper and a partner.<ol><li>Think of one task you finished this week. For example, packing a bag for sport.</li><li>Say what data helped. For example, a timetable.</li><li>Tell your partner. Ask what data helps them.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="data-model-checks">
+          <h2 class="syllabus-phase">Setting Checks for Data Models</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em>Independently or collaboratively <strong>develop</strong> a set of criteria to test displayed models of data using different scenarios</em></p>
+
+          <p>A <strong>criterion</strong> is a rule you use to judge something. Criteria help you test a chart or table fairly.</p>
+          <p>Set your criteria before you look at the display. This stops you from deciding the answer too early.</p>
+          <p>Here are four criteria for a good chart:</p>
+          <ul>
+          <li>The title says what the chart shows.</li>
+          <li>Each axis has a clear label.</li>
+          <li>The numbers match the original data.</li>
+          <li>The chart helps answer the question.</li>
+          </ul>
+          <p>Then try your criteria on different scenarios, too. For example, a class survey, a shop’s sales or a team’s scores.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a chart from earlier, with a partner. Draw, point or say instead of writing.<ol><li>Write four criteria for a good chart. Use the list above to help.</li><li>Mark each criterion yes or no for your chart.</li><li>Say which criterion needs a fix, and how you would fix it.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="check-database-works">
+          <h2 class="syllabus-phase">Checking a Database Works</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01, CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em>Independently or collaboratively <strong>test</strong> a designed database using a set of criteria, ensuring that data is displayed correctly and for the intended purpose</em></p>
+
+          <p>A <strong>test</strong> checks that something works as planned. You can test a database using a set of criteria.</p>
+          <ol>
+          <li>Check the fields. Does each one hold the right kind of data? For example, numbers in a Size field.</li>
+          <li>Search for one record you know. Does it appear?</li>
+          <li>Sort the table. Is it in the right order?</li>
+          <li>Look at the display. Does it answer the question it was made for?</li>
+          </ol>
+          <p>For example, a toy list has a Size field. A student finds one record with a word in that field. The student fixes it and then tests it again.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a made-up list of five toys, on paper or in a database. Draw, point or say instead of writing.<ol><li>Search for one toy. Check that it appears.</li><li>Check that every field holds the right kind of data.</li><li>Write one problem you found and how you fixed it.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="share-test-results">
+          <h2 class="syllabus-phase">Sharing Test Results</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Communicate</strong> the outcomes of testing</em></p>
+
+          <p>After testing, tell other people what you tested. Tell them what worked and what did not.</p>
+          <p>A short test report has three useful parts:</p>
+          <ol>
+          <li>What you tested, such as a bar graph of favourite fruit.</li>
+          <li>What passed and what failed.</li>
+          <li>What you changed to fix each problem.</li>
+          </ol>
+          <p>For example, a report says: the title and labels passed. The numbers did not match the survey answers. The student fixed two numbers and tested again.</p>
+          <p>Be honest about any problems you find in testing. Finding a problem is part of testing, not a failure.</p>
+          <div class="callout tip"><strong>Try this</strong> Use three sticky notes. Draw, point or say instead of writing. Ask someone to read it aloud.<ol><li>On the first note, write what you tested.</li><li>On the second note, write what passed and what failed.</li><li>On the third note, write what you changed. Show or read all three to your teacher.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="careers-analysing-data">
+          <h2 class="syllabus-phase">Jobs That Use Data</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> careers that involve analysing data</em></p>
+
+          <p>Some people use data every day as their main job.</p>
+          <ul>
+          <li>A <strong>data analyst</strong> looks at data to answer questions.</li>
+          <li>A <strong>sports analyst</strong> looks at game data to help a team plan.</li>
+          <li>A <strong>database administrator</strong> keeps databases working and protected.</li>
+          </ul>
+          <p>Many other jobs use some data too, such as shop work.</p>
+          <p>To explore a job, find out what skills it needs. Ask what a normal day looks like for that worker.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a notebook, with teacher help. Draw, point or say instead of writing.<ol><li>Pick one job that uses data.</li><li>Write two things that person does with data.</li><li>Ask a trusted adult or a careers adviser about the job.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> You can show this skill in one of these ways:<ul><li>Point to a chart and say which criteria it passes.</li><li>Draw a simple test report with three boxes.</li><li>Say one job that uses data, and what it does.</li></ul></div>
+        </section>
+
+        <div class="quiz" data-quiz="lsd-4"></div>
+      </div>
+
+        <nav class="topic-pager" aria-label="Previous and next topic">
+          <a class="pager-card pager-prev nav-item-core" href="ls-user-experience.html" rel="prev"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="pager-text"><span class="pager-dir">Previous topic</span><span class="pager-title">Life Skills: User Experience</span><span class="pager-desc">Using and shaping interfaces</span></span></a>
+          <a class="pager-card pager-next nav-item-core" href="ls-mechatronics.html" rel="next"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="pager-text"><span class="pager-dir">Next topic</span><span class="pager-title">Life Skills: Mechatronic Systems</span><span class="pager-desc">Sensors, motors and simple control</span></span></a>
+        </nav>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Life Skills: Data</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/quizzes/ls-data.js?v=2f8ecfd8"></script>
+  <script src="../js/quiz.js?v=3e6185a0" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- Diagram Lightbox Modal -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-modal" id="diagram-lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-container">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Diagram View</h2>
+        <button type="button" class="lightbox-close" aria-label="Close diagram view">✕</button>
+      </div>
+      <div class="lightbox-canvas">
+        <div class="lightbox-content" id="lightbox-content"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="zoom-level">100%</span>
+        <button type="button" class="lightbox-btn" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-btn" id="reset-view" aria-label="Reset view">⟲</button>
+      </div>
+      <div class="lightbox-info">
+        <p>Scroll to zoom • Drag to pan • <kbd>Esc</kbd> to close</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/progress.js?v=ef1cec3e" defer></script>
+  <script src="../js/topic-header.js?v=af48f2c4" defer></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+</body>
+</html>

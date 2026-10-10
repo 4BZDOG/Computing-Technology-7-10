@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light" data-focus="lsnet">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Life Skills: Modelling Networks and Social Connections | Computing Technology 7–10</title>
+  <!-- ── SEO ── -->
+  <link rel="canonical" href="https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-networks.html" />
+  <meta name="robots" content="index, follow" />
+  <meta property="og:type" content="article" />
+  <meta property="og:title" content="Life Skills: Modelling Networks and Social Connections | Computing Technology 7–10" />
+  <meta property="og:description" content="Simple notes on networks in everyday life. Learn to draw network maps, see how devices connect, check how networks work and stay safe online." />
+  <meta property="og:url" content="https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-networks.html" />
+  <meta property="og:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <meta property="og:image:alt" content="Computing Technology 7–10 Notes: NESA NSW" />
+  <meta property="og:site_name" content="Computing Technology 7–10 Notes" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Life Skills: Modelling Networks and Social Connections | Computing Technology 7–10" />
+  <meta name="twitter:description" content="Simple notes on networks in everyday life. Learn to draw network maps, see how devices connect, check how networks work and stay safe online." />
+  <meta name="twitter:image" content="https://4bzdog.github.io/Computing-Technology-7-10/og-image.png" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {
+        "@type": "ListItem",
+        "position": 1,
+        "name": "Home",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/"
+      },
+      {
+        "@type": "ListItem",
+        "position": 2,
+        "name": "Life Skills",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/#life-skills"
+      },
+      {
+        "@type": "ListItem",
+        "position": 3,
+        "name": "Life Skills: Modelling Networks and Social Connections",
+        "item": "https://4bzdog.github.io/Computing-Technology-7-10/topics/ls-networks.html"
+      }
+    ]
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%230E7490'/><rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/><rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/><rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>" />
+  <meta name="theme-color" content="#0F3D4C" />
+  <meta name="description" content="Simple notes on networks in everyday life. Learn to draw network maps, see how devices connect, check how networks work and stay safe online." />
+  <!-- Theme init: prevents flash of wrong theme. The ct- prefix keeps this site's storage apart from sister sites on the same origin. -->
+  <script>(function(){try{var t=localStorage.getItem('ct-theme')||(window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t);}catch(e){}})()</script>
+  <link rel="stylesheet" href="../css/styles.css?v=b2a961b5" />
+  <link rel="stylesheet" href="../css/theme.css?v=7d4eda5e" />
+</head>
+<body>
+
+  <!-- ── Navigation ── -->
+  <nav class="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="../index.html" class="nav-brand">
+        <div class="nav-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+        <div>
+          <div class="nav-title">CompTech Notes</div>
+          <div class="nav-subtitle">NESA NSW · Years 7–10</div>
+        </div>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="../index.html" class="nav-home"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span>Home</a></li>
+        <li class="nav-dropdown nav-dropdown-eis">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Information Systems
+            <span class="badge badge-eis">EIS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Enterprise information systems</span><span>3 focus areas</span></div>
+            <a href="modelling-networks.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+            <a href="user-experience.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+            <a href="analysing-data.html" role="menuitem" class="nav-item nav-item-eis"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-sd">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Software
+            <span class="badge badge-sd">SD</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Software development</span><span>3 focus areas</span></div>
+            <a href="mechatronics.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+            <a href="games-simulations.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+            <a href="apps-web.html" role="menuitem" class="nav-item nav-item-sd"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown nav-dropdown-ls">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Life Skills
+            <span class="badge badge-all">LS</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Life Skills</span><span>6 pages</span></div>
+            <a href="ls-networks.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+            <a href="ls-user-experience.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+            <a href="ls-data.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+            <a href="ls-mechatronics.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+            <a href="ls-games.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+            <a href="ls-apps-web.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+          </div>
+        </li>
+        <li class="nav-dropdown">
+          <button type="button" class="nav-dropdown-btn" aria-haspopup="true" aria-expanded="false">
+            Resources
+            <span class="badge badge-all">Guides</span>
+            <svg class="nav-chevron" viewBox="0 0 24 24" aria-hidden="true"><polyline points="6 9 12 15 18 9" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke="currentColor"/></svg>
+          </button>
+          <div class="nav-dropdown-menu" role="menu">
+            <div class="nav-dropdown-head" aria-hidden="true"><span>Resources</span><span>5 guides</span></div>
+            <a href="toolkit.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+            <a href="project-guide.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+            <a href="example-project.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+            <a href="glossary.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+            <a href="resources.html" role="menuitem" class="nav-item nav-item-core"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+          </div>
+        </li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="btn-icon" id="theme-toggle" aria-label="Toggle theme"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.5 14.5A8.5 8.5 0 0 1 9.5 3.5a8.5 8.5 0 1 0 11 11z" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <button type="button" class="btn-icon hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ── Mobile Menu ── -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Navigation menu">
+    <a href="../index.html" class="nav-item mobile-home" style="--i:1"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3.5 11 12 4l8.5 7"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-5.5h4V20"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Home</span><span class="nav-item-desc">All topics and study tips</span></span></a>
+    <div class="mobile-menu-section mobile-menu-eis">
+      <div class="mobile-menu-label">Information Systems <span class="badge badge-eis">EIS</span></div>
+      <a href="modelling-networks.html" class="nav-item nav-item-eis" style="--i:2"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Modelling Networks and Social Connections</span><span class="nav-item-desc">Networks, IoT and connecting people</span></span></a>
+      <a href="user-experience.html" class="nav-item nav-item-eis" style="--i:3"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Designing for User Experience</span><span class="nav-item-desc">Interfaces, users and UX</span></span></a>
+      <a href="analysing-data.html" class="nav-item nav-item-eis" style="--i:4"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Analysing Data</span><span class="nav-item-desc">Collect, store, analyse and show data</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-sd">
+      <div class="mobile-menu-label">Software <span class="badge badge-sd">SD</span></div>
+      <a href="mechatronics.html" class="nav-item nav-item-sd" style="--i:5"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Building Mechatronic and Automated Systems</span><span class="nav-item-desc">Sensors, actuators and control</span></span></a>
+      <a href="games-simulations.html" class="nav-item nav-item-sd" style="--i:6"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Creating Games and Simulations</span><span class="nav-item-desc">Game logic, events and models</span></span></a>
+      <a href="apps-web.html" class="nav-item nav-item-sd" style="--i:7"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Developing Apps and Web Software</span><span class="nav-item-desc">Apps, websites and code</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Life Skills <span class="badge badge-all">LS</span></div>
+      <a href="ls-networks.html" class="nav-item nav-item-core" style="--i:8"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Networks and Social Connections</span><span class="nav-item-desc">Connecting people, step by step</span></span></a>
+      <a href="ls-user-experience.html" class="nav-item nav-item-core" style="--i:9"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: User Experience</span><span class="nav-item-desc">Using and shaping interfaces</span></span></a>
+      <a href="ls-data.html" class="nav-item nav-item-core" style="--i:10"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Data</span><span class="nav-item-desc">Using data every day</span></span></a>
+      <a href="ls-mechatronics.html" class="nav-item nav-item-core" style="--i:11"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Mechatronic Systems</span><span class="nav-item-desc">Sensors, motors and simple control</span></span></a>
+      <a href="ls-games.html" class="nav-item nav-item-core" style="--i:12"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Games and Simulations</span><span class="nav-item-desc">Making and testing games</span></span></a>
+      <a href="ls-apps-web.html" class="nav-item nav-item-core" style="--i:13"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Life Skills: Apps and Web Software</span><span class="nav-item-desc">Apps and websites, step by step</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-core">
+      <div class="mobile-menu-label">Resources <span class="badge badge-all">Guides</span></div>
+      <a href="toolkit.html" class="nav-item nav-item-core" style="--i:14"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Course Toolkit</span><span class="nav-item-desc">Flowcharts, pseudocode, IPO charts and more</span></span></a>
+      <a href="project-guide.html" class="nav-item nav-item-core" style="--i:15"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Project Guide</span><span class="nav-item-desc">Plan, build, test and evaluate</span></span></a>
+      <a href="example-project.html" class="nav-item nav-item-core" style="--i:16"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Example Project</span><span class="nav-item-desc">A worked project from start to finish</span></span></a>
+      <a href="glossary.html" class="nav-item nav-item-core" style="--i:17"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Glossary</span><span class="nav-item-desc">Every syllabus keyword</span></span></a>
+      <a href="resources.html" class="nav-item nav-item-core" style="--i:18"><span class="nav-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span><span class="nav-item-text"><span class="nav-item-title">Certified Resources</span><span class="nav-item-desc">Official NESA documents</span></span></a>
+    </div>
+    <div class="mobile-menu-section mobile-menu-theme">
+      <button id="theme-toggle-mobile" class="btn btn-mobile-theme" type="button">Toggle theme</button>
+    </div>
+  </div>
+
+  <header class="topic-header">
+    <div class="topic-header-inner">
+      <nav class="topic-breadcrumb" aria-label="Breadcrumb">
+        <a href="../index.html">Home</a> <span>›</span>
+        <a href="../index.html#life-skills">Life Skills</a> <span>›</span>
+        <span>Life Skills: Modelling Networks and Social Connections</span>
+      </nav>
+      <div class="topic-title-row"><span class="topic-hero-icon ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span><h1>Life Skills: Modelling Networks and Social Connections</h1></div>
+      <p class="text-muted-dark max-w-600 mt-2 fs-sm lh-base">
+        Home Wi-Fi and a class group chat are both <strong>networks</strong>. You will draw <strong>network maps</strong>, stay <strong>safe</strong> and check how networks work.
+      </p>
+      <div class="topic-header-meta">
+        <span class="meta-pill core">Life Skills</span>
+        <span class="meta-pill">Stages 4 and 5 · Life Skills</span>
+        <span class="meta-pill">Outcomes: CTLS (10 outcomes)</span>
+      </div>
+      <div class="topic-actions"><a class="topic-start" data-start href="#network-parts">Start learning <span aria-hidden="true">→</span></a><a class="topic-map-link" href="https://github.com/4BZDOG/Computing-Technology-7-10/blob/main/resources/Syllabus-Mapping.md" target="_blank" rel="noopener">Syllabus mapping ↗</a></div>
+      <div class="topic-viz" role="img" aria-label="A network topology: a cloud, a central router, three switches with devices and Internet of Things sensors."><svg viewBox="0 0 560 340" role="presentation" focusable="false"><rect class="tv-panel" x=".5" y=".5" width="559" height="339" rx="10"/><circle class="tv-dim" cx="22" cy="20" r="4"/><circle class="tv-dim" cx="36" cy="20" r="4"/><circle class="tv-dim" cx="50" cy="20" r="4"/><text class="tv-text" x="68" y="24">modelling-networks / topology</text><circle class="tv-fill" cx="538" cy="20" r="3.5"/><line class="tv-grid" x1="0" y1="40" x2="560" y2="40"/><rect class="tv-inset" x="24" y="56" width="512" height="272" rx="6"/><line class="tv-edge hot" x1="280" y1="110" x2="280" y2="192"/><line class="tv-edge" x1="280" y1="192" x2="120" y2="250"/><line class="tv-edge" x1="120" y1="250" x2="60" y2="296"/><circle class="tv-node" cx="60" cy="296" r="6"/><line class="tv-edge" x1="120" y1="250" x2="120" y2="304"/><circle class="tv-node" cx="120" cy="304" r="6"/><line class="tv-edge" x1="120" y1="250" x2="176" y2="290"/><circle class="tv-node" cx="176" cy="290" r="6"/><circle class="tv-node b" cx="120" cy="250" r="9"/><line class="tv-edge" x1="280" y1="192" x2="280" y2="276"/><line class="tv-edge" x1="280" y1="276" x2="236" y2="312"/><circle class="tv-node" cx="236" cy="312" r="6"/><line class="tv-edge" x1="280" y1="276" x2="324" y2="312"/><circle class="tv-node" cx="324" cy="312" r="6"/><circle class="tv-node b" cx="280" cy="276" r="9"/><line class="tv-edge" x1="280" y1="192" x2="440" y2="250"/><line class="tv-edge" x1="440" y1="250" x2="384" y2="290"/><circle class="tv-node" cx="384" cy="290" r="6"/><line class="tv-edge" x1="440" y1="250" x2="440" y2="304"/><circle class="tv-node" cx="440" cy="304" r="6"/><line class="tv-edge" x1="440" y1="250" x2="500" y2="296"/><circle class="tv-node" cx="500" cy="296" r="6"/><circle class="tv-node b" cx="440" cy="250" r="9"/><line class="tv-edge dash" x1="70" y1="120" x2="280" y2="192"/><rect class="tv-amber" x="65" y="115" width="10" height="10" rx="2"/><line class="tv-edge dash" x1="160" y1="140" x2="280" y2="192"/><rect class="tv-amber" x="155" y="135" width="10" height="10" rx="2"/><line class="tv-edge dash" x1="400" y1="130" x2="280" y2="192"/><rect class="tv-amber" x="395" y="125" width="10" height="10" rx="2"/><line class="tv-edge dash" x1="490" y1="110" x2="280" y2="192"/><rect class="tv-amber" x="485" y="105" width="10" height="10" rx="2"/><circle class="tv-fill" cx="272" cy="96" r="14"/><circle class="tv-fill" cx="290" cy="90" r="17"/><circle class="tv-fill" cx="306" cy="98" r="12"/><rect class="tv-fill" x="262" y="98" width="52" height="12" rx="6"/><circle class="tv-node hubn" cx="280" cy="192" r="13"/><circle class="tv-ink" cx="280" cy="192" r="5"/><text class="tv-text" x="40" y="76">NETWORK · 15 NODES</text><text class="tv-text" x="326" y="110">CLOUD</text><text class="tv-text" x="298" y="178">ROUTER</text><text class="tv-text" x="40" y="146">IOT</text><text class="tv-text" x="500" y="76" text-anchor="end">LAN · WAN</text></svg></div>
+      <div class="topic-stats"><div class="topic-stat"><span class="topic-stat-num">27</span><span class="topic-stat-label">Dot points</span></div><div class="topic-stat"><span class="topic-stat-num">4</span><span class="topic-stat-label">Parts</span></div><div class="topic-stat"><span class="topic-stat-num">2</span><span class="topic-stat-label">Stages</span></div><div class="topic-stat"><span class="topic-stat-num">10</span><span class="topic-stat-label">Outcomes</span></div></div>
+      <nav class="topic-parts" aria-label="Parts of this focus area"><a class="topic-part" href="#network-parts" data-sections="network-parts,familiar-networks,draw-network-maps,connectedness,network-interactions,tech-links-networks,network-connections,fair-safe-use"><span class="topic-part-num">Part 1</span><span class="topic-part-name">Identifying and defining</span><span class="topic-part-count">8 dot points →</span></a><a class="topic-part" href="#group-network-map" data-sections="group-network-map,study-user-interactions,sharing-tools-history,recording-interactions,everyday-devices-connect,online-connection-effects"><span class="topic-part-num">Part 2</span><span class="topic-part-name">Researching and planning</span><span class="topic-part-count">6 dot points →</span></a><a class="topic-part" href="#managing-time-resources" data-sections="managing-time-resources,online-sociogram,local-global-maps,audience-game-program,algorithm-steps,product-impact-users,network-performance"><span class="topic-part-num">Part 3</span><span class="topic-part-name">Producing and implementing</span><span class="topic-part-count">7 dot points →</span></a><a class="topic-part" href="#feedback-on-product" data-sections="feedback-on-product,design-skills-check,changing-needs-tech,checking-network-map,sharing-check-results,careers-connecting-people"><span class="topic-part-num">Part 4</span><span class="topic-part-name">Testing and evaluating</span><span class="topic-part-count">6 dot points →</span></a></nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <aside class="sidebar">
+      <div class="toc-title"><span class="toc-ico ti-core" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Contents</div>
+      <ul class="toc-list">
+        <li class="sidebar-label">Part 1 — Identifying and defining</li>
+        <li><a href="#network-parts"><span class="toc-num">1</span>Parts of a Real-World Network</a></li>
+        <li><a href="#familiar-networks"><span class="toc-num">2</span>Networks You Already Know</a></li>
+        <li><a href="#draw-network-maps"><span class="toc-num">3</span>Drawing Network Maps</a></li>
+        <li><a href="#connectedness"><span class="toc-num">4</span>Ideas About Being Connected</a></li>
+        <li><a href="#network-interactions"><span class="toc-num">5</span>Interactions in a Network</a></li>
+        <li><a href="#tech-links-networks"><span class="toc-num">6</span>Technology That Links Networks</a></li>
+        <li><a href="#network-connections"><span class="toc-num">7</span>Connections Made by Networks</a></li>
+        <li><a href="#fair-safe-use"><span class="toc-num">8</span>Fair and Safe Use of Technology</a></li>
+        <li class="sidebar-label">Part 2 — Researching and planning</li>
+        <li><a href="#group-network-map"><span class="toc-num">9</span>Making a Network Map Alone or in a Group</a></li>
+        <li><a href="#study-user-interactions"><span class="toc-num">10</span>Planning How to Find Out About Users</a></li>
+        <li><a href="#sharing-tools-history"><span class="toc-num">11</span>How Sharing Tools Have Changed</a></li>
+        <li><a href="#recording-interactions"><span class="toc-num">12</span>Recording How People Interact</a></li>
+        <li><a href="#everyday-devices-connect"><span class="toc-num">13</span>Everyday Devices That Connect</a></li>
+        <li><a href="#online-connection-effects"><span class="toc-num">14</span>Effects of Online Connections</a></li>
+        <li class="sidebar-label">Part 3 — Producing and implementing</li>
+        <li><a href="#managing-time-resources"><span class="toc-num">15</span>Managing Time and Resources</a></li>
+        <li><a href="#online-sociogram"><span class="toc-num">16</span>Making an Online Sociogram</a></li>
+        <li><a href="#local-global-maps"><span class="toc-num">17</span>Mapping Local and Global Networks</a></li>
+        <li><a href="#audience-game-program"><span class="toc-num">18</span>Taking Part in Making a Game</a></li>
+        <li><a href="#algorithm-steps"><span class="toc-num">19</span>Writing Step-by-Step Instructions</a></li>
+        <li><a href="#product-impact-users"><span class="toc-num">20</span>How a Product Affects Its Users</a></li>
+        <li><a href="#network-performance"><span class="toc-num">21</span>Checking How a Network Performs</a></li>
+        <li class="sidebar-label">Part 4 — Testing and evaluating</li>
+        <li><a href="#feedback-on-product"><span class="toc-num">22</span>Using Feedback on a Product</a></li>
+        <li><a href="#design-skills-check"><span class="toc-num">23</span>Checking My Design Skills</a></li>
+        <li><a href="#changing-needs-tech"><span class="toc-num">24</span>How Changing Needs Shape Technology</a></li>
+        <li><a href="#checking-network-map"><span class="toc-num">25</span>Checking a Network Map</a></li>
+        <li><a href="#sharing-check-results"><span class="toc-num">26</span>Sharing What the Check Found</a></li>
+        <li><a href="#careers-connecting-people"><span class="toc-num">27</span>Jobs That Connect People</a></li>
+      </ul>
+    </aside>
+
+    <main class="page-content">
+      <div class="content-body">
+
+        <aside class="core topic-breakout" aria-label="Topic introduction">
+          <span class="breakout-label">Why this matters now</span>
+          <p>You are part of networks every day. Your class, your team and your home Wi-Fi are networks. A network is a group of people or devices that are linked.</p>
+          <p>In this topic, you will draw network maps. You will learn how people connect online, and how to stay safe. You will also check that a network works well. Practise with made-up names, not real people.</p>
+          <p>You can draw, point or speak your answers. A helper can write for you.</p>
+          <p class="breakout-question"><span class="bq-lead">Try this as you learn</span> Which network do you use every day?</p>
+        </aside>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  IDENTIFYING AND DEFINING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 1</span>
+          <span class="part-name">Identifying and defining</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>networks</strong>. A network is a group of people or devices. They are linked together.</p>
+          <p>Your family, your class and your sports team are all networks. You already know more than you think.</p>
+          <p class="breakout-question">Which networks are you part of?</p>
+        </aside>
+
+        <section id="network-parts">
+          <h2 class="syllabus-phase">Parts of a Real-World Network</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> the key components of a real-world network</em></p>
+
+          <p>A real-world network has parts that work together. Think about the Wi-Fi at home or at school.</p>
+          <p>These are the parts:</p>
+          <ul>
+          <li><strong>Devices</strong> are the things that connect. Examples are phones, laptops and printers.</li>
+          <li><strong>Links</strong> are the connections between devices. Examples are cables and Wi-Fi signals.</li>
+          <li>A <strong>router</strong> is a device that sends information to the right place.</li>
+          </ul>
+          <p>For example, you send a file from a tablet to a printer. The file goes over Wi-Fi to the router. The router sends it on to the printer.</p>
+          <div class="callout tip"><strong>Try this</strong> Use cards or coins if you cannot draw. Draw, point or say instead of writing.<ol><li>Pick three devices that use Wi-Fi at home, such as a phone.</li><li>Place a card in the middle. Write ROUTER on it.</li><li>Draw a line from each device to the router. Say what each line is.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="familiar-networks">
+          <h2 class="syllabus-phase">Networks You Already Know</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> a familiar social network</em></p>
+
+          <p>A <strong>social network</strong> is a group of people. The people are linked to each other.</p>
+          <p>Your class is a social network. So is your sports team, and so is your family. Take a sports team as an example. The coach is linked to every player. Some players are also friends outside training.</p>
+          <p>To recognise a social network, ask three questions:</p>
+          <ul>
+          <li>Who is in the group?</li>
+          <li>Who knows who?</li>
+          <li>What links them together? For example, friendship, a team or a family.</li>
+          </ul>
+          <div class="callout tip"><strong>Try this</strong> Use first names only. Draw, point or say instead of writing.<ol><li>Choose one group you belong to. For example, your class or a club.</li><li>Write or say the first names of three people in that group.</li><li>For each person, say what links you. For example, "same class" or "same team".</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="draw-network-maps">
+          <h2 class="syllabus-phase">Drawing Network Maps</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Develop</strong> network maps for familiar social networks</em></p>
+
+          <p>A <strong>network map</strong> is a drawing of a network. It shows who is in the group and who knows who.</p>
+          <p>On a network map, each <strong>node</strong> is one person or device. Each <strong>link</strong> is a line between two nodes.</p>
+          <p>Example: Ali, Maya, Sam and Lee are friends. Maya knows Ali and Sam. Sam knows Lee. Draw four circles. Then draw a line for each pair who know each other.</p>
+          <p>Use first names or initials only. Do not write addresses, phone numbers or school details on a map. If you share a map online, tell a trusted adult first.</p>
+          <div class="callout tip"><strong>Try this</strong> Draw a map of a small group you know. Draw, point or say instead of writing.<ol><li>Draw one circle for each person. Write a first name or initial inside.</li><li>Draw a line between each pair who know each other.</li><li>Check each line. Ask yourself: is this a real link?</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="connectedness">
+          <h2 class="syllabus-phase">Ideas About Being Connected</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> the concept of connectedness through familiar social networks</em></p>
+
+          <p><strong>Connectedness</strong> means how well people are linked to each other. A person who knows many people is well connected.</p>
+          <p>Imagine two groups. In the first group, everyone knows everyone. In the second, most people know only one or two others. The first group is more connected.</p>
+          <p>You can explore connectedness by counting the links for each person. The person with the most links is the most connected.</p>
+          <div class="callout tip"><strong>Try this</strong> Use five coins or counters as people.<ol><li>Place five counters on a sheet of paper.</li><li>Draw lines between the counters that know each other. Make one counter linked to all the others.</li><li>Count the lines on each counter. Say which counter is most connected.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="network-interactions">
+          <h2 class="syllabus-phase">Interactions in a Network</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> the interactions of a network that are created using the theory of connectedness</em></p>
+
+          <p>An <strong>interaction</strong> is something that happens along a link. People interact when they talk, message, share or help each other.</p>
+          <p>Example: a coach sends a message to the team group chat. A player replies with a thumbs up. Each message is an interaction along a link.</p>
+          <p>Not every interaction is kind. If an online message feels unsafe, tell a trusted adult.</p>
+          <div class="callout tip"><strong>Try this</strong> Use the map you drew earlier. Draw, point or say instead of writing.<ol><li>Pick two nodes that are linked.</li><li>Write one interaction on the line between them. For example, "message" or "shared photo".</li><li>Do this for three links. Say which interaction happens most often.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="tech-links-networks">
+          <h2 class="syllabus-phase">Technology That Links Networks</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> how computer technology is used to promote interactions between various networks</em></p>
+
+          <p>Computer technology can link different networks together. Some apps and tools help people from different groups talk.</p>
+          <ul>
+          <li>A <strong>video call</strong> lets a family talk across different towns.</li>
+          <li>An <strong>online game</strong> lets players from different homes play together.</li>
+          <li>A school app lets students, teachers and families share class news.</li>
+          </ul>
+          <p>Only join groups you know and trust. Tell a trusted adult if someone you do not know contacts you online.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a list on paper or a device. Draw, point or say instead of writing.<ol><li>List two apps or tools that link people. For example, a video call app.</li><li>For each one, name two groups it links. For example, friends and family.</li><li>Show your list to a trusted adult. Ask what they think.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="network-connections">
+          <h2 class="syllabus-phase">Connections Made by Networks</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Identify</strong> the connections made by networks</em></p>
+
+          <p>A network makes <strong>connections</strong>. A connection is a link. It lets something move from one place to another.</p>
+          <p>A network connects people, places, devices and information. Here are three examples:</p>
+          <ul>
+          <li>A phone network connects your phone to another phone when you call.</li>
+          <li>A bus route connects stops across a town.</li>
+          <li>School Wi-Fi connects a laptop to the class printer.</li>
+          </ul>
+          <p>To identify a connection, ask two questions. What is connected? What moves along it?</p>
+          <div class="callout tip"><strong>Try this</strong> Use a network you know well. Draw, point or say instead of writing.<ol><li>Pick one network, such as a bus route or school Wi-Fi.</li><li>Write what it connects. Use the words people, places, devices or information.</li><li>Say one thing that moves along a connection. For example, a call or a file.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="fair-safe-use">
+          <h2 class="syllabus-phase">Fair and Safe Use of Technology</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Respond</strong> to social and ethical issues related to computer technology</em></p>
+
+          <p>An <strong>ethical issue</strong> asks: what is fair, kind and right?</p>
+          <ul>
+          <li>Posting a photo of a friend without asking. This is about <strong>privacy</strong>.</li>
+          <li>Writing unkind comments in a group chat. This can be cyberbullying.</li>
+          </ul>
+          <p>To respond well, you can <strong>stop</strong>, <strong>think</strong> and <strong>act</strong>. Do not share anything that hurts someone. Tell a trusted adult if you feel unsafe or worried.</p>
+          <p>The eSafety Commissioner is an Australian government body. It gives advice about staying safe online.</p>
+          <div class="callout tip"><strong>Try this</strong> Read or listen to this story. A friend posts a photo of you without asking.<ol><li>Say what the issue is. For example, privacy.</li><li>Say what you would do. For example, ask your friend to take it down.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Point to the parts of a network on a picture. Draw a small network map using first names only. Say one safe choice you would make online.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsn-1"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  RESEARCHING AND PLANNING                              -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 2</span>
+          <span class="part-name">Researching and planning</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>finding out</strong> how people connect and use technology. You will plan, research and record what you see.</p>
+          <p class="breakout-question">Who do you ask when you want to know how something works?</p>
+        </aside>
+
+        <section id="group-network-map">
+          <h2 class="syllabus-phase">Making a Network Map Alone or in a Group</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-DAT-02)</em></p>
+          <p class="syllabus-concept">📌 <em>Independently or collaboratively <strong>participate</strong> in producing a digital, physical or biological network map</em></p>
+
+          <p>A <strong>network map</strong> is a picture of how things link together. You can draw one alone. You can also make one with a group.</p>
+          <p>A map can be <strong>digital</strong>, <strong>physical</strong> or <strong>biological</strong>. Digital means on a device. Physical means on paper or card. Biological means about living things.</p>
+          <p>Example: a class draws a map of a school garden. Each plant, bee and bird is a dot. A line joins a bee to the flower it visits.</p>
+          <div class="callout tip"><strong>Try this</strong> Make a map with a partner.<ol><li>Draw one circle for each person in your group.</li><li>Draw a line between two people who talk to each other.</li><li>Take turns to check each other’s lines.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="study-user-interactions">
+          <h2 class="syllabus-phase">Planning How to Find Out About Users</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em>Collaboratively <strong>plan</strong> ways to investigate a user’s interactions with digital tools and technologies</em></p>
+
+          <p>A <strong>user</strong> is a person who uses a tool. An <strong>interaction</strong> is something the user does with the tool. Taps, clicks, searches and messages are all interactions.</p>
+          <p>A group can plan how to find out about interactions. Example: a group wants to know how students use the school library app. They plan to ask five volunteers to try it. Then they write down where each one gets stuck.</p>
+          <p>Your plan needs four steps:</p>
+          <ol>
+          <li>Choose one tool to study.</li>
+          <li>Write one question you want to answer.</li>
+          <li>Agree on who does each job.</li>
+          <li>Ask permission before you watch or record anyone.</li>
+          </ol>
+          <div class="callout tip"><strong>Try this</strong> Plan with a partner. Pick one app or game you both know. Draw, point or say instead of writing.<ol><li>Write one question, such as “Where do people get stuck?”</li><li>Decide who will ask and who will write.</li><li>Show your plan to your teacher.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="sharing-tools-history">
+          <h2 class="syllabus-phase">How Sharing Tools Have Changed</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Research</strong> the evolution and innovation of interactive sharing solutions</em></p>
+
+          <p>An <strong>evolution</strong> is a slow change over time. An <strong>innovation</strong> is a new idea or tool. Both help us see how sharing tools have changed.</p>
+          <p>Long ago, people wrote letters and sent them by post. Later, people made phone calls. Today, many people send messages and video calls on their devices.</p>
+          <p>New tools also bring new things to think about. One of them is who can see what you share. If a message worries you, tell a trusted adult.</p>
+          <div class="callout tip"><strong>Try this</strong> Draw a timeline on paper. Draw, point or say instead of writing.<ol><li>Draw four pictures in a row: a letter, a phone, a message and a video call.</li><li>Under each one, write one word, such as “slow” or “quick”.</li><li>Point to the one you use most, and say why.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="recording-interactions">
+          <h2 class="syllabus-phase">Recording How People Interact</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-SAF-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> computer technology to record interactions</em></p>
+
+          <p>To <strong>record</strong> something means to write it down. A record can be a tally, a list or a chart. You can make a record on paper or on a device.</p>
+          <p>Example: a class counts how often people use the shared whiteboard app. Each time someone uses it, they add a mark to a tally. At the end of the week, the class adds up the marks.</p>
+          <p>Before you record anything, follow two rules. Ask permission first. Do not write down names, photos or other private details. If anything online worries you, tell a trusted adult.</p>
+          <div class="callout tip"><strong>Try this</strong> Count with your teacher’s help.<ol><li>Choose one app your class uses.</li><li>Make a tally. Add one mark each time it is used.</li><li>Show your tally to your teacher. Say what you noticed.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="everyday-devices-connect">
+          <h2 class="syllabus-phase">Everyday Devices That Connect</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> how everyday devices connect, interact and exchange data</em></p>
+
+          <p><strong>Data</strong> is information that a device can store or send. Many everyday devices connect. They exchange data with each other.</p>
+          <p>Example: a smart watch sends step data to a phone. A phone sends music to a speaker. A laptop sends a file to a printer.</p>
+          <p>Some devices connect by Wi-Fi. Others connect by a cable or by Bluetooth.</p>
+          <div class="callout tip"><strong>Try this</strong> Look at the devices in your home or classroom. Draw, point or say instead of writing.<ol><li>List three devices, such as a phone, a TV or a printer.</li><li>For each one, write what it connects to.</li><li>Say what data moves between them, such as music or a document.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="online-connection-effects">
+          <h2 class="syllabus-phase">Effects of Online Connections</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-SAF-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> the social ramifications of virtual connections through online networks</em></p>
+
+          <p>A <strong>virtual connection</strong> is a link made online, such as a group chat. It can change how people feel.</p>
+          <p>Some effects are good. Friends far apart can stay in touch. Some are harder. A message can hurt someone’s feelings.</p>
+          <p>If online contact makes you feel unsafe, do three things:</p>
+          <ol>
+          <li>Stop replying to the message.</li>
+          <li>Keep the message, so you can show it.</li>
+          <li>Tell a trusted adult straight away.</li>
+          </ol>
+          <p>If you are in danger, call 000.</p>
+          <div class="callout tip"><strong>Try this</strong> Think about one online group you know about.<ol><li>Name one good effect it has on people.</li><li>Name one hard effect it can have.</li><li>Tell a trusted adult what you noticed.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Point to two linked people on a network map and say how they link. Say one safe choice you would make in an online group, and who you would tell.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsn-2"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  PRODUCING AND IMPLEMENTING                            -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 3</span>
+          <span class="part-name">Producing and implementing</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>making things</strong>. You will plan your time, draw maps and write simple steps.</p>
+          <p class="breakout-question">What is one thing you have made that other people have used?</p>
+        </aside>
+
+        <section id="managing-time-resources">
+          <h2 class="syllabus-phase">Managing Time and Resources</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> a scaffold to manage time and resources when developing a digital resource</em></p>
+
+          <p>A <strong>resource</strong> is anything you need to finish a job. Time, materials and devices are resources. A <strong>scaffold</strong> is a plan that supports you. It lists steps, dates and a checklist.</p>
+          <p>Example: a class makes a digital poster on a tablet. The teacher gives them a scaffold with five steps. Each step has a date. Students tick each step when it is done.</p>
+          <p>To use a scaffold, follow three steps:</p>
+          <ol>
+          <li>Write each step on its own card.</li>
+          <li>Give each step a due date.</li>
+          <li>Tick each card when it is finished.</li>
+          </ol>
+          <div class="callout tip"><strong>Try this</strong> Plan a small job, such as making a card for a friend. Draw, point or say instead of writing.<ol><li>Write four steps on four cards.</li><li>Put the cards in order, with the first step on top.</li><li>Move each finished card to the other side of the table.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="online-sociogram">
+          <h2 class="syllabus-phase">Making an Online Sociogram</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-DPM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design and produce</strong> an online sociogram based on networks of people, including genealogy and friendship groups</em></p>
+
+          <p>A <strong>sociogram</strong> is a picture of who connects with whom. Each person is a dot. Each link is a line between two people who connect.</p>
+          <p>An <strong>online sociogram</strong> is a sociogram made on a device. Use an app or program your teacher approves. Example: Ana, Ben, Cy and Dee are a friendship group. Ana and Ben are friends. Ben and Cy are friends.</p>
+          <p>A family tree, or <strong>genealogy</strong>, is personal. Ask a trusted adult before you draw one. Kinship, or family ties, can be sensitive, especially for Aboriginal and Torres Strait Islander families. Follow community guidance.</p>
+          <p>Before you share one, remove real names and photos. Tell a trusted adult first.</p>
+          <div class="callout tip"><strong>Try this</strong> Use made-up names only. Draw, point or say instead of writing.<ol><li>Write four made-up names for a friendship group.</li><li>Draw a dot for each name.</li><li>Draw a line for each pair who are friends. Show your teacher.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="local-global-maps">
+          <h2 class="syllabus-phase">Mapping Local and Global Networks</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Design</strong> a navigational map of different global or local networks</em></p>
+
+          <p>A <strong>navigational map</strong> helps people find their way. It shows routes, stops and links. A <strong>local</strong> network is close to home, such as a bus route in your town. A <strong>global</strong> network spans the world, such as air routes between countries.</p>
+          <p>Example: a made-up town has a bus route with four stops. Each stop is a dot. A line joins the stops in order. An arrow shows which way the bus travels.</p>
+          <p>Use the same rules for both kinds of map:</p>
+          <ol>
+          <li>Label each dot clearly.</li>
+          <li>Use one line style for each route.</li>
+          <li>Add a key that explains each symbol.</li>
+          </ol>
+          <div class="callout tip"><strong>Try this</strong> Draw a made-up bus route.<ol><li>Draw four dots for four stops. Name each stop.</li><li>Join the stops with lines, in order.</li><li>Add an arrow to show which way the bus goes.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="audience-game-program">
+          <h2 class="syllabus-phase">Taking Part in Making a Game</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01, CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Participate</strong> in creating a digital game or program using software to engage a specific audience</em></p>
+
+          <p>An <strong>audience</strong> is the group of people a game or program is made for. To <strong>engage</strong> an audience means to keep them interested and involved.</p>
+          <p>Example: a group makes a simple quiz game for Year 2 students. They use bright colours and short questions. Each person has a job. One person draws, one writes the questions and one tests the game.</p>
+          <p>Share the jobs fairly. Ask your audience what they think, and listen to the answer.</p>
+          <div class="callout tip"><strong>Try this</strong> Plan a game for one audience with a partner. Draw, point or say instead of writing.<ol><li>Name your audience, such as younger students or a sports club.</li><li>Choose one thing that would keep them interested.</li><li>Test your idea with one friend, and write down what they say.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="algorithm-steps">
+          <h2 class="syllabus-phase">Writing Step-by-Step Instructions</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-ALG-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Write</strong> an algorithm to engage an identified audience in a simulated web application, program or online game environment</em></p>
+
+          <p>An <strong>algorithm</strong> is a list of clear steps that does a task. The steps are in order. A recipe for toast is an algorithm.</p>
+          <p>A <strong>simulation</strong> is a pretend version of something real. A practice game with fake players is a simulation.</p>
+          <p>Example: an algorithm for a quiz game might say:</p>
+          <ol>
+          <li>Show a question.</li>
+          <li>Wait for the player to answer.</li>
+          <li>If the answer is right, add one point.</li>
+          <li>Show the score.</li>
+          </ol>
+          <p>A computer needs steps that are this clear.</p>
+          <div class="callout tip"><strong>Try this</strong> Write an algorithm for making a sandwich. Draw, point or say instead of writing.<ol><li>Write five steps, one step on each card.</li><li>Ask a friend to follow your steps, using objects or pictures.</li><li>Fix any step your friend could not follow.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="product-impact-users">
+          <h2 class="syllabus-phase">How a Product Affects Its Users</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DES-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Recognise</strong> the impact a program or product has had on the intended user</em></p>
+
+          <p>A <strong>product</strong> is something made for people to use. An app, a game and a website are products. The <strong>impact</strong> is the change a product makes for the people who use it.</p>
+          <p>Here is an imagined example, not a real app. A reminder app helps a student start homework on time. The student feels less stressed. A product can also have a bad impact, such as using too much time.</p>
+          <p>To recognise an impact, watch what the user does, with their permission. Then ask them how they feel.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one product you use, such as a game or a reminder app. Draw, point or say instead of writing.<ol><li>Write one way it helps you.</li><li>Write one way it does not help you.</li><li>Ask a friend the same two questions. Write down their answers.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="network-performance">
+          <h2 class="syllabus-phase">Checking How a Network Performs</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Monitor</strong> the performance of a network in terms of bandwidth, speed, connectedness, compatibility and reliability</em></p>
+
+          <p>To <strong>monitor</strong> means to check something over time. A network’s <strong>performance</strong> is how well it works. You can check five things:</p>
+          <ul>
+          <li><strong>Speed</strong>: how quickly information arrives.</li>
+          <li><strong>Bandwidth</strong>: how much information can move through the network in a set time.</li>
+          <li><strong>Connectedness</strong>: how well devices are linked.</li>
+          <li><strong>Compatibility</strong>: whether devices can work together.</li>
+          <li><strong>Reliability</strong>: whether the network works every time.</li>
+          </ul>
+          <p>Example: a video call keeps freezing at school. The class checks the speed first.</p>
+          <div class="callout tip"><strong>Try this</strong> Use a device with your teacher’s help. Draw, point or say instead of writing.<ol><li>Open the same video or web page on a device.</li><li>Write how long it takes to load.</li><li>Count how many times it freezes.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Make a step list with pictures that someone else can follow. Draw a simple route map with stops and arrows. Say what you would check if a video keeps freezing.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsn-3"></div>
+
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <!--  TESTING AND EVALUATING                                -->
+        <!-- ═══════════════════════════════════════════════════════ -->
+        <div class="part-block">
+          <span class="part-number">Syllabus Part 4</span>
+          <span class="part-name">Testing and evaluating</span>
+        </div>
+
+        <aside class="core topic-breakout subtopic-breakout" aria-label="Part introduction">
+          <p>This part is about <strong>checking your work</strong>. You will ask for feedback, check your skills and share what you found.</p>
+          <p class="breakout-question">How do you know when something you made works well?</p>
+        </aside>
+
+        <section id="feedback-on-product">
+          <h2 class="syllabus-phase">Using Feedback on a Product</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01, CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> feedback to evaluate the product</em></p>
+
+          <p><strong>Feedback</strong> is what people say about a product. A product can be an app, a game or a poster. To <strong>evaluate</strong> means to judge how good something is.</p>
+          <p>Example: a student makes a reminder app. A user says the buttons are too small. The student makes them bigger. The user tries again and says it is easier to tap.</p>
+          <p>Ask for specific answers. “Good” or “bad” does not help you improve.</p>
+          <div class="callout tip"><strong>Try this</strong> Ask one user for feedback. Draw, point or say instead of writing.<ol><li>Ask: “What did you like?” and “What was hard?”</li><li>Write each answer on a card.</li><li>Sort the cards into two piles: keep and change.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="design-skills-check">
+          <h2 class="syllabus-phase">Checking My Design Skills</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DPM-01, CTLS-THI-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Use</strong> a scaffold or checklist to evaluate their design and development skills</em></p>
+
+          <p>A <strong>checklist</strong> is a list of questions you tick off. You can use one to check your own skills.</p>
+          <p>Example: a student finishes a poster on a tablet. The checklist asks: Did I plan my steps first? Did I test my work? Did I ask for feedback? The student ticks yes or no for each one.</p>
+          <p>Each “no” shows one skill to practise next time.</p>
+          <div class="callout tip"><strong>Try this</strong> Check your last task. Draw, point or say instead of writing.<ol><li>Write five yes or no questions about it.</li><li>Answer each question with a tick.</li><li>Pick one skill to practise next time.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="changing-needs-tech">
+          <h2 class="syllabus-phase">How Changing Needs Shape Technology</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-EVL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Reflect</strong> on how people’s changing needs have shaped computer technology</em></p>
+
+          <p>A <strong>need</strong> is something people must have to live, learn or work. Needs change over time. Technology changes to meet new needs.</p>
+          <p>Example: families once shared one phone at home. Now many people carry their own phone. Their need to stay in touch changed what phones are made to do.</p>
+          <p>To <strong>reflect</strong> means to think back on what happened. Ask yourself what the need was, and how the device meets it.</p>
+          <div class="callout tip"><strong>Try this</strong> Think about one device you use. Draw, point or say instead of writing.<ol><li>Write one need the device was made to meet.</li><li>Write one need people may have in the future.</li><li>Say whether the device could meet that future need.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="checking-network-map">
+          <h2 class="syllabus-phase">Checking a Network Map</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-DAT-02, CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em>Independently or collaboratively <strong>evaluate</strong> a network map or sociogram, including accuracy, efficiency, reliability, clarity</em></p>
+
+          <p>To check a map, ask four questions:</p>
+          <ul>
+          <li><strong>Accuracy</strong>: is the map correct?</li>
+          <li><strong>Efficiency</strong>: does it show only what is needed, with no extra lines?</li>
+          <li><strong>Reliability</strong>: would the same facts give the same map each time?</li>
+          <li><strong>Clarity</strong>: can someone else understand it?</li>
+          </ul>
+          <p>Example: a map shows Ana linked to Ben. Ben says they are not friends. The map is not accurate. The student removes the line.</p>
+          <div class="callout tip"><strong>Try this</strong> Check a map with a partner. Draw, point or say instead of writing.<ol><li>Compare the map with the people in the group.</li><li>Ask your partner: “Can you follow this map?”</li><li>Fix one line or label, then check again.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="sharing-check-results">
+          <h2 class="syllabus-phase">Sharing What the Check Found</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COM-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Communicate</strong> outcomes of an evaluation</em></p>
+
+          <p>To <strong>communicate</strong> means to share information so that others understand it. When you finish checking, share what you found.</p>
+          <p>Example: a group tells the class, “Our map was clear. One line was wrong, so we fixed it.”</p>
+          <p>A short report has three parts: what worked, what did not, and what you will change.</p>
+          <div class="callout tip"><strong>Try this</strong> Write three sentences about your last task. Draw, point or say instead of writing. Ask someone to read it aloud.<ol><li>Write one thing that worked.</li><li>Write one thing that did not work.</li><li>Show or read your three sentences to a partner or your teacher.</li></ol></div>
+        </section>
+
+        <hr class="divider" />
+
+        <section id="careers-connecting-people">
+          <h2 class="syllabus-phase">Jobs That Connect People</h2>
+          <p class="outcome-subtitle">🎯 <em>(CTLS-COL-01)</em></p>
+          <p class="syllabus-concept">📌 <em><strong>Explore</strong> careers in connecting people and systems</em></p>
+
+          <p>A <strong>career</strong> is work that you do over many years. Some jobs help people connect with each other and with technology.</p>
+          <p>Here are three examples:</p>
+          <ul>
+          <li>A <strong>network technician</strong> sets up and fixes Wi-Fi and cables.</li>
+          <li>A <strong>community manager</strong> looks after an online group and its rules. If a group feels unsafe, tell a trusted adult.</li>
+          <li>A <strong>video producer</strong> helps people share stories on screen.</li>
+          </ul>
+          <p>Many jobs use skills from this topic.</p>
+          <div class="callout tip"><strong>Try this</strong> Pick one job from the list. Draw, point or say instead of writing.<ol><li>Write one thing the person does each day.</li><li>Name one skill from this topic that would help.</li><li>Tell a friend or family member which job interests you.</li></ol></div>
+          <div class="callout assessor"><strong>Show what you know</strong> Try one of these ways. Say one thing you changed after feedback. Draw a checklist with three ticks. Point to a job and say one thing that person does.</div>
+        </section>
+
+        <div class="quiz" data-quiz="lsn-4"></div>
+      </div>
+
+        <nav class="topic-pager" aria-label="Previous and next topic">
+          <span class="pager-card pager-prev pager-empty" aria-hidden="true"></span>
+          <a class="pager-card pager-next nav-item-core" href="ls-user-experience.html" rel="next"><span class="pager-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span><span class="pager-text"><span class="pager-dir">Next topic</span><span class="pager-title">Life Skills: User Experience</span><span class="pager-desc">Using and shaping interfaces</span></span></a>
+        </nav>
+    </main>
+  </div>
+
+  <!-- ── Footer ── -->
+  <footer>
+    <div class="footer-inner">
+      <div>
+        <a href="../index.html" class="footer-brand">
+          <div class="footer-logo" aria-hidden="true"><svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/><rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg></div>
+          <span class="footer-name">CompTech Notes</span>
+        </a>
+        <p class="footer-desc">Notes for every dot point of the NSW Computing Technology 7–10 syllabus, from your first network map in Year 7 to a finished project in Year 10.</p>
+      </div>
+      <div class="footer-col footer-col-eis">
+        <h4>Information Systems</h4>
+        <a href="modelling-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Modelling Networks and Social Connections</a>
+        <a href="user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Designing for User Experience</a>
+        <a href="analysing-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Analysing Data</a>
+      </div>
+      <div class="footer-col footer-col-sd">
+        <h4>Software</h4>
+        <a href="mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Building Mechatronic and Automated Systems</a>
+        <a href="games-simulations.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Creating Games and Simulations</a>
+        <a href="apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Developing Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Life Skills</h4>
+        <a href="ls-networks.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="6" r="2.5"/><circle cx="5.5" cy="18" r="2.5"/><circle cx="18.5" cy="18" r="2.5"/><path d="M10.9 8.2 6.6 15.8M13.1 8.2l4.3 7.6M8 18h8"/></svg></span>Life Skills: Networks and Social Connections</a>
+        <a href="ls-user-experience.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 8.5h18"/><path d="M10.5 11.5l6 2.4-2.6 1.2-1.2 2.7z"/></svg></span>Life Skills: User Experience</a>
+        <a href="ls-data.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 3.5V20.5h16.5"/><path d="M7 18v-4.5M11.5 18v-7M16 18v-9.5"/><path d="M5.5 10.5 9.5 7l3.5 1.5 6-5"/></svg></span>Life Skills: Data</a>
+        <a href="ls-mechatronics.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><circle cx="12" cy="12" r="3.2"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg></span>Life Skills: Mechatronic Systems</a>
+        <a href="ls-games.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="7.5" width="18" height="10" rx="5"/><path d="M8 10.5v4M6 12.5h4"/><circle cx="15.5" cy="11.5" r=".9"/><circle cx="17.7" cy="13.7" r=".9"/></svg></span>Life Skills: Games and Simulations</a>
+        <a href="ls-apps-web.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18"/><path d="M10 12.5 8 14.5l2 2M14 12.5l2 2-2 2"/></svg></span>Life Skills: Apps and Web Software</a>
+      </div>
+      <div class="footer-col footer-col-core">
+        <h4>Resources</h4>
+        <a href="toolkit.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 17.5 17.5 3 21 6.5 6.5 21z"/><path d="M6.6 13.9l1.7 1.7M9.4 11.1l1.2 1.2M12.1 8.4l1.7 1.7M14.9 5.6l1.2 1.2"/></svg></span>Course Toolkit</a>
+        <a href="project-guide.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6 21V3.5"/><path d="M6 5h11.5L15 8.5 17.5 12H6"/></svg></span>Project Guide</a>
+        <a href="example-project.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/><circle cx="12" cy="17" r="1.2"/><path d="M4 20.5h16"/></svg></span>Example Project</a>
+        <a href="glossary.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M3 5.5c3-1.3 6-1.3 9 .5 3-1.8 6-1.8 9-.5V19c-3-1.3-6-1.3-9 .5-3-1.8-6-1.8-9-.5z"/><path d="M12 6v13.5"/></svg></span>Glossary</a>
+        <a href="resources.html"><span class="f-ico" aria-hidden="true"><svg viewBox="0 0 24 24" focusable="false"><path d="M6.5 3h11v18l-5.5-3.8L6.5 21z"/><path d="M9.5 9.5l2 2 3.5-3.5"/></svg></span>Certified Resources</a>
+        <a href="https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022" target="_blank" rel="noopener">NESA Syllabus ↗</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 CompTech Notes · Life Skills: Networks and Social Connections</span>
+      <span>Aligned to the NESA syllabus · For educational purposes only</span>
+    </div>
+    <nav class="footer-more" aria-label="More from 4BZDOG">
+      <span>More from 4BZDOG</span>
+      <a href="https://4bzdog.github.io/HSC-Enterprise-Computing/" rel="noopener">Enterprise Computing Notes ↗</a>
+      <a href="https://4bzdog.github.io/HSC_SoftwareEngineering/" rel="noopener">Software Engineering Notes ↗</a>
+      <a href="https://4bzdog.github.io/" rel="noopener">All projects ↗</a>
+      <a href="https://github.com/4BZDOG/Computing-Technology-7-10" rel="noopener">Source on GitHub ↗</a>
+    </nav>
+  </footer>
+
+  <script src="../js/glossary-data.js?v=04afc2c9"></script>
+  <script src="../js/quizzes/ls-networks.js?v=2819024a"></script>
+  <script src="../js/quiz.js?v=3e6185a0" defer></script>
+  <script src="../js/nesa-diagram-data.js?v=f41d8fff"></script>
+  <script src="../js/nesa-diagrams.js?v=6bab3032" defer></script>
+  <script src="../js/main.js?v=7136f5c2"></script>
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <!-- Diagram Lightbox Modal -->
+  <!-- ═══════════════════════════════════════════════════════ -->
+  <div class="lightbox-modal" id="diagram-lightbox" role="dialog" aria-labelledby="lightbox-title" aria-hidden="true">
+    <div class="lightbox-overlay"></div>
+    <div class="lightbox-container">
+      <div class="lightbox-header">
+        <h2 id="lightbox-title" class="lightbox-title">Diagram View</h2>
+        <button type="button" class="lightbox-close" aria-label="Close diagram view">✕</button>
+      </div>
+      <div class="lightbox-canvas">
+        <div class="lightbox-content" id="lightbox-content"></div>
+      </div>
+      <div class="lightbox-controls">
+        <button type="button" class="lightbox-btn" id="zoom-out" aria-label="Zoom out">−</button>
+        <span class="lightbox-zoom-level" id="zoom-level">100%</span>
+        <button type="button" class="lightbox-btn" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" class="lightbox-btn" id="reset-view" aria-label="Reset view">⟲</button>
+      </div>
+      <div class="lightbox-info">
+        <p>Scroll to zoom • Drag to pan • <kbd>Esc</kbd> to close</p>
+      </div>
+    </div>
+  </div>
+  <script src="../js/progress.js?v=ef1cec3e" defer></script>
+  <script src="../js/topic-header.js?v=af48f2c4" defer></script>
+  <script src="../js/stage.js?v=3d88114d" defer></script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://4bzdog.github.io/Computing-Technology-7-10/sitemap.xml
