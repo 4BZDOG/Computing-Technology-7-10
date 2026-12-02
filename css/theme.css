@@ -1646,7 +1646,7 @@ a.hours-seg:hover { background: color-mix(in srgb, var(--tone) 30%, var(--surfac
 :root[data-theme] thead th {
   background: #0B1B2E;
   color: #E8EEF6;
-  font: 600 .66rem/1.3 var(--font-mono);
+  font: 600 .74rem/1.3 var(--font-mono);
   letter-spacing: .1em;
   text-transform: uppercase;
   padding: .8rem 1rem;
