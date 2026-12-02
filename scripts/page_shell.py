@@ -25,9 +25,9 @@ THEME_COLOUR = '#0F3D4C'
 
 FAVICON = ("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'>"
            "<rect width='100' height='100' rx='22' fill='%230E7490'/>"
-           "<rect x='20' y='52' width='16' height='30' rx='3' fill='%23fff'/>"
-           "<rect x='42' y='32' width='16' height='50' rx='3' fill='%23E8A317'/>"
-           "<rect x='64' y='18' width='16' height='64' rx='3' fill='%23fff'/></svg>")
+           "<rect x='12' y='20' width='76' height='52' rx='10' fill='%23fff'/>"
+           "<path d='M42 33v26l22-13z' fill='%230E7490'/>"
+           "<rect x='34' y='80' width='32' height='7' rx='3.5' fill='%23E8A317'/></svg>")
 
 
 def esc(s):
@@ -54,7 +54,7 @@ def head(*, title, description, path, og_type='article', crumbs=None, descriptio
               + json.dumps({'@context': 'https://schema.org', '@type': 'BreadcrumbList', 'itemListElement': items}, indent=2, ensure_ascii=False).replace('\n', '\n  ')
               + '\n  </script>\n')
     return f'''<!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en-AU" data-theme="light">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
