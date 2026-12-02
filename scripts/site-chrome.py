@@ -65,18 +65,19 @@ for _ls, _fa in (('ls-networks', 'modelling-networks'), ('ls-user-experience', '
                  ('ls-mechatronics', 'mechatronics'), ('ls-games', 'games-simulations'), ('ls-apps-web', 'apps-web')):
     ICONS[_ls] = ICONS[_fa]
 
-# The logo tile: three bars, teal tile (styled by css/theme.css)
+# The logo tile: a monitor with a play mark, teal tile (styled by css/theme.css)
 BRAND_GLYPH = ('<svg class="brand-glyph" viewBox="0 0 24 24" aria-hidden="true" focusable="false">'
-               '<rect x="3.5" y="12" width="4.5" height="8" rx="1"/><rect x="9.75" y="7" width="4.5" height="13" rx="1"/>'
-               '<rect x="16" y="3.5" width="4.5" height="16.5" rx="1"/></svg>')
+               '<rect class="g-screen" x="2.5" y="3.5" width="19" height="13" rx="2.5"/>'
+               '<path class="g-play" d="M10 7.1v5.8l5-2.9z"/>'
+               '<rect class="g-stand" x="8" y="18.5" width="8" height="2" rx="1"/></svg>')
 SITE_NAME = 'CompTech Notes'
 NESA_URL = 'https://curriculum.nsw.edu.au/learning-areas/tas/computing-technology-7-10-2022'
 BASE_PATH = '/Computing-Technology-7-10/'
 # The footer's "More from 4BZDOG" row: the two senior sister sites first, then the author's projects and this site's source.
 # The sister sites' scripts (scripts/site-chrome.py) mirror this row; keep them in step.
 MORE_LINKS = [
-    ('Enterprise Computing Notes', 'https://4bzdog.github.io/HSC-Enterprise-Computing/'),
     ('Software Engineering Notes', 'https://4bzdog.github.io/HSC_SoftwareEngineering/'),
+    ('Enterprise Computing Notes', 'https://4bzdog.github.io/HSC-Enterprise-Computing/'),
     ('All projects', 'https://4bzdog.github.io/'),
     ('Source on GitHub', 'https://github.com/4BZDOG/Computing-Technology-7-10'),
 ]
