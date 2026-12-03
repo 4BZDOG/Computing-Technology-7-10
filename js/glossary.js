@@ -4,6 +4,9 @@
    scripts/build-glossary.py reads them to write js/glossary-data.js.
    ============================================================ */
 document.addEventListener('DOMContentLoaded', () => {
+  /* site-config:start: the glossary's group filters, as [chip class, filter value] */
+  const CHIP_GROUPS = [['chip-eis', 'eis'], ['chip-sd', 'sd']];
+  /* site-config:end */
   const input = document.getElementById('glossary-search');
   const wrap = document.getElementById('search-wrapper');
   const clear = document.getElementById('search-clear');
@@ -28,7 +31,7 @@ document.addEventListener('DOMContentLoaded', () => {
       text: el.textContent.toLowerCase(),
       nesa: !!el.querySelector('.term-nesa'),
       years: new Set(tags.map(c =>
-        c.classList.contains('chip-eis') ? 'eis' : c.classList.contains('chip-sd') ? 'sd' : 'core')),
+        (CHIP_GROUPS.find(([cls]) => c.classList.contains(cls)) || [null, 'core'])[1])),
       topics: new Set(tags.map(c => c.textContent.trim()))
     };
   });
