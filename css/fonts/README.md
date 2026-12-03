@@ -1,12 +1,12 @@
 # Fonts
 
-These fonts are served from this folder, so no page makes a request to a font host. Each file is the unmodified WOFF2 subset that Google Fonts serves for the family, so a page downloads only the subsets whose characters it uses (`unicode-range`); the `@font-face` rules are at the top of `../styles.css`, with `font-display: swap`.
+These fonts are served from this folder, so no page makes a request to a font host. IBM Plex Mono is the unmodified WOFF2 latin subset that Google Fonts serves for each weight. Lexend and Bricolage Grotesque are the unmodified latin variable-weight WOFF2 files published by Fontsource (one file covers every weight). A page downloads only the files whose characters it uses (`unicode-range`); the `@font-face` rules are at the top of `../styles.css`, with `font-display: swap`.
 
-All of them are licensed under the SIL Open Font License, Version 1.1. Each file also carries its copyright and licence in its own metadata (name table).
+All of them are licensed under the SIL Open Font License, Version 1.1. Each file also carries its copyright notice in its own metadata (name table); the licence text is below.
 
-- **IBM Plex Sans**: Copyright 2019 IBM Corp. All rights reserved.
-- **IBM Plex Mono**: Copyright 2017 IBM Corp. All rights reserved.
-- **Space Grotesk**: Copyright 2020 The Space Grotesk Project Authors (https://github.com/floriankarsten/space-grotesk)
+- **Lexend** (reading text): Copyright 2019 The Lexend Project Authors (https://github.com/googlefonts/lexend)
+- **Bricolage Grotesque** (headings and labels): Copyright 2022 The Bricolage Grotesque Project Authors (https://github.com/ateliertriay/bricolage)
+- **IBM Plex Mono** (code): Copyright 2017 IBM Corp. All rights reserved.
 
 To change a font: download the new files, update the `@font-face` rules in `../styles.css`, and keep this list and the licence text with the files.
 

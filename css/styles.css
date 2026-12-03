@@ -14,70 +14,74 @@
    ============================================================ */
 
 /* site-config:start: this site's fonts, palette and colour tokens */
-/* Fonts, served from this site (css/fonts/): no request goes to a font host. See css/fonts/README.md. */
+/* Fonts, served from this site (css/fonts/): no request goes to a font host. See css/fonts/README.md.
+   Lexend (reading text) was drawn to make text easier to read; Bricolage Grotesque gives the headings
+   their friendly, chunky voice; IBM Plex Mono is kept for code. */
 @font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/ibm-plex-mono-400-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 500; font-display: swap; src: url('fonts/ibm-plex-mono-500-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 @font-face { font-family: 'IBM Plex Mono'; font-style: normal; font-weight: 600; font-display: swap; src: url('fonts/ibm-plex-mono-600-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'IBM Plex Sans'; font-style: normal; font-weight: 400 600; font-display: swap; src: url('fonts/ibm-plex-sans-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
-@font-face { font-family: 'Space Grotesk'; font-style: normal; font-weight: 500 700; font-display: swap; src: url('fonts/space-grotesk-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Lexend'; font-style: normal; font-weight: 100 900; font-display: swap; src: url('fonts/lexend-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: 'Bricolage Grotesque'; font-style: normal; font-weight: 200 800; font-display: swap; src: url('fonts/bricolage-grotesque-latin.woff2') format('woff2'); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
 
 /* ── Custom Properties ── */
+/* Maker space palette: warm white paper, deep indigo ink, a sunny yellow, sky blue for
+   Information Systems and a warm orange for Software */
 :root {
-  --font-body:      'IBM Plex Sans', system-ui, -apple-system, 'Segoe UI', sans-serif;
-  --font-display:   'Space Grotesk', 'IBM Plex Sans', system-ui, sans-serif;
+  --font-body:      'Lexend', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-display:   'Bricolage Grotesque', 'Lexend', system-ui, sans-serif;
   --font-mono:      'IBM Plex Mono', ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
 
-  --primary:        #0A7C86;   /* teal-cyan */
-  --primary-dark:   #075E66;
-  --primary-light:  #E3F4F5;
-  --secondary:      #0E9AA7;
-  --accent:         #E8A317;   /* signal amber: highlights, KPI deltas, focus marks */
+  --primary:        #4338CA;   /* indigo: links, buttons, focus */
+  --primary-dark:   #3730A3;
+  --primary-light:  #ECEBFF;
+  --secondary:      #0369A1;
+  --accent:         #FFC23D;   /* sunshine: fills and highlights, always with ink text */
 
-  --sd:         #6D3FD9;   /* violet */
-  --sd-light:   #EFE9FD;
-  --sd-dark:    #5B2EC4;
+  --sd:         #C2410C;   /* Software: warm orange */
+  --sd-light:   #FFEDE2;
+  --sd-dark:    #9A3412;
 
-  --eis:         #0E7490;   /* cyan */
-  --eis-light:   #E0F2F7;
-  --eis-dark:    #0B5C72;
+  --eis:         #0369A1;   /* Information Systems: sky blue */
+  --eis-light:   #E0F2FE;
+  --eis-dark:    #075985;
 
-  --core:           #334155;   /* slate: resources */
-  --core-light:     #E8EDF3;
+  --core:           #4A4770;   /* indigo grey: Life Skills and resources */
+  --core-light:     #EEEDF6;
 
   --danger:         #DC2626;
-  --warning:        #D97706;
-  --success:        #16A34A;
-  --info:           #0891B2;
+  --warning:        #B45309;
+  --success:        #15803D;
+  --info:           #0369A1;
 
-  --bg:             #F3F6FA;   /* cool mist */
-  --bg-secondary:   #E9EEF5;
-  --bg-tertiary:    #F8FAFC;
+  --bg:             #FFFCF5;   /* warm white paper */
+  --bg-secondary:   #F4F1FA;
+  --bg-tertiary:    #FFFEFA;
   --surface:        #FFFFFF;
-  --surface-hover:  #F0F4F9;
-  --border:         #DCE3EC;   /* hairline */
-  --border-strong:  #C3CDDA;
+  --surface-hover:  #F7F5FF;
+  --border:         #E4E0F0;
+  --border-strong:  #CBC6E0;
 
-  --text-primary:   #0B1B2E;   /* ink */
-  --text-secondary: #44546A;
-  --text-muted:     #52607A;   /* darkened again so it passes WCAG AA (4.5:1) on the grey page of light mode */
-  --text-inverse:   #F3F6FA;
+  --text-primary:   #1D1B38;   /* ink */
+  --text-secondary: #45426A;
+  --text-muted:     #5C5982;   /* 6.4:1 on the paper */
+  --text-inverse:   #FFFCF5;
 
-  --nav-bg:         #0B1B2E;
-  --nav-text:       #C5D2E2;
-  --nav-active:     #0A7C86;
+  --nav-bg:         #FFFFFF;
+  --nav-text:       #2E2B52;
+  --nav-active:     #4338CA;
 
-  --shadow-sm:   0 1px 2px 0 rgba(11,27,46,.05);
-  --shadow-md:   0 4px 10px -2px rgba(11,27,46,.10), 0 2px 4px -2px rgba(11,27,46,.06);
-  --shadow-lg:   0 12px 24px -6px rgba(11,27,46,.16), 0 4px 8px -4px rgba(11,27,46,.08);
-  --shadow-xl:   0 20px 36px -8px rgba(11,27,46,.20), 0 8px 12px -6px rgba(11,27,46,.10);
+  --shadow-sm:   0 1px 2px 0 rgba(29,27,56,.06);
+  --shadow-md:   0 4px 10px -2px rgba(29,27,56,.10), 0 2px 4px -2px rgba(29,27,56,.06);
+  --shadow-lg:   0 12px 24px -6px rgba(29,27,56,.16), 0 4px 8px -4px rgba(29,27,56,.08);
+  --shadow-xl:   0 20px 36px -8px rgba(29,27,56,.20), 0 8px 12px -6px rgba(29,27,56,.10);
 
-  /* Small radii: this is a dashboard, not a sticker sheet */
-  --radius-sm:   4px;
-  --radius-md:   6px;
-  --radius-lg:   8px;
-  --radius-xl:   8px;
-  --radius-2xl:  12px;
-  --radius-full: 4px;
+  /* Round, friendly corners */
+  --radius-sm:   8px;
+  --radius-md:   12px;
+  --radius-lg:   14px;
+  --radius-xl:   18px;
+  --radius-2xl:  24px;
+  --radius-full: 999px;
 
   --transition: 160ms cubic-bezier(.4,0,.2,1);
 
@@ -93,36 +97,36 @@
   --z-skip:     10000;
 }
 
-/* Dark mode: deep navy with teal signal */
+/* Dark mode: a night-time workshop, deep indigo with bright stickers */
 [data-theme="dark"] {
-  --primary:        #36C2CC;
-  --primary-dark:   #22A3AD;
-  --primary-light:  #0F2A38;
-  --secondary:      #5AD1D9;
-  --accent:         #F5B83D;
+  --primary:        #A5B4FC;
+  --primary-dark:   #818CF8;
+  --primary-light:  #2A2763;
+  --secondary:      #7DD3FC;
+  --accent:         #FFD166;
 
-  --sd:         #A78BFA;
-  --sd-light:   #1E1838;
-  --sd-dark:    #C4B5FD;
+  --sd:         #FB923C;
+  --sd-light:   #3A2117;
+  --sd-dark:    #FDBA74;
 
   --eis:         #38BDF8;
-  --eis-light:   #0C2536;
+  --eis-light:   #0E2A40;
   --eis-dark:    #7DD3FC;
 
-  --core:           #94A3B8;
-  --core-light:     #1A2536;
+  --core:           #A9A6CF;
+  --core-light:     #262446;
 
-  --bg:             #0A1220;
-  --bg-secondary:   #0F1A2C;
-  --bg-tertiary:    #0D1626;
-  --surface:        #111C2E;
-  --surface-hover:  #17243A;
-  --border:         #22324A;
-  --border-strong:  #33465F;
+  --bg:             #15132A;
+  --bg-secondary:   #1B1934;
+  --bg-tertiary:    #181630;
+  --surface:        #211E3F;
+  --surface-hover:  #2A2750;
+  --border:         #39355F;
+  --border-strong:  #504B80;
 
-  --text-primary:   #E8EEF6;
-  --text-secondary: #A9B8CC;
-  --text-muted:     #7D8DA3;
+  --text-primary:   #F4F2FF;
+  --text-secondary: #C8C4EA;
+  --text-muted:     #A7A2D2;
 
   --shadow-sm:   0 1px 2px 0 rgba(0,0,0,.35);
   --shadow-md:   0 4px 10px -2px rgba(0,0,0,.45), 0 2px 4px -2px rgba(0,0,0,.35);
@@ -133,50 +137,50 @@
 :root {
   /* Colours the shared rules read: one token for each colour the three skins set differently */
   /* Brand colour as an r, g, b triple, for rgba() tints */
-  --brand-rgb: 10, 124, 134;
-  --brand-night-rgb: 54, 194, 204;
+  --brand-rgb: 67, 56, 202;
+  --brand-night-rgb: 165, 180, 252;
   /* Brand shades */
-  --brand: #0A7C86;
-  --brand-bright: #0E9AA7;
-  --brand-deep: #075E66;
-  --brand-pale: #B8EDF1;
-  --brand-paler: #E0F7F9;
-  /* Dark chrome: navigation bar, hero, topic header, menus, footer */
-  --chrome-hero: #0B1B2E;
-  --chrome-deep: #0B1B2E;
-  --chrome-raised: #111C2E;
-  --chrome-ink: #F3F6FA;
+  --brand: #4338CA;
+  --brand-bright: #5B50E6;
+  --brand-deep: #3730A3;
+  --brand-pale: #C7C2FF;
+  --brand-paler: #ECEBFF;
+  /* Dark chrome (here only the footer and the dark-mode bands) */
+  --chrome-hero: #1D1B38;
+  --chrome-deep: #1D1B38;
+  --chrome-raised: #2A2750;
+  --chrome-ink: #FFFCF5;
   --chrome-ink-hover: #FFFFFF;
-  --chrome-ink-soft: #E1E9F3;
-  --chrome-title: #E8EEF6;
-  --chrome-soft: #C5D2E2;
-  --chrome-muted: #8FA0B8;
-  --chrome-dim: #8797AD;
-  --chrome-faint: #5F6E85;
-  --night-line: #22324A;
+  --chrome-ink-soft: #ECEAF8;
+  --chrome-title: #F4F2FF;
+  --chrome-soft: #D2CEEE;
+  --chrome-muted: #A9A4D4;
+  --chrome-dim: #A29DCC;
+  --chrome-faint: #6F6A9E;
+  --night-line: #39355F;
   /* Headings, part and section bars */
-  --h2-ink: #0B1B2E;
-  --h3-ink: #0B3B45;
-  --h4-ink: #075E66;
-  --h4-ink-end: #0A7C86;
-  --h4-night-ink: #E0F7F9;
-  --h4-night-ink-end: #36C2CC;
-  --phase-mid: #0B8C97;
-  --phase-end: #0E9AA7;
-  --phase-night: #0A7C86;
-  --phase-night-deep: #075E66;
-  --part-night-mid: #0F2A38;
-  --sidebar-label-ink: #8A5A00;
+  --h2-ink: #1D1B38;
+  --h3-ink: #2E2A6B;
+  --h4-ink: #3730A3;
+  --h4-ink-end: #4338CA;
+  --h4-night-ink: #ECEBFF;
+  --h4-night-ink-end: #A5B4FC;
+  --phase-mid: #4F46E5;
+  --phase-end: #5B50E6;
+  --phase-night: #4338CA;
+  --phase-night-deep: #3730A3;
+  --part-night-mid: #2A2763;
+  --sidebar-label-ink: #8A4B00;
   /* Callouts, code and the lightbox */
-  --info-ink: #0B5C72;
-  --info-title: #0B5C72;
-  --info-night-title: #A5F3FC;
-  --code-night-bg: #0A1220;
-  --code-night-ink: #7DD3FC;
-  --code-night-kw: #7DD3FC;
-  --copied-rgb: 14, 116, 144;
-  --copied-ink: #7DD3FC;
-  --lightbox-night-bg: #0A1220;
+  --info-ink: #075985;
+  --info-title: #075985;
+  --info-night-title: #BAE6FD;
+  --code-night-bg: #15132A;
+  --code-night-ink: #A5B4FC;
+  --code-night-kw: #A5B4FC;
+  --copied-rgb: 67, 56, 202;
+  --copied-ink: #C7D2FE;
+  --lightbox-night-bg: #15132A;
 }
 /* site-config:end */
 
