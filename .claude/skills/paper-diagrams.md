@@ -12,7 +12,7 @@ category: content
 
 # Skill: paper-diagrams
 
-Static figures are drawn at runtime by the same engine as the animated diagrams, so the two look like one family: soft fills, a subtle cut shadow, Space Grotesk and IBM Plex type, and the site's palette in light and dark mode. A still diagram is a scene with `still: true` and no beats. It has no player, gets an **Enlarge** button, and scrolls sideways inside its figure on phones when it is wide.
+Static figures are drawn at runtime by the same engine as the animated diagrams, so the two look like one family: soft fills, a subtle cut shadow, the site's own heading and body faces (Bricolage Grotesque and Lexend on this site), and the site's palette in light and dark mode. A still diagram is a scene with `still: true` and no beats. It has no player, gets an **Enlarge** button, and scrolls sideways inside its figure on phones when it is wide.
 
 This engine is the one the two senior sites (HSC Enterprise Computing and HSC Software Engineering) use, so a scene written for one of them can be copied here. Some helpers were written for the senior notation (system flowchart symbols, storyboards, schemas, graphs, network devices and Gantt tables). They are marked "senior notation" below. They work the same here, and a Years 7 to 10 page may use one where it needs that shape.
 
