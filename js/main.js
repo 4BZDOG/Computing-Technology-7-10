@@ -1,12 +1,47 @@
 /* ============================================================
-   Computing Technology 7–10 Notes: main JS
+   Notes site: main JS
    Navigation, theme, collapsible parts and sections, contents
    sheet, lightbox, glossary popovers. Vanilla JS, no dependencies.
-   Every localStorage key starts with "ct-" because this site shares
-   an origin (4bzdog.github.io) with sister sites.
+   Shared by the three sister sites: everything outside the
+   site-config block is identical on all three
+   (scripts/shared-files.json, scripts/shared_files.py).
    ============================================================ */
 
 document.addEventListener('DOMContentLoaded', () => {
+
+  /* site-config:start: this site's own values. The three sister sites share an origin, so every
+     storage key starts with the site's prefix. EFFECTS switches on the paper skin's motion effects. */
+  const THEME_KEY = 'ct-theme';
+  const PART_KEY = 'ct-parts';
+  const COLLAPSE_KEY = 'ct-collapsed';
+  const EFFECTS = { diagramReveal: false, pointer: false, parallax: false };
+
+  /* NESA Computing Technology 7–10 outcomes (mainstream CT5 and Life Skills CTLS), shown when hovering an outcome chip.
+     Text is NESA's, from resources/nesa-syllabus-content.md (scripts/check-site.py keeps them in step). */
+  const OUTCOME_TEXT = {
+    'CT5-SAF-01': 'Selects and applies safe, secure and responsible practices in the ethical use of data and computing technology',
+    'CT5-DPM-01': 'Applies iterative processes to define problems and plan, design, develop and evaluate computing solutions',
+    'CT5-COL-01': 'Manages, documents and explains individual and collaborative work practices',
+    'CT5-EVL-01': 'Understands how innovation, enterprise and automation have inspired the evolution of computing technology',
+    'CT5-DAT-01': 'Explains how data is stored, transmitted and secured in digital systems and how information is communicated in a range of contexts',
+    'CT5-COM-01': 'Communicates ideas, processes and solutions using appropriate media',
+    'CT5-OPL-01': 'Designs, produces and evaluates algorithms and implements them in a general-purpose and/or object-oriented programming language',
+    'CT5-THI-01': 'Applies computational, design and systems thinking to the development of computing solutions',
+    'CT5-DAT-02': 'Acquires, represents, analyses and visualises simple and structured data',
+    'CT5-DES-01': 'Designs and creates user interfaces and the user experience',
+    'CT4-ADJ-01': 'In Stage 4 teachers may adjust the Stage 5 outcomes as appropriate to the needs of students in Years 7 and 8 (Stage 4 adjustment)',
+    'CTLS-SAF-01': 'Uses computing technologies and data safely and responsibly',
+    'CTLS-DPM-01': 'Recognises the processes used to design and produce computing solutions',
+    'CTLS-COL-01': 'Demonstrates skills to manage computing projects using collaborative work practices',
+    'CTLS-EVL-01': 'Explores the evolution and innovations in computing technology',
+    'CTLS-DAT-01': 'Uses data in everyday contexts',
+    'CTLS-COM-01': 'Communicates ideas, processes or solutions',
+    'CTLS-ALG-01': 'Develops simple algorithms',
+    'CTLS-THI-01': 'Participates in planning computing projects using computational, design and systems thinking',
+    'CTLS-DAT-02': 'Recognises that data can be represented in different forms',
+    'CTLS-DES-01': 'Collaborates to develop user interfaces and user experiences'
+  };
+  /* site-config:end */
 
   /* ── Skip Link (Accessibility) ── */
   const mainContent = document.querySelector('.main-content, .content-body, main');
@@ -20,7 +55,6 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   /* ── Theme Toggle ── */
-  const THEME_KEY = 'ct-theme';
   let stored = null;
   try { stored = localStorage.getItem(THEME_KEY); } catch {}
   const saved = stored ||
@@ -73,32 +107,6 @@ document.addEventListener('DOMContentLoaded', () => {
       vt.finished.finally(() => root.classList.remove('theme-transition'));
     });
   });
-
-  /* NESA Computing Technology 7–10 outcomes (mainstream CT5 and Life Skills CTLS), shown when hovering an outcome chip.
-     Text is NESA's, from resources/nesa-syllabus-content.md (scripts/check-site.py keeps them in step). */
-  const OUTCOME_TEXT = {
-    'CT5-SAF-01': 'Selects and applies safe, secure and responsible practices in the ethical use of data and computing technology',
-    'CT5-DPM-01': 'Applies iterative processes to define problems and plan, design, develop and evaluate computing solutions',
-    'CT5-COL-01': 'Manages, documents and explains individual and collaborative work practices',
-    'CT5-EVL-01': 'Understands how innovation, enterprise and automation have inspired the evolution of computing technology',
-    'CT5-DAT-01': 'Explains how data is stored, transmitted and secured in digital systems and how information is communicated in a range of contexts',
-    'CT5-COM-01': 'Communicates ideas, processes and solutions using appropriate media',
-    'CT5-OPL-01': 'Designs, produces and evaluates algorithms and implements them in a general-purpose and/or object-oriented programming language',
-    'CT5-THI-01': 'Applies computational, design and systems thinking to the development of computing solutions',
-    'CT5-DAT-02': 'Acquires, represents, analyses and visualises simple and structured data',
-    'CT5-DES-01': 'Designs and creates user interfaces and the user experience',
-    'CT4-ADJ-01': 'In Stage 4 teachers may adjust the Stage 5 outcomes as appropriate to the needs of students in Years 7 and 8 (Stage 4 adjustment)',
-    'CTLS-SAF-01': 'Uses computing technologies and data safely and responsibly',
-    'CTLS-DPM-01': 'Recognises the processes used to design and produce computing solutions',
-    'CTLS-COL-01': 'Demonstrates skills to manage computing projects using collaborative work practices',
-    'CTLS-EVL-01': 'Explores the evolution and innovations in computing technology',
-    'CTLS-DAT-01': 'Uses data in everyday contexts',
-    'CTLS-COM-01': 'Communicates ideas, processes or solutions',
-    'CTLS-ALG-01': 'Develops simple algorithms',
-    'CTLS-THI-01': 'Participates in planning computing projects using computational, design and systems thinking',
-    'CTLS-DAT-02': 'Recognises that data can be represented in different forms',
-    'CTLS-DES-01': 'Collaborates to develop user interfaces and user experiences'
-  };
 
   /* ── Transform Outcome Subtitles to Badges ── */
   document.querySelectorAll('.outcome-subtitle').forEach(el => {
@@ -293,6 +301,25 @@ document.addEventListener('DOMContentLoaded', () => {
     window.scrollTo({ top: 0, behavior: 'smooth' });
   });
 
+  /* ── Scroll-triggered diagram reveal ── */
+  if (EFFECTS.diagramReveal) (() => {
+    const blocks = document.querySelectorAll('.figure');
+    if (!blocks.length) return;
+    if (!('IntersectionObserver' in window) ||
+        window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      return; // leave diagrams in their natural (visible) state
+    }
+    blocks.forEach(b => b.classList.add('diagram-reveal'));
+    const obs = new IntersectionObserver((entries, o) => {
+      entries.forEach(entry => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add('diagram-revealed');
+        o.unobserve(entry.target);
+      });
+    }, { rootMargin: '0px 0px -12% 0px', threshold: 0.08 });
+    blocks.forEach(b => obs.observe(b));
+  })();
+
   /* ── Table of Contents — Active Highlight on Scroll ── */
   const tocLinks = document.querySelectorAll('.toc-list a');
   if (tocLinks.length > 0) {
@@ -396,8 +423,93 @@ document.addEventListener('DOMContentLoaded', () => {
     });
   }
 
+  /* ── Cursor spotlight + subtle 3D tilt on cards ── */
+  if (EFFECTS.pointer && window.matchMedia('(hover: hover)').matches) {
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const MAX_TILT = 5; // degrees
+
+    document.querySelectorAll('.topic-card').forEach(card => {
+      let r = null, pending = null, raf = 0;
+      card.addEventListener('pointerenter', () => { r = card.getBoundingClientRect(); });
+      card.addEventListener('pointermove', e => {
+        pending = e;
+        if (raf) return;
+        raf = requestAnimationFrame(() => {
+        raf = 0;
+        r = r || card.getBoundingClientRect();
+        const px = (pending.clientX - r.left) / r.width;
+        const py = (pending.clientY - r.top) / r.height;
+        // Spotlight follows the cursor
+        card.style.setProperty('--sx', `${px * 100}%`);
+        card.style.setProperty('--sy', `${py * 100}%`);
+        // Tilt the card toward the cursor (skip if reduced-motion)
+        if (!reduceMotion) {
+          const rx = (0.5 - py) * MAX_TILT;
+          const ry = (px - 0.5) * MAX_TILT;
+          card.style.transform =
+            `perspective(900px) rotateX(${rx.toFixed(2)}deg) rotateY(${ry.toFixed(2)}deg) translateY(-4px)`;
+        }
+        });
+      }, { passive: true });
+      card.addEventListener('pointerleave', () => {
+        r = null;
+        cancelAnimationFrame(raf); raf = 0;
+        if (!reduceMotion) card.style.transform = '';
+      });
+    });
+
+    /* ── Hero cursor light ── */
+    const hero = document.querySelector('.hero');
+    if (hero) {
+      hero.addEventListener('pointermove', e => {
+        const r = hero.getBoundingClientRect();
+        hero.style.setProperty('--hx', `${((e.clientX - r.left) / r.width) * 100}%`);
+        hero.style.setProperty('--hy', `${((e.clientY - r.top) / r.height) * 100}%`);
+      });
+    }
+
+    /* ── Magnetic hero buttons ── */
+    if (!reduceMotion) {
+      document.querySelectorAll('.hero-cta .btn').forEach(btn => {
+        btn.addEventListener('pointermove', e => {
+          const r = btn.getBoundingClientRect();
+          const mx = (e.clientX - r.left - r.width / 2) / (r.width / 2);
+          const my = (e.clientY - r.top - r.height / 2) / (r.height / 2);
+          btn.style.transform = `translate(${(mx * 5).toFixed(1)}px, ${(my * 4).toFixed(1)}px)`;
+        });
+        btn.addEventListener('pointerleave', () => { btn.style.transform = ''; });
+      });
+    }
+  }
+
+  /* ── Hero parallax on scroll ── */
+  if (EFFECTS.parallax) (() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    const hero = document.querySelector('.hero');
+    if (!hero) return;
+    const grid = hero.querySelector('.hero-grid');
+    const inner = hero.querySelector('.hero-inner');
+    if (!grid && !inner) return;
+    if (grid) grid.style.willChange = 'transform';
+    let ticking = false;
+    const update = () => {
+      ticking = false;
+      const y = window.scrollY;
+      if (y > window.innerHeight) return; // hero no longer in view
+      if (grid) grid.style.transform = `translate3d(0, ${(y * 0.28).toFixed(1)}px, 0)`;
+      if (inner) {
+        inner.style.transform = `translate3d(0, ${(y * 0.12).toFixed(1)}px, 0)`;
+        inner.style.opacity = String(Math.max(0, 1 - y / (window.innerHeight * 0.9)));
+      }
+    };
+    window.addEventListener('scroll', () => {
+      if (!ticking) { ticking = true; requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+  })();
+
   /* ── Reveal-on-scroll for home page sections ── */
-  const revealEls = document.querySelectorAll('.glance-card, .glance-outcomes');
+  const revealEls = document.querySelectorAll('.study-guide-card, .glance-card, .glance-outcomes');
   if (revealEls.length && 'IntersectionObserver' in window && !window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
     revealEls.forEach((el, i) => {
       el.classList.add('reveal-item');
@@ -508,7 +620,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ── Collapsible Major Part Blocks ── */
   (function () {
-    const PART_KEY = 'ct-parts';
     const pageKey = window.location.pathname;
 
     function getState() {
@@ -576,7 +687,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
   /* ── Collapsible Syllabus Sections ── */
   (function () {
-    const COLLAPSE_KEY = 'ct-collapsed';
     const pageKey = window.location.pathname;
 
     function getState() {
